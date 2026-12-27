@@ -9,9 +9,9 @@ export const Route = createFileRoute('/')({ component: Home })
 const START = Date.parse('2027-02-02T00:00:00+07:00')
 const date = (d: string) => new Intl.DateTimeFormat('id-ID', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' }).format(new Date(d))
 const SUBTESTS = [
-  { k: 'TWK', name: 'Wawasan kebangsaan', color: 'from-pink-600 to-rose-600' },
-  { k: 'TIU', name: 'Intelegensia umum', color: 'from-blue-600 to-indigo-600' },
-  { k: 'TKP', name: 'Karakteristik pribadi', color: 'from-violet-600 to-fuchsia-600' },
+  { k: 'TWK', name: 'Wawasan kebangsaan' },
+  { k: 'TIU', name: 'Intelegensia umum' },
+  { k: 'TKP', name: 'Karakteristik pribadi' },
 ] as const
 const bank = (s: 'TWK' | 'TIU' | 'TKP') => index.reduce((a, p) => a + p.by[s], 0)
 
@@ -42,7 +42,7 @@ function Practice() {
           return (
             <label key={s.k} className={`opt has-focus-visible:outline-2 has-focus-visible:outline-brand sm:flex-col sm:items-start sm:p-4 ${on ? '!border-brand bg-tint' : ''}`}>
               <input type="checkbox" className="sr-only" checked={on} onChange={() => setPicked((p) => (on ? p.filter((x) => x !== s.k) : [...p, s.k]))} />
-              <span className={`grid size-11 place-items-center rounded-xl bg-linear-to-br text-sm font-extrabold text-white ${s.color}`}>{s.k}</span>
+              <span className="badge !size-11">{s.k}</span>
               <span className="flex-1"><b className="block text-sm">{s.name}</b><span className="text-sm text-soft">{bank(s.k)} soal, ambang {THRESHOLD[s.k]}</span></span>
               <span aria-hidden="true" className={`grid size-6 place-items-center rounded-full border text-xs sm:absolute sm:hidden ${on ? 'border-brand bg-brand text-white' : 'border-line'}`}>{on ? '✓' : ''}</span>
             </label>
@@ -51,11 +51,11 @@ function Practice() {
       </fieldset>
       <fieldset className="mt-4">
         <legend className="text-sm font-semibold">Jumlah soal</legend>
-        <div className="mt-2 flex gap-1 rounded-2xl bg-bg p-1">
+        <div className="mt-2 flex gap-1 rounded-lg bg-bg p-1">
           {[10, 20, 30, 50, 110].map((x) => (
             <label key={x} className="flex-1 cursor-pointer">
               <input type="radio" name="n" className="peer sr-only" checked={n === x} onChange={() => setN(x)} />
-              <span className="grid min-h-11 place-items-center rounded-xl text-sm font-bold text-soft peer-checked:bg-card peer-checked:text-brand-ink peer-checked:shadow-sm peer-focus-visible:outline-2 peer-focus-visible:outline-brand">{x}</span>
+              <span className="grid min-h-11 place-items-center rounded-md text-sm font-bold text-soft peer-checked:bg-card peer-checked:text-brand-ink peer-checked:shadow-sm peer-focus-visible:outline-2 peer-focus-visible:outline-brand">{x}</span>
             </label>
           ))}
         </div>
@@ -82,27 +82,12 @@ function Home() {
   ]
   return (
     <div className="space-y-5">
-      <section className="hero">
-        <div aria-hidden="true">
-          <div className="glass-square top-24 left-[8%] size-16 md:size-36" />
-          <div className="glass-square top-20 left-[20%] size-9 blur-[3px] md:size-20" />
-          <div className="glass-square top-40 -right-6 size-36 blur-[6px] md:right-[10%] md:size-44" />
-          <div className="glass-square right-[24%] bottom-40 size-14 md:size-20" />
-          <div className="glass-square bottom-24 left-[14%] hidden size-32 blur-[3px] md:block" />
+      <section className="flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <h1 className="text-2xl font-bold sm:text-3xl">Latihan SKD hari ini</h1>
+          <p className="mt-1 max-w-md text-soft">Soal baru setiap hari, simulasi CAT, dan pembahasan tiap opsi.</p>
         </div>
-        <div className="relative mx-auto max-w-6xl px-5 md:text-center">
-          <p className="text-xl font-semibold md:text-3xl">Semangat, calon ASN!</p>
-          <h1 className="mt-2"><span className="big grad-white block">Lolos</span><span className="big grad-deep block">SKD 2027</span></h1>
-          <p className="mt-4 max-w-md md:mx-auto">Soal baru setiap hari, simulasi CAT, dan pembahasan rinci untuk tiap opsi.</p>
-          <div className="mt-6 flex flex-wrap gap-3 md:justify-center">
-            <Link to="/paket" search={{ d: latest.date, mode: 'cat' }} className="btn min-h-12 !border-white/60 !bg-[#1b1744] !text-white shadow-lg">Kerjakan paket terbaru</Link>
-            <a href="#latihan" className="btn min-h-12 !border-white/70 !bg-white/45 text-[#1b1744] backdrop-blur">Pilih kategori</a>
-          </div>
-        </div>
-        <svg className="wave" aria-hidden="true" viewBox="0 24 150 28" preserveAspectRatio="none">
-          <defs><path id="w" d="M-160 44c30 0 58-18 88-18s58 18 88 18 58-18 88-18 58 18 88 18v44h-352z" /></defs>
-          <use href="#w" x="48" y="0" /><use href="#w" x="48" y="3" /><use href="#w" x="48" y="7" />
-        </svg>
+        <Link to="/paket" search={{ d: latest.date, mode: 'cat' }} className="btn btn-primary min-h-12">Kerjakan paket terbaru</Link>
       </section>
       <ul className="grid grid-cols-2 gap-3 lg:grid-cols-4">
         {stats.map(([label, v]) => (
@@ -133,7 +118,7 @@ function Home() {
             {SUBTESTS.map((s) => (
               <li key={s.k}>
                 <p className="flex justify-between text-sm font-semibold"><span>{s.name}</span><span>{st.pct(s.k)}%</span></p>
-                <div className="mt-1.5 h-2.5 rounded-full bg-tint" aria-hidden="true"><div className={`h-full rounded-full bg-linear-to-r ${s.color}`} style={{ width: `${st.pct(s.k)}%` }} /></div>
+                <div className="mt-1.5 h-2.5 rounded-full bg-tint" aria-hidden="true"><div className="h-full rounded-full bg-brand" style={{ width: `${st.pct(s.k)}%` }} /></div>
               </li>
             ))}
           </ul>
