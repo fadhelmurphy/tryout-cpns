@@ -122,10 +122,11 @@ function Quiz({ pack, mode, storeKey: key, title }: { pack: Pack; mode: Mode; st
   const result = done ? score(pack, st.answers) : undefined
   const flagged = st.flags.includes(q.id)
   return (
-    <>
+    <div className="grid items-start gap-5 lg:grid-cols-[1fr_20rem]">
+      <div className="min-w-0">
       <div className="flex items-center justify-between gap-2">
         <h1 className="text-lg font-bold">{title}</h1>
-        {cat && !done && <span role="timer" className="rounded-full bg-pencil px-4 py-1 font-display text-xl font-bold tabular-nums text-[#1f2230]">{String(Math.floor(left / 60)).padStart(2, '0')}:{String(left % 60).padStart(2, '0')}</span>}
+        {cat && !done && <span role="timer" className="rounded-xl bg-tint px-4 py-1 text-xl font-bold tabular-nums text-brand-ink">{String(Math.floor(left / 60)).padStart(2, '0')}:{String(left % 60).padStart(2, '0')}</span>}
       </div>
       {result && (
         <div className="card mt-3" role="status">
@@ -135,8 +136,8 @@ function Quiz({ pack, mode, storeKey: key, title }: { pack: Pack; mode: Mode; st
           ))}</ul>
         </div>
       )}
-      <div className="mt-2 h-2 overflow-hidden rounded-full bg-line" aria-hidden="true"><div className="h-full bg-ljk transition-[width]" style={{ width: `${(Object.keys(st.answers).length / n) * 100}%` }} /></div>
-      <article className="mt-4">
+      <div className="mt-2 h-2 overflow-hidden rounded-full bg-tint" aria-hidden="true"><div className="h-full bg-brand transition-[width]" style={{ width: `${(Object.keys(st.answers).length / n) * 100}%` }} /></div>
+      <article className="card mt-4">
         <p className="text-sm text-soft">Soal {st.index + 1} dari {n} · {q.subtest} · {q.topic}</p>
         <p className="mt-2 whitespace-pre-line text-xl leading-relaxed font-medium">{q.question}</p>
         {q.svg && <img className="mt-3 w-full max-w-md rounded-lg bg-white p-2" alt="Gambar soal" src={`data:image/svg+xml;charset=utf-8,${encodeURIComponent(q.svg)}`} />}
@@ -144,10 +145,10 @@ function Quiz({ pack, mode, storeKey: key, title }: { pack: Pack; mode: Mode; st
           {q.options.map((o) => {
             const right = reveal && o.key === q.answer
             const wrong = reveal && !right && o.key === chosen
-            const tone = right ? '!border-[var(--ok)] !bg-[var(--okbg)]' : wrong ? '!border-[var(--no)] !bg-[var(--nobg)]' : chosen === o.key ? '!border-ink' : ''
+            const tone = right ? '!border-[var(--ok)] !bg-[var(--okbg)]' : wrong ? '!border-[var(--no)] !bg-[var(--nobg)]' : chosen === o.key ? '!border-brand bg-tint' : ''
             return (
               <button key={o.key} type="button" aria-pressed={chosen === o.key} onClick={() => pick(o.key)} className={`opt ${tone}`}>
-                <span className={`bubble ${chosen === o.key ? 'bubble-filled' : ''}`}>{o.key}</span>
+                <span className={`badge ${chosen === o.key ? '!bg-brand !text-white' : ''}`}>{o.key}</span>
                 <span className="flex-1">{o.text}</span>
                 {(right || wrong) && <b className={right ? 'text-[var(--ok)]' : 'text-[var(--no)]'}>{right ? '✓' : '✗'}<span className="sr-only">{right ? ' benar' : ' salah'}</span></b>}
               </button>
@@ -161,13 +162,17 @@ function Quiz({ pack, mode, storeKey: key, title }: { pack: Pack; mode: Mode; st
         {cat && !done && <button type="button" className="btn" aria-pressed={flagged} onClick={() => setSt((s) => ({ ...s, flags: flagged ? s.flags.filter((f) => f !== q.id) : [...s.flags, q.id] }))}>{flagged ? '★ Ragu' : '☆ Ragu-ragu'}</button>}
         <button type="button" className="btn" disabled={st.index === n - 1} onClick={() => go(st.index + 1)}>Berikutnya →</button>
       </div>
-      <nav aria-label="Nomor soal" className="mt-4 grid grid-cols-[repeat(auto-fill,minmax(2.75rem,1fr))] gap-2">
+      </div>
+      <aside className="card lg:sticky lg:top-20">
+      <h2 className="font-bold">Nomor soal</h2>
+      <nav aria-label="Nomor soal" className="mt-3 grid grid-cols-[repeat(auto-fill,minmax(2.75rem,1fr))] gap-2">
         {pack.questions.map((x, i) => (
           <button key={x.id} type="button" aria-current={i === st.index} aria-label={`Soal ${i + 1}${st.answers[x.id] ? ', terjawab' : ''}${st.flags.includes(x.id) ? ', ragu' : ''}`} onClick={() => go(i)}
-            className={`num ${st.flags.includes(x.id) ? '!border-pencil !bg-pencil text-[#1f2230]' : st.answers[x.id] ? '!border-ink !bg-ink text-paper' : ''} ${i === st.index ? 'outline-3 outline-offset-2 outline-ljk' : ''}`}>{i + 1}</button>
+            className={`num ${st.flags.includes(x.id) ? '!border-amber-400 !bg-amber-300 text-slate-900' : st.answers[x.id] ? '!border-brand !bg-brand text-white' : ''} ${i === st.index ? 'outline-3 outline-offset-2 outline-brand' : ''}`}>{i + 1}</button>
         ))}
       </nav>
       {!done && <button type="button" className="btn btn-primary mt-4 w-full" onClick={() => { if (window.confirm(`Selesai? Terjawab ${Object.keys(st.answers).length} dari ${n}.`)) finish() }}>Selesai & nilai</button>}
-    </>
+      </aside>
+    </div>
   )
 }

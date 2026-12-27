@@ -1,46 +1,37 @@
 @import "tailwindcss";
 
 @font-face {
-  font-family: Bricolage;
-  src: url("@fontsource-variable/bricolage-grotesque/files/bricolage-grotesque-latin-wght-normal.woff2") format("woff2-variations");
+  font-family: Jakarta;
+  src: url("@fontsource-variable/plus-jakarta-sans/files/plus-jakarta-sans-latin-wght-normal.woff2") format("woff2-variations");
   font-weight: 200 800;
   font-display: swap;
 }
-
-/* Warna diambil dari lembar jawaban komputer: tinta merah muda, grafit 2B, pensil kuning */
 :root {
   color-scheme: light dark;
-  --paper: #fff6f8; --sheet: #ffffff; --ink: #1f2230; --soft: #575b6e;
-  --ljk: #b80f55; --line: #efb8cc; --pencil: #ffc53d; --ok: #0f6b42; --okbg: #e3f5ea; --no: #a81825; --nobg: #fde8ea;
+  --bg: #f6f6fd; --card: #ffffff; --ink: #14132b; --soft: #5a5a78; --line: #e6e5f4;
+  --brand: #5b3df5; --brand-ink: #4b2fdc; --tint: #eeebff; --ok: #0b6b47; --okbg: #e2f7ee; --no: #b01e3c; --nobg: #fdeaee;
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --paper: #17161f; --sheet: #201f2b; --ink: #f4f1f6; --soft: #b7b4c4;
-    --ljk: #ff85b3; --line: #5a3449; --ok: #6fdca4; --okbg: #12382a; --no: #ff9aa2; --nobg: #45191f;
+    --bg: #0e0d1c; --card: #18172b; --ink: #f2f1fb; --soft: #aeacca; --line: #2b2947;
+    --brand-ink: #b3a5ff; --tint: #27224d; --ok: #6ee7b7; --okbg: #103529; --no: #fda4b4; --nobg: #431825;
   }
 }
 @theme inline {
-  --color-paper: var(--paper); --color-sheet: var(--sheet); --color-ink: var(--ink); --color-soft: var(--soft);
-  --color-ljk: var(--ljk); --color-line: var(--line); --color-pencil: var(--pencil);
-  --font-display: Bricolage, ui-sans-serif, system-ui, sans-serif;
+  --color-bg: var(--bg); --color-card: var(--card); --color-ink: var(--ink); --color-soft: var(--soft); --color-line: var(--line);
+  --color-brand: var(--brand); --color-brand-ink: var(--brand-ink); --color-tint: var(--tint);
+  --font-sans: Jakarta, ui-sans-serif, system-ui, sans-serif;
 }
 
-body { @apply bg-paper text-ink antialiased; }
-h1, h2 { @apply font-display tracking-tight; }
-.card { @apply border-2 border-line bg-sheet p-4; border-radius: 6px; }
-.btn { @apply inline-flex min-h-11 min-w-11 cursor-pointer items-center justify-center rounded-full border-2 border-ink px-5 font-semibold hover:bg-pencil hover:text-[#1f2230] disabled:cursor-default disabled:opacity-35 disabled:hover:bg-transparent disabled:hover:text-inherit; }
-.btn-primary { @apply border-ljk bg-ljk text-paper; }
-.btn-quiet { @apply border-transparent; }
-
-/* Bulatan LJK */
-.bubble { @apply inline-grid size-9 shrink-0 place-items-center rounded-full border-2 border-ljk text-sm font-bold text-ljk; }
-.bubble-filled { @apply border-ink bg-ink text-paper; }
-.opt { @apply flex min-h-14 w-full cursor-pointer items-center gap-3 border-2 border-line bg-sheet p-3 text-left hover:border-ljk; border-radius: 6px; }
-.opt:active .bubble { @apply bg-ink text-paper; }
-.num { @apply grid aspect-square min-h-11 cursor-pointer place-items-center rounded-full border-2 border-line bg-sheet text-sm font-semibold hover:border-ljk; }
-
-/* Tanda hitam di tepi lembar, seperti penanda baca pemindai */
-.timing { height: 10px; background: repeating-linear-gradient(90deg, var(--ink) 0 10px, transparent 10px 22px); }
-
-:focus-visible { @apply outline-3 outline-offset-2 outline-ljk; }
-input[type="checkbox"] { accent-color: var(--ljk); }
+body { @apply min-h-screen bg-bg text-ink antialiased;
+  background-image: radial-gradient(60rem 28rem at 85% -8rem, color-mix(in srgb, #8b5cf6 22%, transparent), transparent), radial-gradient(40rem 24rem at 0% 0%, color-mix(in srgb, #38bdf8 14%, transparent), transparent);
+  background-repeat: no-repeat; }
+h1, h2 { @apply tracking-tight; }
+.card { @apply rounded-3xl border border-line bg-card p-5; box-shadow: 0 1px 2px rgb(20 19 43 / .04), 0 12px 32px -16px rgb(76 50 200 / .18); }
+.btn { @apply inline-flex min-h-11 min-w-11 cursor-pointer items-center justify-center gap-2 rounded-xl border border-line bg-card px-4 text-sm font-semibold transition hover:border-brand disabled:cursor-default disabled:opacity-40; }
+.btn-primary { @apply border-transparent text-white; background: linear-gradient(135deg, #5b3df5, #7c3aed); box-shadow: 0 8px 20px -8px rgb(91 61 245 / .7); }
+.btn-primary:hover { filter: brightness(1.08); }
+.opt { @apply flex min-h-14 w-full cursor-pointer items-center gap-3 rounded-2xl border border-line bg-card p-3 text-left transition hover:border-brand; }
+.badge { @apply grid size-9 shrink-0 place-items-center rounded-xl bg-tint text-sm font-bold text-brand-ink; }
+.num { @apply grid aspect-square min-h-11 cursor-pointer place-items-center rounded-xl border border-line bg-card text-sm font-semibold hover:border-brand; }
+:focus-visible { @apply outline-2 outline-offset-2 outline-brand; }

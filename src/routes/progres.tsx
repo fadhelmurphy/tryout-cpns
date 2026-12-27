@@ -37,14 +37,14 @@ function Progress() {
   }
 
   return (
-    <>
+    <div className="mx-auto max-w-3xl">
       <h1 className="text-2xl font-bold">Progres</h1>
       <p className="text-soft">Tersimpan di browser ini saja.</p>
       <section className="card mt-4">
         <h2 className="font-semibold">Skor 30 sesi terakhir (%)</h2>
         {recent.length ? (
           <div className="mt-3 flex h-32 items-end gap-1" role="img" aria-label={`Skor: ${recent.map((r) => `${r.date} ${pct(r)} persen`).join(', ')}`}>
-            {recent.map((r) => <div key={r.at} title={`${r.date}: ${pct(r)}%`} className="max-w-6 flex-1 rounded-t bg-ljk" style={{ height: `${pct(r)}%` }} />)}
+            {recent.map((r) => <div key={r.at} title={`${r.date}: ${pct(r)}%`} className="max-w-6 flex-1 rounded-t bg-brand" style={{ height: `${pct(r)}%` }} />)}
           </div>
         ) : <p>Belum ada sesi.</p>}
       </section>
@@ -66,6 +66,6 @@ function Progress() {
         <label className="btn focus-within:outline-2">Impor<input type="file" accept="application/json" className="sr-only" onChange={(e) => importData(e.target.files?.[0])} /></label>
       </div>
       <p role="status" className="mt-2">{msg}</p>
-    </>
+    </div>
   )
 }
