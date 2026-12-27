@@ -31,8 +31,8 @@ function Root() {
     <html lang="id">
       <head><HeadContent /></head>
       <body>
-        <header className="sticky top-0 z-10 border-b border-line bg-bg/80 backdrop-blur">
-          <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-2">
+        <header className="sticky top-0 z-10 px-3 pt-3">
+          <div className="mx-auto flex max-w-xl items-center justify-between rounded-full border border-white/50 bg-card/70 py-1 pr-1 pl-3 shadow-xl backdrop-blur-md">
             <Link to="/" className="flex min-h-11 items-center gap-2 text-lg font-extrabold"><img src={`${base}icon.svg`} alt="" width="32" height="32" />Tryout SKD</Link>
             <nav aria-label="Utama" className="flex gap-1">
               <Link to="/" className="btn !border-transparent !bg-transparent" activeProps={{ className: '!bg-tint text-brand-ink' }}>Beranda</Link>

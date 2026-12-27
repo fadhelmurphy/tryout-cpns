@@ -82,17 +82,27 @@ function Home() {
   ]
   return (
     <div className="space-y-5">
-      <section className="relative overflow-hidden rounded-[2rem] p-6 text-[#052e16] sm:p-10" style={{ background: 'linear-gradient(120deg,#bbf7d0,#86efac 55%,#a7f3d0)' }}>
-        <div aria-hidden="true" className="absolute -top-16 -right-10 size-64 rounded-full border-[36px] border-white/40" />
-        <div aria-hidden="true" className="absolute right-32 -bottom-20 size-40 rounded-full bg-white/40" />
-        <div className="relative max-w-xl">
-          <h1 className="text-3xl leading-tight font-extrabold sm:text-5xl">Lolos SKD dimulai dari latihan hari ini</h1>
-          <p className="mt-3 text-[#14532d]">Soal baru setiap hari, simulasi CAT, dan pembahasan rinci untuk tiap opsi.</p>
-          <div className="mt-6 flex flex-wrap gap-3">
-            <Link to="/paket" search={{ d: latest.date, mode: 'cat' }} className="btn min-h-12 !border-[#052e16] !bg-[#052e16] !text-white">Kerjakan paket terbaru</Link>
-            <a href="#latihan" className="btn min-h-12 !border-[#052e16]/30 !bg-white/60 text-[#052e16]">Pilih kategori</a>
+      <section className="hero">
+        <div aria-hidden="true">
+          <div className="glass-square top-24 left-[8%] size-16 md:size-36" />
+          <div className="glass-square top-20 left-[20%] size-9 blur-[3px] md:size-20" />
+          <div className="glass-square top-40 -right-6 size-36 blur-[6px] md:right-[10%] md:size-44" />
+          <div className="glass-square right-[24%] bottom-40 size-14 md:size-20" />
+          <div className="glass-square bottom-24 left-[14%] hidden size-32 blur-[3px] md:block" />
+        </div>
+        <div className="relative mx-auto max-w-6xl px-5 md:text-center">
+          <p className="text-xl font-semibold md:text-3xl">Semangat, calon ASN!</p>
+          <h1 className="mt-2"><span className="big grad-white block">Lolos</span><span className="big grad-deep block">SKD 2027</span></h1>
+          <p className="mt-4 max-w-md md:mx-auto">Soal baru setiap hari, simulasi CAT, dan pembahasan rinci untuk tiap opsi.</p>
+          <div className="mt-6 flex flex-wrap gap-3 md:justify-center">
+            <Link to="/paket" search={{ d: latest.date, mode: 'cat' }} className="btn min-h-12 !border-white/60 !bg-[#053b2a] !text-white shadow-lg">Kerjakan paket terbaru</Link>
+            <a href="#latihan" className="btn min-h-12 !border-white/70 !bg-white/45 text-[#053b2a] backdrop-blur">Pilih kategori</a>
           </div>
         </div>
+        <svg className="wave" aria-hidden="true" viewBox="0 24 150 28" preserveAspectRatio="none">
+          <defs><path id="w" d="M-160 44c30 0 58-18 88-18s58 18 88 18 58-18 88-18 58 18 88 18v44h-352z" /></defs>
+          <use href="#w" x="48" y="0" /><use href="#w" x="48" y="3" /><use href="#w" x="48" y="7" />
+        </svg>
       </section>
       <ul className="grid grid-cols-2 gap-3 lg:grid-cols-4">
         {stats.map(([label, v]) => (
