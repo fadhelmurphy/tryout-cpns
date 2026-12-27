@@ -39,12 +39,12 @@ function Progress() {
   return (
     <>
       <h1 className="text-2xl font-bold">Progres</h1>
-      <p className="text-slate-600 dark:text-slate-400">Tersimpan di browser ini saja.</p>
+      <p className="text-soft">Tersimpan di browser ini saja.</p>
       <section className="card mt-4">
         <h2 className="font-semibold">Skor 30 sesi terakhir (%)</h2>
         {recent.length ? (
           <div className="mt-3 flex h-32 items-end gap-1" role="img" aria-label={`Skor: ${recent.map((r) => `${r.date} ${pct(r)} persen`).join(', ')}`}>
-            {recent.map((r) => <div key={r.at} title={`${r.date}: ${pct(r)}%`} className="max-w-6 flex-1 rounded-t bg-indigo-600" style={{ height: `${pct(r)}%` }} />)}
+            {recent.map((r) => <div key={r.at} title={`${r.date}: ${pct(r)}%`} className="max-w-6 flex-1 rounded-t bg-ljk" style={{ height: `${pct(r)}%` }} />)}
           </div>
         ) : <p>Belum ada sesi.</p>}
       </section>

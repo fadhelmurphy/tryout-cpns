@@ -1,7 +1,46 @@
 @import "tailwindcss";
-:root { color-scheme: light dark; }
-body { @apply bg-slate-50 text-slate-900 antialiased dark:bg-slate-950 dark:text-slate-100; }
-.card { @apply rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-slate-800 dark:bg-slate-900; }
-.btn { @apply inline-flex min-h-11 min-w-11 cursor-pointer items-center justify-center rounded-xl border border-slate-300 px-4 font-medium hover:bg-slate-100 disabled:cursor-default disabled:opacity-40 dark:border-slate-700 dark:hover:bg-slate-800; }
-.btn-primary { @apply border-indigo-700 bg-indigo-700 text-white hover:bg-indigo-800 dark:hover:bg-indigo-600; }
-:focus-visible { @apply outline-2 outline-offset-2 outline-indigo-500; }
+
+@font-face {
+  font-family: Bricolage;
+  src: url("@fontsource-variable/bricolage-grotesque/files/bricolage-grotesque-latin-wght-normal.woff2") format("woff2-variations");
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+/* Warna diambil dari lembar jawaban komputer: tinta merah muda, grafit 2B, pensil kuning */
+:root {
+  color-scheme: light dark;
+  --paper: #fff6f8; --sheet: #ffffff; --ink: #1f2230; --soft: #575b6e;
+  --ljk: #b80f55; --line: #efb8cc; --pencil: #ffc53d; --ok: #0f6b42; --okbg: #e3f5ea; --no: #a81825; --nobg: #fde8ea;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #17161f; --sheet: #201f2b; --ink: #f4f1f6; --soft: #b7b4c4;
+    --ljk: #ff85b3; --line: #5a3449; --ok: #6fdca4; --okbg: #12382a; --no: #ff9aa2; --nobg: #45191f;
+  }
+}
+@theme inline {
+  --color-paper: var(--paper); --color-sheet: var(--sheet); --color-ink: var(--ink); --color-soft: var(--soft);
+  --color-ljk: var(--ljk); --color-line: var(--line); --color-pencil: var(--pencil);
+  --font-display: Bricolage, ui-sans-serif, system-ui, sans-serif;
+}
+
+body { @apply bg-paper text-ink antialiased; }
+h1, h2 { @apply font-display tracking-tight; }
+.card { @apply border-2 border-line bg-sheet p-4; border-radius: 6px; }
+.btn { @apply inline-flex min-h-11 min-w-11 cursor-pointer items-center justify-center rounded-full border-2 border-ink px-5 font-semibold hover:bg-pencil hover:text-[#1f2230] disabled:cursor-default disabled:opacity-35 disabled:hover:bg-transparent disabled:hover:text-inherit; }
+.btn-primary { @apply border-ljk bg-ljk text-paper; }
+.btn-quiet { @apply border-transparent; }
+
+/* Bulatan LJK */
+.bubble { @apply inline-grid size-9 shrink-0 place-items-center rounded-full border-2 border-ljk text-sm font-bold text-ljk; }
+.bubble-filled { @apply border-ink bg-ink text-paper; }
+.opt { @apply flex min-h-14 w-full cursor-pointer items-center gap-3 border-2 border-line bg-sheet p-3 text-left hover:border-ljk; border-radius: 6px; }
+.opt:active .bubble { @apply bg-ink text-paper; }
+.num { @apply grid aspect-square min-h-11 cursor-pointer place-items-center rounded-full border-2 border-line bg-sheet text-sm font-semibold hover:border-ljk; }
+
+/* Tanda hitam di tepi lembar, seperti penanda baca pemindai */
+.timing { height: 10px; background: repeating-linear-gradient(90deg, var(--ink) 0 10px, transparent 10px 22px); }
+
+:focus-visible { @apply outline-3 outline-offset-2 outline-ljk; }
+input[type="checkbox"] { accent-color: var(--ljk); }

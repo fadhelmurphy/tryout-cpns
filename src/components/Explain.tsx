@@ -4,7 +4,7 @@ export default function Explain({ q, chosen }: { q: Question; chosen?: Key }) {
   const e = q.explanation
   const report = `https://github.com/fadhelmurphy/tryout-cpns/issues/new?title=${encodeURIComponent(`Koreksi soal ${q.id}`)}`
   return (
-    <section aria-label="Pembahasan" className="mt-4 space-y-3 border-t border-slate-200 pt-4 dark:border-slate-800">
+    <section aria-label="Pembahasan" className="mt-4 space-y-3 border-t border-line pt-4">
       <p className="font-semibold">Jawabanmu: {chosen ?? 'kosong'} · Kunci: {q.answer}</p>
       <div><h3 className="font-semibold">Konsep</h3><p>{e.concept}</p></div>
       <div><h3 className="font-semibold">Langkah</h3><ol className="list-decimal pl-5">{e.steps.map((s) => <li key={s}>{s}</li>)}</ol></div>

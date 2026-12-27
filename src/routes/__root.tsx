@@ -12,7 +12,7 @@ export const Route = createRootRoute({
       { name: 'viewport', content: 'width=device-width, initial-scale=1' },
       { title: 'Tryout CAT SKD CPNS Harian' },
       { name: 'description', content: 'Latihan CAT SKD CPNS setiap hari: TWK, TIU, TKP lengkap dengan pembahasan rinci dan progres belajar.' },
-      { name: 'theme-color', content: '#4338ca' },
+      { name: 'theme-color', content: '#b80f55' },
     ],
     links: [
       { rel: 'stylesheet', href: css },
@@ -31,14 +31,15 @@ function Root() {
     <html lang="id">
       <head><HeadContent /></head>
       <body>
+        <div className="timing" aria-hidden="true" />
         <header className="mx-auto flex max-w-3xl items-center justify-between p-4">
-          <Link to="/" className="flex min-h-11 items-center text-lg font-bold">Tryout SKD</Link>
+          <Link to="/" className="flex min-h-11 items-center font-display text-xl font-extrabold">Tryout SKD</Link>
           <nav aria-label="Utama" className="flex gap-2">
-            <Link to="/" className="btn">Bank Soal</Link>
-            <Link to="/progres" className="btn">Progres</Link>
+            <Link to="/" className="btn btn-quiet">Bank Soal</Link>
+            <Link to="/progres" className="btn btn-quiet">Progres</Link>
           </nav>
         </header>
-        <main className="mx-auto max-w-3xl px-4 pb-16"><Outlet /></main>
+        <main className="mx-auto max-w-3xl px-4 pt-4 pb-16"><Outlet /></main>
         <Scripts />
       </body>
     </html>
