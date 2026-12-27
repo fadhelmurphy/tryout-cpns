@@ -16,7 +16,7 @@ export const Route = createFileRoute('/paket')({
     d: typeof s.d === 'string' && /^\d{4}-\d{2}-\d{2}(-skb)?$/.test(s.d) ? s.d : undefined,
     mode: s.mode === 'cat' || s.mode === 'ulang' ? s.mode : 'latihan',
     k: typeof s.k === 'string' && s.k.split('-').every((x) => SUBTESTS.includes(x as Subtest)) ? s.k : undefined,
-    n: [10, 20, 30, 50, 110].includes(Number(s.n)) ? Number(s.n) : undefined,
+    n: [10, 20, 40, 50, 110].includes(Number(s.n)) ? Number(s.n) : undefined,
     r: Number.isFinite(Number(s.r)) && Number(s.r) > 0 ? Number(s.r) : undefined,
   }),
   component: PaketPage,
@@ -42,8 +42,15 @@ async function loadQuiz({ d, mode, k, n = 20, r }: Search, key: string): Promise
   const saved = load<Session | null>(key, null)
   if (saved?.ids) return { date: today(), type: 'harian', questions: await fetchByIds(saved.ids) }
   const want = k.split('-')
-  const packs = await Promise.all(index.map((p) => fetchPack(p.file)))
   const seen = new Set(load<string[]>('seen', []))
+  // unduh dari paket terbaru, berhenti saat soal baru sudah cukup (bank membesar tiap hari)
+  const packs: Pack[] = []
+  const fresh = (s: string) => packs.flatMap((p) => p.questions).filter((q) => q.subtest === s && !seen.has(q.id)).length
+  for (const e of index) {
+    const short = want.filter((s) => fresh(s) < Math.ceil(n / want.length))
+    if (!short.length) break
+    if (short.some((s) => e.by[s as Subtest])) packs.push(await fetchPack(e.file))
+  }
   // soal yang belum pernah dikerjakan didahulukan, lalu jatah dibagi rata antar kategori
   const pools = want.map((s) => shuffle(packs.flatMap((p) => p.questions).filter((q) => q.subtest === s)).sort((a, b) => Number(seen.has(a.id)) - Number(seen.has(b.id))))
   const picked: Question[] = []

@@ -2,7 +2,9 @@
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs'
 import { pathToFileURL } from 'node:url'
 const KEYS = ['A', 'B', 'C', 'D', 'E']
-const COUNTS = { harian: { TWK: 6, TIU: 7, TKP: 7 }, simulasi: { TWK: 30, TIU: 35, TKP: 45 }, skb: { SKB: 10 } }
+const COUNTS = { harian: { TWK: 40, TIU: 40, TKP: 40 }, simulasi: { TWK: 30, TIU: 35, TKP: 45 }, skb: { SKB: 40 } }
+// paket sebelum jumlah soal dinaikkan
+const LEGACY = { until: '2026-12-27', harian: { TWK: 6, TIU: 7, TKP: 7 }, skb: { SKB: 10 } }
 const text = (v) => typeof v === 'string' && v.trim().length > 0
 export const norm = (s) => s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim()
 
@@ -12,7 +14,7 @@ export function validatePack(pack, date, seen = new Map()) {
   if (pack.date !== date.slice(0, 10) || date.endsWith('-skb') !== (pack.type === 'skb')) fail('field date tidak sama dengan nama file')
   if (!COUNTS[pack.type]) return [...errors, `${date}: type tidak dikenal`]
   if (!Array.isArray(pack.questions)) return [...errors, `${date}: questions bukan array`]
-  for (const [sub, n] of Object.entries(COUNTS[pack.type])) {
+  for (const [sub, n] of Object.entries((date.slice(0, 10) <= LEGACY.until && LEGACY[pack.type]) || COUNTS[pack.type])) {
     const got = pack.questions.filter((q) => q.subtest === sub).length
     if (got !== n) fail(`${sub} harus ${n}, ada ${got}`)
   }

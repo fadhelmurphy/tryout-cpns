@@ -54,7 +54,7 @@ function Practice() {
       <fieldset className="mt-4">
         <legend className="text-sm font-semibold">Jumlah soal</legend>
         <div className="mt-2 flex gap-1 rounded-lg bg-bg p-1">
-          {[10, 20, 30, 50, 110].map((x) => (
+          {[10, 20, 40, 50, 110].map((x) => (
             <label key={x} className="flex-1 cursor-pointer">
               <input type="radio" name="n" className="peer sr-only" checked={n === x} onChange={() => setN(x)} />
               <span className="grid min-h-11 place-items-center rounded-md text-sm font-bold text-soft peer-checked:bg-card peer-checked:text-brand-ink peer-checked:shadow-sm peer-focus-visible:outline-2 peer-focus-visible:outline-brand">{x}</span>

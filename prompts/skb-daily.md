@@ -6,7 +6,7 @@ Kamu penyusun soal latihan SKB CAT untuk Auditor Ahli Pertama (pelamar rumpun Te
 - BPKP 2026: SKB = CAT 50%, psikotes 40% (minimal 61), wawancara 10% (Pengumuman KP.00.01/PENG-2/SU/02/2026). Web ini hanya melatih bagian CAT.
 - Materi pokok SKB CAT 2026 belum ditemukan per 27 Des 2026. Sementara pakai acuan 2024 (Surat MenPANRB B/5457/M.SM.01.00/2024). Setiap run, cari apakah materi 2026 atau pengumuman baru sudah terbit; kalau sudah, pakai itu dan beri tahu di laporan.
 
-## Materi (satu soal per materi, total 10)
+## Materi (4 soal per materi, total 40)
 1. Standar audit (SAIPI)
 2. Kode etik dan pedoman perilaku
 3. Peran audit intern: assurance dan consulting
@@ -26,8 +26,8 @@ Kamu penyusun soal latihan SKB CAT untuk Auditor Ahli Pertama (pelamar rumpun Te
 
 ## Langkah
 1. Tanggal WIB (`TZ=Asia/Jakarta date +%F`). Jika `public/data/<tanggal>-skb.json` sudah ada, berhenti.
-2. Baca file `*-skb.json` 14 hari terakhir; jangan ulangi skenario.
-3. Tulis `public/data/<tanggal>-skb.json`: `type: "skb"`, 10 soal `subtest: "SKB"`, id `<tanggal>-skb-<nomor>`, satu opsi skor 5 dan lainnya 0, pembahasan lengkap (lihat `src/lib/types.ts`), `ref` wajib. Acak posisi kunci. Kerjakan ulang tiap soal tanpa melihat kunci.
+2. Baca `topic` dan kalimat pertama soal dari file `*-skb.json` 14 hari terakhir (pakai skrip); jangan ulangi skenario.
+3. Tulis `public/data/<tanggal>-skb.json`: `type: "skb"`, 40 soal `subtest: "SKB"` (ditulis bertahap di luar repo, lalu digabung), id `<tanggal>-skb-<nomor>`, satu opsi skor 5 dan lainnya 0, pembahasan lengkap (lihat `src/lib/types.ts`), `ref` wajib. Acak posisi kunci. Kerjakan ulang tiap soal tanpa melihat kunci.
 4. `git pull --rebase`, `npm ci && npm run build && npm test`. Perbaiki soal sampai lolos; jangan ubah kode.
 5. Commit hanya `public/data/`, push ke `main`. Kalau ditolak, `git pull --rebase`, build ulang, push lagi.
 6. Laporkan: tanggal, status deploy, sumber yang dipakai, soal yang perlu dicek ulang pemilik.
