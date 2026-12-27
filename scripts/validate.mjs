@@ -54,7 +54,8 @@ if (import.meta.url === pathToFileURL(process.argv[1]).href) {
     if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) { errors.push(`${f}: nama file salah`); continue }
     const pack = JSON.parse(readFileSync(`${dir}/${f}`, 'utf8'))
     errors.push(...validatePack(pack, date, seen))
-    index.unshift({ date, type: pack.type, count: pack.questions?.length ?? 0 })
+    const by = Object.fromEntries(['TWK', 'TIU', 'TKP'].map((k) => [k, pack.questions?.filter((q) => q.subtest === k).length ?? 0]))
+    index.unshift({ date, type: pack.type, count: pack.questions?.length ?? 0, by })
   }
   if (errors.length) { console.error(errors.join('\n')); process.exit(1) }
   writeFileSync(`${dir}/index.json`, JSON.stringify(index) + '\n')

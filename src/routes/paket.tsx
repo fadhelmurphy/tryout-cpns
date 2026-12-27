@@ -1,53 +1,81 @@
 import { Link, createFileRoute } from '@tanstack/react-router'
 import { useCallback, useEffect, useState } from 'react'
+import index from '../../public/data/index.json'
 import Explain from '../components/Explain'
 import { THRESHOLD, minutes, score } from '../lib/score'
 import { drop, history, load, save, type Result, type Session } from '../lib/store'
-import type { Key, Pack } from '../lib/types'
+import type { Key, Pack, Question, Subtest } from '../lib/types'
 
 type Mode = Result['mode']
-type Search = { d?: string; mode?: Mode }
+type Search = { d?: string; mode?: Mode; k?: string; n?: number; r?: number }
+const SUBTESTS: Subtest[] = ['TWK', 'TIU', 'TKP']
+const today = () => new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Jakarta' })
 
 export const Route = createFileRoute('/paket')({
   validateSearch: (s: Record<string, unknown>): Search => ({
     d: typeof s.d === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(s.d) ? s.d : undefined,
     mode: s.mode === 'cat' || s.mode === 'ulang' ? s.mode : 'latihan',
+    k: typeof s.k === 'string' && s.k.split('-').every((x) => SUBTESTS.includes(x as Subtest)) ? s.k : undefined,
+    n: [10, 20, 30, 50, 110].includes(Number(s.n)) ? Number(s.n) : undefined,
+    r: Number.isFinite(Number(s.r)) && Number(s.r) > 0 ? Number(s.r) : undefined,
   }),
   component: PaketPage,
 })
 
+const fetchPack = (date: string): Promise<Pack> =>
+  fetch(`${import.meta.env.BASE_URL}data/${date}.json`).then((r) => (r.ok ? r.json() : Promise.reject()))
+const fetchByIds = async (ids: string[]) => {
+  const packs = await Promise.all([...new Set(ids.map((id) => id.slice(0, 10)))].map(fetchPack))
+  const all = new Map(packs.flatMap((p) => p.questions).map((q) => [q.id, q]))
+  return ids.flatMap((id) => all.get(id) ?? [])
+}
+const shuffle = <T,>(a: T[]) => a.map((v) => [Math.random(), v] as const).sort((x, y) => x[0] - y[0]).map((x) => x[1])
+
+async function loadQuiz({ d, mode, k, n = 20, r }: Search, key: string): Promise<Pack> {
+  if (mode === 'ulang') {
+    const last = history().find((h) => h.at === r)
+    if (!last?.wrong.length) throw new Error('Tidak ada soal salah untuk diulang.')
+    return { date: last.date, type: 'harian', questions: await fetchByIds(last.wrong) }
+  }
+  if (d) return fetchPack(d)
+  if (!k) throw new Error('Pilih paket dari Bank Soal.')
+  const saved = load<Session | null>(key, null)
+  if (saved?.ids) return { date: today(), type: 'harian', questions: await fetchByIds(saved.ids) }
+  const want = k.split('-')
+  const packs = await Promise.all(index.map((p) => fetchPack(p.date)))
+  const seen = new Set(load<string[]>('seen', []))
+  // soal yang belum pernah dikerjakan didahulukan, lalu jatah dibagi rata antar kategori
+  const pools = want.map((s) => shuffle(packs.flatMap((p) => p.questions).filter((q) => q.subtest === s)).sort((a, b) => Number(seen.has(a.id)) - Number(seen.has(b.id))))
+  const picked: Question[] = []
+  while (picked.length < n && pools.some((p) => p.length)) for (const p of pools) { const q = p.shift(); if (q && picked.length < n) picked.push(q) }
+  picked.sort((a, b) => SUBTESTS.indexOf(a.subtest) - SUBTESTS.indexOf(b.subtest))
+  return { date: today(), type: 'harian', questions: picked }
+}
+
 function PaketPage() {
-  const { d, mode = 'latihan' } = Route.useSearch()
+  const search = Route.useSearch()
+  const { d, mode = 'latihan', k, n, r } = search
+  const id = mode === 'ulang' ? `ulang:${r}` : d ?? `bebas:${k}:${n}`
+  const key = `session:${id}:${mode}`
   const [pack, setPack] = useState<Pack>()
   const [error, setError] = useState('')
   useEffect(() => {
     setPack(undefined); setError('')
-    if (!d) { setError('Pilih paket dari Bank Soal.'); return }
     let live = true
-    fetch(`${import.meta.env.BASE_URL}data/${d}.json`)
-      .then((r) => (r.ok ? r.json() : Promise.reject()))
-      .then((p: Pack) => {
-        if (!live) return
-        if (mode === 'ulang') {
-          const last = history().filter((h) => h.date === d && h.mode !== 'ulang').at(-1)
-          const qs = p.questions.filter((q) => last?.wrong.includes(q.id))
-          if (!qs.length) return setError('Tidak ada soal salah untuk diulang.')
-          p = { ...p, questions: qs }
-        }
-        setPack(p)
-      })
-      .catch(() => live && setError('Paket gagal dimuat.'))
+    loadQuiz({ d, mode, k, n, r }, key)
+      .then((p) => { if (live) p.questions.length ? setPack(p) : setError('Belum ada soal untuk pilihan ini.') })
+      .catch((e) => live && setError(e?.message && !String(e.message).includes('fetch') ? e.message : 'Paket gagal dimuat.'))
     return () => { live = false }
-  }, [d, mode])
+  }, [d, mode, k, n, r, key])
   if (error) return <div className="card"><h1 className="font-semibold">{error}</h1><Link to="/" className="btn mt-3">Kembali</Link></div>
   if (!pack) return <h1 className="min-h-screen">Memuat soal…</h1>
-  return <Quiz key={`${pack.date}-${mode}`} pack={pack} mode={mode} />
+  const title = mode === 'ulang' ? 'Ulang salah' : `${d ?? (k!.includes('-') ? 'Campuran' : k)} · ${mode === 'cat' ? 'CAT' : 'Latihan'}`
+  return <Quiz key={key} storeKey={key} title={title} pack={pack} mode={mode} />
 }
 
-function Quiz({ pack, mode }: { pack: Pack; mode: Mode }) {
+function Quiz({ pack, mode, storeKey: key, title }: { pack: Pack; mode: Mode; storeKey: string; title: string }) {
   const cat = mode === 'cat'
-  const key = `session:${pack.date}:${mode}`
-  const [st, setSt] = useState<Session>(() => load<Session | null>(key, null) ?? { answers: {}, flags: [], index: 0, deadline: Date.now() + minutes(pack.questions.length) * 60000 })
+  const [st, setSt] = useState<Session>(() => load<Session | null>(key, null) ?? { answers: {}, flags: [], index: 0, deadline: Date.now() + minutes(pack.questions.length) * 60000, ids: pack.questions.map((x) => x.id) })
   const [done, setDone] = useState(false)
   const [now, setNow] = useState(Date.now())
   const n = pack.questions.length
@@ -61,6 +89,7 @@ function Quiz({ pack, mode }: { pack: Pack; mode: Mode }) {
   const finish = useCallback(() => {
     if (done) return
     setDone(true); drop(key)
+    save('seen', [...new Set([...load<string[]>('seen', []), ...Object.keys(st.answers)])].slice(-20000))
     const r = score(pack, st.answers)
     save('history', [...history(), { date: pack.date, at: Date.now(), mode, ...r }].slice(-500))
   }, [done, key, pack, st.answers, mode])
@@ -95,7 +124,7 @@ function Quiz({ pack, mode }: { pack: Pack; mode: Mode }) {
   return (
     <>
       <div className="flex items-center justify-between gap-2">
-        <h1 className="text-lg font-bold">{pack.date} · {mode === 'cat' ? 'CAT' : mode === 'ulang' ? 'Ulang salah' : 'Latihan'}</h1>
+        <h1 className="text-lg font-bold">{title}</h1>
         {cat && !done && <span role="timer" className="rounded-lg bg-slate-200 px-3 py-1 font-mono text-lg dark:bg-slate-800">{String(Math.floor(left / 60)).padStart(2, '0')}:{String(left % 60).padStart(2, '0')}</span>}
       </div>
       {result && (

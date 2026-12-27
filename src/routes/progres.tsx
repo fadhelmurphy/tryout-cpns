@@ -57,7 +57,7 @@ function Progress() {
         <ul className="space-y-2">{items.slice(-15).reverse().map((r) => (
           <li key={r.at} className="flex flex-wrap items-center justify-between gap-2">
             <span>{r.date} · {r.mode} · {pct(r)}%</span>
-            {r.mode !== 'ulang' && r.wrong.length > 0 && <Link to="/paket" search={{ d: r.date, mode: 'ulang' }} className="btn">Ulang soal salah</Link>}
+            {r.mode !== 'ulang' && r.wrong.length > 0 && <Link to="/paket" search={{ mode: 'ulang', r: r.at }} className="btn">Ulang soal salah</Link>}
           </li>
         ))}</ul>
       </section>

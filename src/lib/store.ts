@@ -3,7 +3,7 @@ export type Result = {
   date: string; at: number; mode: 'latihan' | 'cat' | 'ulang'
   s: Record<Subtest, { got: number; max: number }>; topics: Record<string, [number, number]>; wrong: string[]
 }
-export type Session = { answers: Answers; flags: string[]; index: number; deadline: number }
+export type Session = { answers: Answers; flags: string[]; index: number; deadline: number; ids?: string[] }
 export function load<T>(key: string, fallback: T): T {
   try { return JSON.parse(localStorage.getItem(key) ?? '') as T } catch { return fallback }
 }
