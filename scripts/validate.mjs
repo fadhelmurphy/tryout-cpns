@@ -1,8 +1,9 @@
 // Validasi semua paket soal, lalu tulis ulang public/data/index.json
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs'
 import { pathToFileURL } from 'node:url'
+const { perKategori: N } = JSON.parse(readFileSync(new URL('jumlah.json', import.meta.url), 'utf8'))
 const KEYS = ['A', 'B', 'C', 'D', 'E']
-const COUNTS = { harian: { TWK: 40, TIU: 40, TKP: 40 }, simulasi: { TWK: 30, TIU: 35, TKP: 45 }, skb: { SKB: 40 } }
+const COUNTS = { harian: { TWK: N, TIU: N, TKP: N }, simulasi: { TWK: 30, TIU: 35, TKP: 45 }, skb: { SKB: N } }
 // paket sebelum jumlah soal dinaikkan
 const LEGACY = { until: '2026-12-27', harian: { TWK: 6, TIU: 7, TKP: 7 }, skb: { SKB: 10 } }
 const text = (v) => typeof v === 'string' && v.trim().length > 0

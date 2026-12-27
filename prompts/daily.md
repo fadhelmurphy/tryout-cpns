@@ -23,7 +23,7 @@ Kamu penyusun soal SKD CPNS untuk latihan Auditor Ahli Pertama BPKP.
 
 ## Langkah
 1. Tanggal = hari ini WIB (`TZ=Asia/Jakarta date +%F`). Jika `public/data/<tanggal>.json` sudah ada, berhenti.
-2. Hari Minggu, serta 2026-12-28 (diagnostik), 2027-01-20, dan 2027-01-27: `type: "simulasi"` (TWK 30, TIU 35, TKP 45; susun per subtes). Selain itu `"harian"`: TWK 40, TIU 40, TKP 40.
+2. Hari Minggu, serta 2026-12-28 (diagnostik), 2027-01-20, dan 2027-01-27: `type: "simulasi"` (TWK 30, TIU 35, TKP 45; susun per subtes). Selain itu `"harian"`: TWK, TIU, TKP masing-masing `perKategori` soal (baca `scripts/jumlah.json`, angka diatur pemilik; jangan diubah).
    Kerjakan per subtes dalam berkas sementara di luar repo (mis. 10 soal per berkas), lalu gabungkan dengan skrip. Jumlah tidak boleh dikejar dengan menurunkan verifikasi: soal yang tidak terverifikasi diganti.
 3. Baca `topic` dan kalimat pertama soal dari 14 file terakhir (pakai skrip, jangan muat seluruh berkas); jangan ulangi pola atau konteksnya.
 4. Tulis file baru mengikuti format file yang ada (lihat `src/lib/types.ts`). id: `<tanggal>-<subtes>-<nomor>`.
