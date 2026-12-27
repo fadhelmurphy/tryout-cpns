@@ -43,9 +43,15 @@ function Progress() {
       <section className="card mt-4">
         <h2 className="font-semibold">Skor 30 sesi terakhir (%)</h2>
         {recent.length ? (
-          <div className="mt-3 flex h-32 items-end gap-1" role="img" aria-label={`Skor: ${recent.map((r) => `${r.date} ${pct(r)} persen`).join(', ')}`}>
-            {recent.map((r) => <div key={r.at} title={`${r.date}: ${pct(r)}%`} className="max-w-6 flex-1 rounded-t bg-brand" style={{ height: `${pct(r)}%` }} />)}
-          </div>
+          <ol className="mt-3 flex gap-2 overflow-x-auto pb-1" aria-label="Skor per sesi, dari yang terlama">
+            {recent.map((r, i) => (
+              <li key={r.at} className="flex w-11 shrink-0 flex-col items-center gap-1">
+                <span className="text-sm font-bold tabular-nums">{pct(r)}%</span>
+                <span aria-hidden="true" className="flex h-32 w-7 items-end overflow-hidden rounded-lg bg-tint"><span className="w-full bg-brand" style={{ height: `${pct(r)}%` }} /></span>
+                <span className="text-sm text-soft">{i + 1}</span>
+              </li>
+            ))}
+          </ol>
         ) : <p>Belum ada sesi.</p>}
       </section>
       <section className="card mt-3">

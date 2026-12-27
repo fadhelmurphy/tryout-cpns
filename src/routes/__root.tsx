@@ -12,7 +12,7 @@ export const Route = createRootRoute({
       { name: 'viewport', content: 'width=device-width, initial-scale=1' },
       { title: 'Tryout CAT SKD CPNS Harian' },
       { name: 'description', content: 'Latihan CAT SKD CPNS setiap hari: TWK, TIU, TKP lengkap dengan pembahasan rinci dan progres belajar.' },
-      { name: 'theme-color', content: '#5b3df5' },
+      { name: 'theme-color', content: '#4ade80' },
     ],
     links: [
       { rel: 'stylesheet', href: css },

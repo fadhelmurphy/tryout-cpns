@@ -44,7 +44,7 @@ function Practice() {
               <input type="checkbox" className="sr-only" checked={on} onChange={() => setPicked((p) => (on ? p.filter((x) => x !== s.k) : [...p, s.k]))} />
               <span className={`grid size-11 place-items-center rounded-xl bg-linear-to-br text-sm font-extrabold text-white ${s.color}`}>{s.k}</span>
               <span className="flex-1"><b className="block text-sm">{s.name}</b><span className="text-sm text-soft">{bank(s.k)} soal, ambang {THRESHOLD[s.k]}</span></span>
-              <span aria-hidden="true" className={`grid size-6 place-items-center rounded-full border text-xs sm:absolute sm:hidden ${on ? 'border-brand bg-brand text-white' : 'border-line'}`}>{on ? '✓' : ''}</span>
+              <span aria-hidden="true" className={`grid size-6 place-items-center rounded-full border text-xs sm:absolute sm:hidden ${on ? 'border-brand bg-brand text-[#052e16]' : 'border-line'}`}>{on ? '✓' : ''}</span>
             </label>
           )
         })}
@@ -82,15 +82,15 @@ function Home() {
   ]
   return (
     <div className="space-y-5">
-      <section className="relative overflow-hidden rounded-[2rem] p-6 text-white sm:p-10" style={{ background: 'linear-gradient(120deg,#3b1fbf,#5b3df5 55%,#7c3aed)' }}>
-        <div aria-hidden="true" className="absolute -top-16 -right-10 size-64 rounded-full border-[36px] border-white/10" />
-        <div aria-hidden="true" className="absolute right-32 -bottom-20 size-40 rounded-full bg-white/10" />
+      <section className="relative overflow-hidden rounded-[2rem] p-6 text-[#052e16] sm:p-10" style={{ background: 'linear-gradient(120deg,#bbf7d0,#86efac 55%,#a7f3d0)' }}>
+        <div aria-hidden="true" className="absolute -top-16 -right-10 size-64 rounded-full border-[36px] border-white/40" />
+        <div aria-hidden="true" className="absolute right-32 -bottom-20 size-40 rounded-full bg-white/40" />
         <div className="relative max-w-xl">
           <h1 className="text-3xl leading-tight font-extrabold sm:text-5xl">Lolos SKD dimulai dari latihan hari ini</h1>
-          <p className="mt-3 text-white/90">Soal baru setiap hari, simulasi CAT, dan pembahasan rinci untuk tiap opsi.</p>
+          <p className="mt-3 text-[#14532d]">Soal baru setiap hari, simulasi CAT, dan pembahasan rinci untuk tiap opsi.</p>
           <div className="mt-6 flex flex-wrap gap-3">
-            <Link to="/paket" search={{ d: latest.date, mode: 'cat' }} className="btn min-h-12 !border-white !bg-white !text-[#3b1fbf]">Kerjakan paket terbaru</Link>
-            <a href="#latihan" className="btn min-h-12 !border-white/40 !bg-white/10 text-white">Pilih kategori</a>
+            <Link to="/paket" search={{ d: latest.date, mode: 'cat' }} className="btn min-h-12 !border-[#052e16] !bg-[#052e16] !text-white">Kerjakan paket terbaru</Link>
+            <a href="#latihan" className="btn min-h-12 !border-[#052e16]/30 !bg-white/60 text-[#052e16]">Pilih kategori</a>
           </div>
         </div>
       </section>

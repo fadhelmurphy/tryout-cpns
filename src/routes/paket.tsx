@@ -91,7 +91,7 @@ function Quiz({ pack, mode, storeKey: key, title }: { pack: Pack; mode: Mode; st
     setDone(true); drop(key)
     save('seen', [...new Set([...load<string[]>('seen', []), ...Object.keys(st.answers)])].slice(-20000))
     const r = score(pack, st.answers)
-    save('history', [...history(), { date: pack.date, at: Date.now(), mode, ...r }].slice(-500))
+    if (Object.keys(st.answers).length) save('history', [...history(), { date: pack.date, at: Date.now(), mode, ...r }].slice(-500))
   }, [done, key, pack, st.answers, mode])
 
   useEffect(() => {
@@ -148,7 +148,7 @@ function Quiz({ pack, mode, storeKey: key, title }: { pack: Pack; mode: Mode; st
             const tone = right ? '!border-[var(--ok)] !bg-[var(--okbg)]' : wrong ? '!border-[var(--no)] !bg-[var(--nobg)]' : chosen === o.key ? '!border-brand bg-tint' : ''
             return (
               <button key={o.key} type="button" aria-pressed={chosen === o.key} onClick={() => pick(o.key)} className={`opt ${tone}`}>
-                <span className={`badge ${chosen === o.key ? '!bg-brand !text-white' : ''}`}>{o.key}</span>
+                <span className={`badge ${chosen === o.key ? '!bg-brand !text-[#052e16]' : ''}`}>{o.key}</span>
                 <span className="flex-1">{o.text}</span>
                 {(right || wrong) && <b className={right ? 'text-[var(--ok)]' : 'text-[var(--no)]'}>{right ? '✓' : '✗'}<span className="sr-only">{right ? ' benar' : ' salah'}</span></b>}
               </button>
@@ -168,7 +168,7 @@ function Quiz({ pack, mode, storeKey: key, title }: { pack: Pack; mode: Mode; st
       <nav aria-label="Nomor soal" className="mt-3 grid grid-cols-[repeat(auto-fill,minmax(2.75rem,1fr))] gap-2">
         {pack.questions.map((x, i) => (
           <button key={x.id} type="button" aria-current={i === st.index} aria-label={`Soal ${i + 1}${st.answers[x.id] ? ', terjawab' : ''}${st.flags.includes(x.id) ? ', ragu' : ''}`} onClick={() => go(i)}
-            className={`num ${st.flags.includes(x.id) ? '!border-amber-400 !bg-amber-300 text-slate-900' : st.answers[x.id] ? '!border-brand !bg-brand text-white' : ''} ${i === st.index ? 'outline-3 outline-offset-2 outline-brand' : ''}`}>{i + 1}</button>
+            className={`num ${st.flags.includes(x.id) ? '!border-amber-400 !bg-amber-300 text-slate-900' : st.answers[x.id] ? '!border-brand !bg-brand text-[#052e16]' : ''} ${i === st.index ? 'outline-3 outline-offset-2 outline-brand' : ''}`}>{i + 1}</button>
         ))}
       </nav>
       {!done && <button type="button" className="btn btn-primary mt-4 w-full" onClick={() => { if (window.confirm(`Selesai? Terjawab ${Object.keys(st.answers).length} dari ${n}.`)) finish() }}>Selesai & nilai</button>}
