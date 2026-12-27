@@ -24,8 +24,10 @@ export function validatePack(pack, date, seen = new Map()) {
     const at = (m) => fail(`${q.id}: ${m}`)
     if (!text(q.id) || ids.has(q.id)) at('id kosong/ganda')
     ids.add(q.id)
+    // web memuat ulang soal dari awalan id (lihat fetchByIds), jadi harus cocok dengan nama file
+    if (text(q.id) && (!q.id.startsWith(`${date}-`) || (pack.type !== 'skb' && q.id.startsWith(`${date}-skb-`)))) at('id harus berawalan nama file')
     if (!(q.subtest in COUNTS[pack.type])) at('subtest salah')
-    if (q.subtest === 'SKB' && (!text(q.ref) || !q.id.startsWith(`${date}-`))) at('SKB wajib punya ref (dasar/sumber) dan id berawalan nama file')
+    if (q.subtest === 'SKB' && !text(q.ref)) at('SKB wajib punya ref (dasar/sumber)')
     if (!text(q.topic) || !text(q.question)) at('topic/question kosong')
     else {
       // figural boleh berteks sama asal gambarnya beda
@@ -37,6 +39,7 @@ export function validatePack(pack, date, seen = new Map()) {
     if (!Array.isArray(q.options) || q.options.map((o) => o.key).join() !== KEYS.join() || !q.options.every((o) => text(o.text))) { at('opsi harus A-E'); continue }
     if (new Set(q.options.map((o) => norm(o.text) || o.text)).size !== 5) at('teks opsi ganda')
     const scores = q.options.map((o) => o.score)
+    if (!scores.every(Number.isInteger)) at('skor harus angka bulat')
     const right = q.options.find((o) => o.key === q.answer)
     if (q.subtest === 'TKP') {
       if ([...scores].sort().join() !== '1,2,3,4,5') at('skor TKP harus unik 1-5')

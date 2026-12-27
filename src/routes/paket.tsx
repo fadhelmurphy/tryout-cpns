@@ -15,7 +15,7 @@ export const Route = createFileRoute('/paket')({
   validateSearch: (s: Record<string, unknown>): Search => ({
     d: typeof s.d === 'string' && /^\d{4}-\d{2}-\d{2}(-skb)?$/.test(s.d) ? s.d : undefined,
     mode: s.mode === 'cat' || s.mode === 'ulang' ? s.mode : 'latihan',
-    k: typeof s.k === 'string' && s.k.split('-').every((x) => SUBTESTS.includes(x as Subtest)) ? s.k : undefined,
+    k: typeof s.k === 'string' && s.k.split('-').every((x) => SUBTESTS.includes(x as Subtest)) ? [...new Set(s.k.split('-'))].join('-') : undefined,
     n: [10, 20, 40, 50, 110].includes(Number(s.n)) ? Number(s.n) : undefined,
     r: Number.isFinite(Number(s.r)) && Number(s.r) > 0 ? Number(s.r) : undefined,
   }),
