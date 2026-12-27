@@ -12,13 +12,15 @@ const SUBTESTS = [
   { k: 'TWK', name: 'Wawasan kebangsaan' },
   { k: 'TIU', name: 'Intelegensia umum' },
   { k: 'TKP', name: 'Karakteristik pribadi' },
+  { k: 'SKB', name: 'Bidang: Auditor Ahli Pertama' },
 ] as const
-const bank = (s: 'TWK' | 'TIU' | 'TKP') => index.reduce((a, p) => a + p.by[s], 0)
+type Sub = (typeof SUBTESTS)[number]['k']
+const bank = (s: Sub) => index.reduce((a, p) => a + p.by[s], 0)
 
 function useStats() {
   const [s, setS] = useState<{ days?: number; items: Result[] }>({ items: [] })
   useEffect(() => setS({ days: Math.max(0, Math.ceil((START - Date.now()) / 864e5)), items: history() }), [])
-  const pct = (k?: 'TWK' | 'TIU' | 'TKP') => {
+  const pct = (k?: Sub) => {
     let g = 0, m = 0
     for (const r of s.items) for (const [n, v] of Object.entries(r.s)) if (!k || n === k) { g += v.got; m += v.max }
     return m ? Math.round((g / m) * 100) : 0
@@ -27,7 +29,7 @@ function useStats() {
 }
 
 function Practice() {
-  const [picked, setPicked] = useState<string[]>(SUBTESTS.map((s) => s.k))
+  const [picked, setPicked] = useState<string[]>(['TWK', 'TIU', 'TKP'])
   const [n, setN] = useState(20)
   const k = SUBTESTS.map((s) => s.k).filter((s) => picked.includes(s)).join('-')
   const total = SUBTESTS.reduce((a, s) => a + (picked.includes(s.k) ? bank(s.k) : 0), 0)
@@ -35,7 +37,7 @@ function Practice() {
     <section id="latihan" className="card scroll-mt-20" aria-labelledby="bebas">
       <h2 id="bebas" className="text-lg font-bold">Buat sesi latihan</h2>
       <p className="text-sm text-soft">Pilih satu kategori atau campur.</p>
-      <fieldset className="mt-4 grid gap-3 sm:grid-cols-3">
+      <fieldset className="mt-4 grid gap-3 sm:grid-cols-2">
         <legend className="sr-only">Kategori</legend>
         {SUBTESTS.map((s) => {
           const on = picked.includes(s.k)
@@ -43,7 +45,7 @@ function Practice() {
             <label key={s.k} className={`opt has-focus-visible:outline-2 has-focus-visible:outline-brand sm:flex-col sm:items-start sm:p-4 ${on ? '!border-brand bg-tint' : ''}`}>
               <input type="checkbox" className="sr-only" checked={on} onChange={() => setPicked((p) => (on ? p.filter((x) => x !== s.k) : [...p, s.k]))} />
               <span className="badge !size-11">{s.k}</span>
-              <span className="flex-1"><b className="block text-sm">{s.name}</b><span className="text-sm text-soft">{bank(s.k)} soal, ambang {THRESHOLD[s.k]}</span></span>
+              <span className="flex-1"><b className="block text-sm">{s.name}</b><span className="text-sm text-soft">{bank(s.k)} soal{THRESHOLD[s.k] ? `, ambang ${THRESHOLD[s.k]}` : ''}</span></span>
               <span aria-hidden="true" className={`grid size-6 place-items-center rounded-full border text-xs sm:absolute sm:hidden ${on ? 'border-brand bg-brand text-white' : 'border-line'}`}>{on ? '✓' : ''}</span>
             </label>
           )
@@ -73,7 +75,7 @@ function Practice() {
 
 function Home() {
   const st = useStats()
-  const latest = index[0]!
+  const latest = index.find((p) => p.type !== 'skb')!
   const stats = [
     ['Hari menuju SKD', st.days ?? '–'],
     ['Soal di bank', index.reduce((a, p) => a + p.count, 0)],
@@ -84,10 +86,10 @@ function Home() {
     <div className="space-y-5">
       <section className="flex flex-wrap items-end justify-between gap-4">
         <div>
-          <h1 className="text-2xl font-bold sm:text-3xl">Latihan SKD hari ini</h1>
+          <h1 className="text-2xl font-bold sm:text-3xl">Latihan SKD dan SKB</h1>
           <p className="mt-1 max-w-md text-soft">Soal baru setiap hari, simulasi CAT, dan pembahasan tiap opsi.</p>
         </div>
-        <Link to="/paket" search={{ d: latest.date, mode: 'cat' }} className="btn btn-primary min-h-12">Kerjakan paket terbaru</Link>
+        <Link to="/paket" search={{ d: latest.file, mode: 'cat' }} className="btn btn-primary min-h-12">Kerjakan paket terbaru</Link>
       </section>
       <ul className="grid grid-cols-2 gap-3 lg:grid-cols-4">
         {stats.map(([label, v]) => (
@@ -98,14 +100,14 @@ function Home() {
         <div className="space-y-5 lg:col-span-2">
           <Practice />
           <section className="card" aria-labelledby="harian">
-            <h2 id="harian" className="text-lg font-bold">Paket harian</h2>
+            <h2 id="harian" className="text-lg font-bold">Paket per tanggal</h2>
             <ul className="mt-2 divide-y divide-line">
               {index.map((p) => (
-                <li key={p.date} className="flex flex-wrap items-center justify-between gap-3 py-3">
-                  <div><h3 className="font-semibold">{date(p.date)}</h3><p className="text-sm text-soft">{p.type === 'simulasi' ? 'Simulasi penuh, ' : ''}{p.count} soal</p></div>
+                <li key={p.file} className="flex flex-wrap items-center justify-between gap-3 py-3">
+                  <div><h3 className="font-semibold">{date(p.date)}</h3><p className="text-sm text-soft">{p.type === 'simulasi' ? 'Simulasi penuh, ' : p.type === 'skb' ? 'SKB, ' : 'SKD, '}{p.count} soal</p></div>
                   <div className="flex gap-2">
-                    <Link to="/paket" search={{ d: p.date, mode: 'latihan' }} className="btn">Latihan</Link>
-                    <Link to="/paket" search={{ d: p.date, mode: 'cat' }} className="btn btn-primary">CAT</Link>
+                    <Link to="/paket" search={{ d: p.file, mode: 'latihan' }} className="btn">Latihan</Link>
+                    <Link to="/paket" search={{ d: p.file, mode: 'cat' }} className="btn btn-primary">CAT</Link>
                   </div>
                 </li>
               ))}

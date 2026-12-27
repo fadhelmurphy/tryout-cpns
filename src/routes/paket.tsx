@@ -8,12 +8,12 @@ import type { Key, Pack, Question, Subtest } from '../lib/types'
 
 type Mode = Result['mode']
 type Search = { d?: string; mode?: Mode; k?: string; n?: number; r?: number }
-const SUBTESTS: Subtest[] = ['TWK', 'TIU', 'TKP']
+const SUBTESTS: Subtest[] = ['TWK', 'TIU', 'TKP', 'SKB']
 const today = () => new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Jakarta' })
 
 export const Route = createFileRoute('/paket')({
   validateSearch: (s: Record<string, unknown>): Search => ({
-    d: typeof s.d === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(s.d) ? s.d : undefined,
+    d: typeof s.d === 'string' && /^\d{4}-\d{2}-\d{2}(-skb)?$/.test(s.d) ? s.d : undefined,
     mode: s.mode === 'cat' || s.mode === 'ulang' ? s.mode : 'latihan',
     k: typeof s.k === 'string' && s.k.split('-').every((x) => SUBTESTS.includes(x as Subtest)) ? s.k : undefined,
     n: [10, 20, 30, 50, 110].includes(Number(s.n)) ? Number(s.n) : undefined,
@@ -25,7 +25,7 @@ export const Route = createFileRoute('/paket')({
 const fetchPack = (date: string): Promise<Pack> =>
   fetch(`${import.meta.env.BASE_URL}data/${date}.json`).then((r) => (r.ok ? r.json() : Promise.reject()))
 const fetchByIds = async (ids: string[]) => {
-  const packs = await Promise.all([...new Set(ids.map((id) => id.slice(0, 10)))].map(fetchPack))
+  const packs = await Promise.all([...new Set(ids.map((id) => id.slice(0, 10) + (id.slice(10).startsWith('-skb-') ? '-skb' : '')))].map(fetchPack))
   const all = new Map(packs.flatMap((p) => p.questions).map((q) => [q.id, q]))
   return ids.flatMap((id) => all.get(id) ?? [])
 }
@@ -42,7 +42,7 @@ async function loadQuiz({ d, mode, k, n = 20, r }: Search, key: string): Promise
   const saved = load<Session | null>(key, null)
   if (saved?.ids) return { date: today(), type: 'harian', questions: await fetchByIds(saved.ids) }
   const want = k.split('-')
-  const packs = await Promise.all(index.map((p) => fetchPack(p.date)))
+  const packs = await Promise.all(index.map((p) => fetchPack(p.file)))
   const seen = new Set(load<string[]>('seen', []))
   // soal yang belum pernah dikerjakan didahulukan, lalu jatah dibagi rata antar kategori
   const pools = want.map((s) => shuffle(packs.flatMap((p) => p.questions).filter((q) => q.subtest === s)).sort((a, b) => Number(seen.has(a.id)) - Number(seen.has(b.id))))
@@ -69,7 +69,7 @@ function PaketPage() {
   }, [d, mode, k, n, r, key])
   if (error) return <div className="card"><h1 className="font-semibold">{error}</h1><Link to="/" className="btn mt-3">Kembali</Link></div>
   if (!pack) return <h1 className="min-h-screen">Memuat soal…</h1>
-  const title = mode === 'ulang' ? 'Ulang salah' : `${d ?? (k!.includes('-') ? 'Campuran' : k)} · ${mode === 'cat' ? 'CAT' : 'Latihan'}`
+  const title = mode === 'ulang' ? 'Ulang salah' : `${d?.replace('-skb', ' SKB') ?? (k!.includes('-') ? 'Campuran' : k)} · ${mode === 'cat' ? 'CAT' : 'Latihan'}`
   return <Quiz key={key} storeKey={key} title={title} pack={pack} mode={mode} />
 }
 
@@ -131,8 +131,8 @@ function Quiz({ pack, mode, storeKey: key, title }: { pack: Pack; mode: Mode; st
       {result && (
         <div className="card mt-3" role="status">
           <h2 className="font-semibold">Hasil</h2>
-          <ul>{(['TWK', 'TIU', 'TKP'] as const).filter((k) => result.s[k].max).map((k) => (
-            <li key={k}>{k}: <b>{result.s[k].got}</b> / {result.s[k].max}{pack.type === 'simulasi' && mode !== 'ulang' && ` · ambang ${THRESHOLD[k]} ${result.s[k].got >= THRESHOLD[k] ? '✓ lolos' : '✗ belum'}`}</li>
+          <ul>{SUBTESTS.filter((k) => result.s[k]!.max).map((k) => (
+            <li key={k}>{k}: <b>{result.s[k]!.got}</b> / {result.s[k]!.max}{pack.type === 'simulasi' && mode !== 'ulang' && ` · ambang ${THRESHOLD[k]} ${result.s[k]!.got >= THRESHOLD[k]! ? '✓ lolos' : '✗ belum'}`}</li>
           ))}</ul>
         </div>
       )}

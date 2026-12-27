@@ -2,14 +2,14 @@
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs'
 import { pathToFileURL } from 'node:url'
 const KEYS = ['A', 'B', 'C', 'D', 'E']
-const COUNTS = { harian: { TWK: 6, TIU: 7, TKP: 7 }, simulasi: { TWK: 30, TIU: 35, TKP: 45 } }
+const COUNTS = { harian: { TWK: 6, TIU: 7, TKP: 7 }, simulasi: { TWK: 30, TIU: 35, TKP: 45 }, skb: { SKB: 10 } }
 const text = (v) => typeof v === 'string' && v.trim().length > 0
 export const norm = (s) => s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim()
 
 export function validatePack(pack, date, seen = new Map()) {
   const errors = []
   const fail = (m) => errors.push(`${date}: ${m}`)
-  if (pack.date !== date) fail('field date tidak sama dengan nama file')
+  if (pack.date !== date.slice(0, 10) || date.endsWith('-skb') !== (pack.type === 'skb')) fail('field date tidak sama dengan nama file')
   if (!COUNTS[pack.type]) return [...errors, `${date}: type tidak dikenal`]
   if (!Array.isArray(pack.questions)) return [...errors, `${date}: questions bukan array`]
   for (const [sub, n] of Object.entries(COUNTS[pack.type])) {
@@ -21,7 +21,8 @@ export function validatePack(pack, date, seen = new Map()) {
     const at = (m) => fail(`${q.id}: ${m}`)
     if (!text(q.id) || ids.has(q.id)) at('id kosong/ganda')
     ids.add(q.id)
-    if (!['TWK', 'TIU', 'TKP'].includes(q.subtest)) at('subtest salah')
+    if (!(q.subtest in COUNTS[pack.type])) at('subtest salah')
+    if (q.subtest === 'SKB' && (!text(q.ref) || !q.id.startsWith(`${date}-`))) at('SKB wajib punya ref (dasar/sumber) dan id berawalan nama file')
     if (!text(q.topic) || !text(q.question)) at('topic/question kosong')
     else {
       // figural boleh berteks sama asal gambarnya beda
@@ -51,11 +52,11 @@ if (import.meta.url === pathToFileURL(process.argv[1]).href) {
   const index = []
   for (const f of readdirSync(dir).filter((f) => f !== 'index.json' && f.endsWith('.json')).sort()) {
     const date = f.slice(0, -5)
-    if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) { errors.push(`${f}: nama file salah`); continue }
+    if (!/^\d{4}-\d{2}-\d{2}(-skb)?$/.test(date)) { errors.push(`${f}: nama file salah`); continue }
     const pack = JSON.parse(readFileSync(`${dir}/${f}`, 'utf8'))
     errors.push(...validatePack(pack, date, seen))
-    const by = Object.fromEntries(['TWK', 'TIU', 'TKP'].map((k) => [k, pack.questions?.filter((q) => q.subtest === k).length ?? 0]))
-    index.unshift({ date, type: pack.type, count: pack.questions?.length ?? 0, by })
+    const by = Object.fromEntries(['TWK', 'TIU', 'TKP', 'SKB'].map((k) => [k, pack.questions?.filter((q) => q.subtest === k).length ?? 0]))
+    index.unshift({ file: date, date: date.slice(0, 10), type: pack.type, count: pack.questions?.length ?? 0, by })
   }
   if (errors.length) { console.error(errors.join('\n')); process.exit(1) }
   writeFileSync(`${dir}/index.json`, JSON.stringify(index) + '\n')

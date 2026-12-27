@@ -1,0 +1,524 @@
+{
+ "date": "2026-12-27",
+ "type": "skb",
+ "questions": [
+  {
+   "id": "2026-12-27-skb-1",
+   "subtest": "SKB",
+   "topic": "Standar audit",
+   "question": "Tim audit hampir selesai menguji pengadaan server. Ketua tim ingin mencantumkan simpulan bahwa spesifikasi tidak sesuai kontrak, padahal satu-satunya dasar adalah keterangan lisan seorang staf. Tindakan auditor yang paling tepat adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mencantumkan simpulan karena staf tersebut terlibat langsung",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "Menghapus temuan agar laporan selesai tepat waktu",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "Memperoleh bukti tambahan, misalnya pemeriksaan fisik dan dokumen serah terima, sebelum menyimpulkan",
+     "score": 5
+    },
+    {
+     "key": "D",
+     "text": "Mencantumkan simpulan dengan kata \"diduga\" tanpa pengujian lanjutan",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "Meminta staf lain menandatangani keterangan yang sama lalu selesai",
+     "score": 0
+    }
+   ],
+   "answer": "C",
+   "ref": "SAIPI 2021 (PER-01/AAIPI/DPN/2021), Standar 2310 Identifikasi Informasi",
+   "explanation": {
+    "concept": "Simpulan audit harus bertumpu pada bukti yang cukup, andal, dan relevan.",
+    "steps": [
+     "Kenali bahwa bukti hanya lisan.",
+     "Tentukan bukti yang menguji kondisi secara langsung.",
+     "Simpulkan setelah bukti diperoleh."
+    ],
+    "perOption": {
+     "A": "Keterlibatan narasumber tidak membuat keterangan lisan cukup.",
+     "B": "Menghilangkan potensi temuan tanpa pengujian mengabaikan risiko.",
+     "C": "Benar: simpulan harus didukung bukti yang cukup dan andal.",
+     "D": "Mengganti kata tidak menambah bukti.",
+     "E": "Keterangan seragam tetap belum menguji kondisi barang."
+    },
+    "shortcut": "Pilih opsi yang menambah bukti.",
+    "trap": "Mengejar tenggat dengan melunakkan kalimat."
+   }
+  },
+  {
+   "id": "2026-12-27-skb-2",
+   "subtest": "SKB",
+   "topic": "Kode etik",
+   "question": "Auditor ditugaskan mengaudit unit yang sistem informasinya ia rancang sendiri enam bulan lalu sebelum pindah ke inspektorat. Langkah yang paling tepat adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Menyampaikan secara tertulis hubungan tersebut kepada atasan sebelum penugasan dimulai",
+     "score": 5
+    },
+    {
+     "key": "B",
+     "text": "Menerima karena paling memahami sistemnya",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "Menerima tetapi hanya menguji bagian yang tidak ia rancang tanpa memberi tahu siapa pun",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "Menerima dan menyebutkannya setelah laporan terbit",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "Meminta rekan menandatangani kertas kerja atas namanya",
+     "score": 0
+    }
+   ],
+   "answer": "A",
+   "ref": "SAIPI 2021 (PER-01/AAIPI/DPN/2021), Standar 1130 Pelemahan terhadap Independensi atau Objektivitas; Kode Etik AAIPI, prinsip objektivitas",
+   "explanation": {
+    "concept": "Objektivitas terancam bila auditor menilai hasil pekerjaannya sendiri.",
+    "steps": [
+     "Kenali ancaman menelaah sendiri.",
+     "Ungkapkan kepada atasan.",
+     "Ikuti keputusan penggantian atau pengamanan lain."
+    ],
+    "perOption": {
+     "A": "Benar: ancaman terhadap objektivitas diungkapkan lebih dulu agar pimpinan memutuskan.",
+     "B": "Pemahaman teknis tidak menghapus ancaman menelaah pekerjaan sendiri.",
+     "C": "Membatasi sendiri secara diam-diam tidak transparan.",
+     "D": "Pengungkapan terlambat tidak melindungi objektivitas.",
+     "E": "Itu memalsukan tanggung jawab."
+    },
+    "shortcut": "Konflik kepentingan: ungkapkan dulu.",
+    "trap": "Merasa kompetensi lebih penting daripada objektivitas."
+   }
+  },
+  {
+   "id": "2026-12-27-skb-3",
+   "subtest": "SKB",
+   "topic": "Assurance dan consulting",
+   "question": "Kepala unit meminta inspektorat ikut memberi masukan saat merancang pengendalian akses aplikasi baru, lalu meminta auditor yang sama menyetujui rancangannya atas nama manajemen. Sikap auditor yang tepat adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Menolak seluruh permintaan karena auditor hanya boleh mengaudit",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "Menyetujui rancangan agar proyek cepat berjalan",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "Mengambil alih perancangan dan menjadi pemilik pengendalian",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "Memberi saran lalu menjamin tidak akan ada temuan di kemudian hari",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "Memberi saran pengendalian, sementara keputusan dan persetujuan tetap di manajemen",
+     "score": 5
+    }
+   ],
+   "answer": "E",
+   "ref": "SAIPI 2021 (PER-01/AAIPI/DPN/2021), Standar 1000.K1 dan 1130.K (jasa konsultansi)",
+   "explanation": {
+    "concept": "Audit intern memberi assurance dan consulting tanpa memikul tanggung jawab manajemen.",
+    "steps": [
+     "Bedakan memberi saran dan memutuskan.",
+     "Jaga agar keputusan tetap pada manajemen."
+    ],
+    "perOption": {
+     "A": "Consulting adalah bagian peran audit intern.",
+     "B": "Persetujuan adalah tanggung jawab manajemen.",
+     "C": "Menjadi pemilik pengendalian merusak objektivitas.",
+     "D": "Jaminan seperti itu tidak dapat diberikan.",
+     "E": "Benar: consulting memberi nasihat tanpa mengambil tanggung jawab manajemen."
+    },
+    "shortcut": "Auditor menyarankan, manajemen memutuskan.",
+    "trap": "Menganggap consulting berarti boleh menyetujui."
+   }
+  },
+  {
+   "id": "2026-12-27-skb-4",
+   "subtest": "SKB",
+   "topic": "Perencanaan audit",
+   "question": "Inspektorat memiliki 40 objek pengawasan tetapi tenaga hanya cukup untuk 12 penugasan tahun depan. Dasar pemilihan yang paling tepat adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Memilih objek yang tahun lalu tidak sempat diaudit saja",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "Menilai risiko seluruh objek dalam audit universe lalu memprioritaskan yang berisiko tertinggi",
+     "score": 5
+    },
+    {
+     "key": "C",
+     "text": "Memilih objek yang lokasinya paling dekat",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "Mengaudit semua objek dengan memotong waktu tiap penugasan secara rata",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "Menunggu pengaduan masuk sebelum menyusun rencana",
+     "score": 0
+    }
+   ],
+   "answer": "B",
+   "ref": "SAIPI 2021 (PER-01/AAIPI/DPN/2021), Standar 2010 Perencanaan dan 2010.A1",
+   "explanation": {
+    "concept": "Audit universe berisi seluruh objek; rencana audit memilih berdasarkan risiko.",
+    "steps": [
+     "Daftar semua objek.",
+     "Nilai risiko.",
+     "Susun prioritas sesuai sumber daya."
+    ],
+    "perOption": {
+     "A": "Giliran tidak mencerminkan besarnya risiko.",
+     "B": "Benar: rencana pengawasan disusun berbasis risiko.",
+     "C": "Kedekatan bukan kriteria risiko.",
+     "D": "Pemotongan rata menurunkan mutu.",
+     "E": "Itu reaktif, bukan perencanaan."
+    },
+    "shortcut": "Sumber daya terbatas: berbasis risiko.",
+    "trap": "Menganggap pemerataan sama dengan keadilan."
+   }
+  },
+  {
+   "id": "2026-12-27-skb-5",
+   "subtest": "SKB",
+   "topic": "Tata kelola, risiko, pengendalian",
+   "question": "Satuan kerja sudah punya prosedur cadangan data, tetapi tidak pernah diuji apakah data bisa dipulihkan dan tidak ada yang memantau kegagalannya. Kelemahan yang paling tepat menggambarkan kondisi ini terletak pada unsur SPIP …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Lingkungan pengendalian saja, karena semua kelemahan berasal dari pimpinan",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "Tidak ada kelemahan karena prosedur sudah tertulis",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "Informasi dan komunikasi kepada masyarakat",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "Pemantauan pengendalian intern",
+     "score": 5
+    },
+    {
+     "key": "E",
+     "text": "Penilaian risiko dihapus karena risikonya sudah diketahui",
+     "score": 0
+    }
+   ],
+   "answer": "D",
+   "ref": "PP 60 Tahun 2008 tentang SPIP, Pasal 3 (unsur SPIP)",
+   "explanation": {
+    "concept": "SPIP terdiri atas lingkungan pengendalian, penilaian risiko, kegiatan pengendalian, informasi dan komunikasi, serta pemantauan.",
+    "steps": [
+     "Prosedur sudah ada.",
+     "Yang hilang adalah uji dan pantau efektivitas.",
+     "Cocokkan dengan unsur pemantauan."
+    ],
+    "perOption": {
+     "A": "Terlalu umum dan tidak sesuai fakta kasus.",
+     "B": "Prosedur tertulis belum berarti efektif.",
+     "C": "Kasus tidak menyangkut komunikasi publik.",
+     "D": "Benar: kegagalan menilai apakah pengendalian berjalan adalah kelemahan pemantauan.",
+     "E": "Penilaian risiko tetap unsur yang diperlukan."
+    },
+    "shortcut": "\"Ada tapi tak pernah dicek\" berarti pemantauan.",
+    "trap": "Menganggap dokumen prosedur sudah cukup."
+   }
+  },
+  {
+   "id": "2026-12-27-skb-6",
+   "subtest": "SKB",
+   "topic": "Risiko fraud",
+   "question": "Satu pegawai dapat membuat data vendor, menyetujui tagihan, dan menjalankan pembayaran di aplikasi keuangan. Rekomendasi yang paling tepat adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mengganti pegawai tersebut dengan pegawai senior berhak akses sama",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "Memisahkan peran dan hak akses, disertai reviu berkala atas perubahan data vendor",
+     "score": 5
+    },
+    {
+     "key": "C",
+     "text": "Meminta pegawai menandatangani pakta integritas saja",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "Memeriksa transaksinya hanya bila ada pengaduan",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "Menambah kerumitan kata sandi pegawai tersebut",
+     "score": 0
+    }
+   ],
+   "answer": "B",
+   "ref": "PP 60 Tahun 2008 tentang SPIP, kegiatan pengendalian: pemisahan fungsi",
+   "explanation": {
+    "concept": "Fraud dipermudah oleh kesempatan; pemisahan fungsi menutupnya.",
+    "steps": [
+     "Kenali tiga fungsi pada satu orang.",
+     "Pisahkan peran.",
+     "Tambahkan pengendalian detektif."
+    ],
+    "perOption": {
+     "A": "Akar masalah, yaitu akses gabungan, tetap ada.",
+     "B": "Benar: pemisahan fungsi mengurangi kesempatan, reviu mendeteksi penyimpangan.",
+     "C": "Pernyataan tidak menutup kesempatan.",
+     "D": "Terlambat dan reaktif.",
+     "E": "Kata sandi kuat tidak membatasi pemilik akun."
+    },
+    "shortcut": "Cari opsi yang menutup kesempatan.",
+    "trap": "Mengandalkan karakter orang."
+   }
+  },
+  {
+   "id": "2026-12-27-skb-7",
+   "subtest": "SKB",
+   "topic": "Proses bisnis dan risiko",
+   "question": "Sebelum mengaudit layanan perizinan daring yang sering terlambat, auditor yang belum mengenal layanan tersebut sebaiknya lebih dulu …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Memetakan alur proses dan mengidentifikasi titik risiko serta pengendaliannya",
+     "score": 5
+    },
+    {
+     "key": "B",
+     "text": "Langsung mengambil sampel transaksi terbesar",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "Menyusun rekomendasi dari pengalaman audit unit lain",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "Menguji kode sumber aplikasi seluruhnya",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "Menetapkan petugas loket sebagai penyebab",
+     "score": 0
+    }
+   ],
+   "answer": "A",
+   "ref": "SAIPI 2021 (PER-01/AAIPI/DPN/2021), Standar 2200 dan 2201 (perencanaan penugasan)",
+   "explanation": {
+    "concept": "Pahami tujuan dan alur proses sebelum menguji.",
+    "steps": [
+     "Petakan alur.",
+     "Tandai risiko dan pengendalian.",
+     "Rancang pengujian."
+    ],
+    "perOption": {
+     "A": "Benar: pemahaman proses menjadi dasar menentukan apa yang diuji.",
+     "B": "Sampel tanpa pemahaman proses bisa salah sasaran.",
+     "C": "Konteks unit lain belum tentu sama.",
+     "D": "Belum tentu relevan dengan penyebab keterlambatan.",
+     "E": "Menyimpulkan sebelum ada bukti."
+    },
+    "shortcut": "Awal penugasan: pahami dulu.",
+    "trap": "Langsung menguji tanpa peta."
+   }
+  },
+  {
+   "id": "2026-12-27-skb-8",
+   "subtest": "SKB",
+   "topic": "Metodologi pengawasan",
+   "question": "Auditor menemukan 15 dari 60 akun pegawai yang sudah pensiun masih aktif. Standar internal mewajibkan penonaktifan pada hari berhenti, dan tidak ada notifikasi dari unit kepegawaian ke pengelola sistem. Dalam rumusan temuan, ketiadaan notifikasi adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Kondisi",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "Kriteria",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "Akibat",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "Rekomendasi",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "Sebab",
+     "score": 5
+    }
+   ],
+   "answer": "E",
+   "ref": "Atribut temuan (kondisi, kriteria, sebab, akibat) adalah praktik umum audit; SAIPI 2021 tidak punya standar khusus berjudul \"temuan\". Terkait: Standar 2410. Cek ulang dengan modul BPKP.",
+   "explanation": {
+    "concept": "Temuan lazim memuat kondisi, kriteria, sebab, dan akibat.",
+    "steps": [
+     "Kondisi: akun aktif.",
+     "Kriteria: wajib nonaktif.",
+     "Sebab: tidak ada notifikasi."
+    ],
+    "perOption": {
+     "A": "Kondisi adalah 15 akun masih aktif.",
+     "B": "Kriteria adalah kewajiban penonaktifan.",
+     "C": "Akibat adalah risiko akses tidak sah.",
+     "D": "Rekomendasi adalah usulan perbaikan, misalnya membuat notifikasi.",
+     "E": "Benar: menjelaskan mengapa kondisi menyimpang dari kriteria."
+    },
+    "shortcut": "Tanyakan \"mengapa terjadi?\" untuk sebab.",
+    "trap": "Menukar sebab dengan kondisi."
+   }
+  },
+  {
+   "id": "2026-12-27-skb-9",
+   "subtest": "SKB",
+   "topic": "Kertas kerja audit",
+   "question": "Saat reviu berjenjang, pengendali teknis tidak dapat menelusuri bagaimana simpulan \"3 kontrak bermasalah\" diperoleh. Perbaikan kertas kerja yang paling tepat adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Menambahkan opini pribadi auditor yang panjang",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "Menyimpan bukti di perangkat pribadi auditor",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "Mencatat tujuan, sampel, prosedur, bukti, dan simpulan yang saling dirujuk",
+     "score": 5
+    },
+    {
+     "key": "D",
+     "text": "Menghapus sampel yang tidak bermasalah",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "Menulis ulang simpulan dengan huruf tebal",
+     "score": 0
+    }
+   ],
+   "answer": "C",
+   "ref": "SAIPI 2021 (PER-01/AAIPI/DPN/2021), Standar 2330 Dokumentasi Informasi",
+   "explanation": {
+    "concept": "Kertas kerja mendukung simpulan dan dapat ditelaah pihak lain.",
+    "steps": [
+     "Simpulan harus punya jejak.",
+     "Rujuk bukti dan prosedur."
+    ],
+    "perOption": {
+     "A": "Opini tidak menggantikan jejak pengujian.",
+     "B": "Membahayakan kerahasiaan dan ketersediaan.",
+     "C": "Benar: kertas kerja harus memungkinkan penelaah menelusuri simpulan.",
+     "D": "Menghapus sampel menghilangkan gambaran pengujian.",
+     "E": "Format tidak menambah ketertelusuran."
+    },
+    "shortcut": "Cari opsi yang membuat simpulan tertelusur.",
+    "trap": "Mengira panjang berarti lengkap."
+   }
+  },
+  {
+   "id": "2026-12-27-skb-10",
+   "subtest": "SKB",
+   "topic": "Perubahan metodologi",
+   "question": "Unit ingin beralih dari pemeriksaan sampel tahunan ke pemantauan transaksi berkelanjutan dengan analitik data. Langkah pertama yang paling tepat adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Membeli perangkat analitik termahal lalu menentukan tujuannya",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "Menghentikan seluruh audit konvensional saat itu juga",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "Menganggap setiap anomali sebagai fraud yang terbukti",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "Menetapkan risiko yang dipantau dan menguji kelengkapan serta keandalan data sumber",
+     "score": 5
+    },
+    {
+     "key": "E",
+     "text": "Meminta auditee memilih data yang boleh dipantau",
+     "score": 0
+    }
+   ],
+   "answer": "D",
+   "ref": "SAIPI 2021 (PER-01/AAIPI/DPN/2021), Standar 1220.A2 (teknik audit berbantuan teknologi dan analisis data); langkah transisinya adalah penerapan praktik umum",
+   "explanation": {
+    "concept": "Audit berkelanjutan bertumpu pada risiko yang jelas dan data yang dapat diandalkan.",
+    "steps": [
+     "Tentukan risiko.",
+     "Uji data sumber.",
+     "Baru bangun aturan pemantauan."
+    ],
+    "perOption": {
+     "A": "Alat mengikuti kebutuhan, bukan sebaliknya.",
+     "B": "Transisi perlu bertahap.",
+     "C": "Anomali adalah petunjuk yang harus diuji.",
+     "D": "Benar: tujuan berbasis risiko dan data yang andal adalah dasar analitik.",
+     "E": "Mengurangi independensi pengawasan."
+    },
+    "shortcut": "Metode baru: mulai dari tujuan dan data.",
+    "trap": "Terpikat alat."
+   }
+  }
+ ]
+}
