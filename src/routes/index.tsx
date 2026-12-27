@@ -9,9 +9,9 @@ export const Route = createFileRoute('/')({ component: Home })
 const START = Date.parse('2027-02-02T00:00:00+07:00')
 const date = (d: string) => new Intl.DateTimeFormat('id-ID', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' }).format(new Date(d))
 const SUBTESTS = [
-  { k: 'TWK', name: 'Wawasan kebangsaan', color: 'from-rose-600 to-orange-700' },
-  { k: 'TIU', name: 'Intelegensia umum', color: 'from-blue-700 to-cyan-700' },
-  { k: 'TKP', name: 'Karakteristik pribadi', color: 'from-emerald-700 to-teal-700' },
+  { k: 'TWK', name: 'Wawasan kebangsaan', color: 'from-pink-600 to-rose-600' },
+  { k: 'TIU', name: 'Intelegensia umum', color: 'from-blue-600 to-indigo-600' },
+  { k: 'TKP', name: 'Karakteristik pribadi', color: 'from-violet-600 to-fuchsia-600' },
 ] as const
 const bank = (s: 'TWK' | 'TIU' | 'TKP') => index.reduce((a, p) => a + p.by[s], 0)
 
@@ -44,7 +44,7 @@ function Practice() {
               <input type="checkbox" className="sr-only" checked={on} onChange={() => setPicked((p) => (on ? p.filter((x) => x !== s.k) : [...p, s.k]))} />
               <span className={`grid size-11 place-items-center rounded-xl bg-linear-to-br text-sm font-extrabold text-white ${s.color}`}>{s.k}</span>
               <span className="flex-1"><b className="block text-sm">{s.name}</b><span className="text-sm text-soft">{bank(s.k)} soal, ambang {THRESHOLD[s.k]}</span></span>
-              <span aria-hidden="true" className={`grid size-6 place-items-center rounded-full border text-xs sm:absolute sm:hidden ${on ? 'border-brand bg-brand text-[#052e16]' : 'border-line'}`}>{on ? '✓' : ''}</span>
+              <span aria-hidden="true" className={`grid size-6 place-items-center rounded-full border text-xs sm:absolute sm:hidden ${on ? 'border-brand bg-brand text-white' : 'border-line'}`}>{on ? '✓' : ''}</span>
             </label>
           )
         })}
@@ -95,8 +95,8 @@ function Home() {
           <h1 className="mt-2"><span className="big grad-white block">Lolos</span><span className="big grad-deep block">SKD 2027</span></h1>
           <p className="mt-4 max-w-md md:mx-auto">Soal baru setiap hari, simulasi CAT, dan pembahasan rinci untuk tiap opsi.</p>
           <div className="mt-6 flex flex-wrap gap-3 md:justify-center">
-            <Link to="/paket" search={{ d: latest.date, mode: 'cat' }} className="btn min-h-12 !border-white/60 !bg-[#053b2a] !text-white shadow-lg">Kerjakan paket terbaru</Link>
-            <a href="#latihan" className="btn min-h-12 !border-white/70 !bg-white/45 text-[#053b2a] backdrop-blur">Pilih kategori</a>
+            <Link to="/paket" search={{ d: latest.date, mode: 'cat' }} className="btn min-h-12 !border-white/60 !bg-[#1b1744] !text-white shadow-lg">Kerjakan paket terbaru</Link>
+            <a href="#latihan" className="btn min-h-12 !border-white/70 !bg-white/45 text-[#1b1744] backdrop-blur">Pilih kategori</a>
           </div>
         </div>
         <svg className="wave" aria-hidden="true" viewBox="0 24 150 28" preserveAspectRatio="none">
