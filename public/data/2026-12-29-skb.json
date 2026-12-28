@@ -1,0 +1,1046 @@
+{
+ "date": "2026-12-29",
+ "type": "skb",
+ "questions": [
+  {
+   "id": "2026-12-29-skb-1",
+   "subtest": "SKB",
+   "topic": "Standar audit",
+   "question": "Audit menemukan sistem pembayaran tidak memiliki cadangan data yang teruji, dan tim merekomendasikan perbaikan. Kepala unit menyatakan akan menanggung sendiri risikonya karena anggaran dipakai untuk kegiatan lain. Tim menilai risiko itu melebihi batas yang dapat diterima instansi. Langkah yang paling tepat adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mencabut rekomendasi karena pemilik risiko sudah menyatakan bersedia menanggung akibatnya",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "Pimpinan APIP membahasnya dengan manajemen, lalu bila perlu dengan pimpinan instansi",
+     "score": 5
+    },
+    {
+     "key": "C",
+     "text": "Menunggu audit tahun berikutnya untuk melihat apakah gangguan benar-benar terjadi",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "Langsung melaporkan kepala unit kepada aparat penegak hukum karena mengabaikan temuan",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "Menyusun dan menjalankan sendiri prosedur pencadangan bersama staf TI agar risiko itu segera turun",
+     "score": 0
+    }
+   ],
+   "answer": "B",
+   "ref": "Standar Audit Intern Pemerintah Indonesia (PER-01/AAIPI/DPN/2021), bagian komunikasi penerimaan risiko",
+   "explanation": {
+    "concept": "Bila manajemen menerima risiko yang tidak dapat diterima instansi, pimpinan APIP membahasnya dan bila perlu menaikkannya ke pimpinan instansi.",
+    "steps": [
+     "Pastikan risiko memang melampaui batas yang dapat diterima.",
+     "Bahas dengan manajemen terkait.",
+     "Bila belum selesai, sampaikan ke pimpinan instansi."
+    ],
+    "perOption": {
+     "A": "Penerimaan oleh kepala unit tidak menghapus risiko yang melampaui batas instansi.",
+     "B": "Benar: risiko yang melampaui batas dibahas dulu, lalu dinaikkan bila belum ada penyelesaian.",
+     "C": "Menunggu membiarkan risiko besar tanpa diketahui pengambil keputusan.",
+     "D": "Perbedaan sikap terhadap risiko belum merupakan indikasi pidana.",
+     "E": "Melaksanakan pengendalian adalah tanggung jawab manajemen, bukan auditor."
+    },
+    "shortcut": "Risiko diterima berlebihan: bahas, lalu eskalasi.",
+    "trap": "Menganggap tugas auditor selesai setelah rekomendasi ditulis."
+   }
+  },
+  {
+   "id": "2026-12-29-skb-2",
+   "subtest": "SKB",
+   "topic": "Standar audit",
+   "question": "Tim ditugaskan menilai pengendalian akses aplikasi perizinan. Pengelola aplikasi berulang kali menunda pemberian log aktivitas dengan alasan beban kerja, sedangkan batas waktu lapangan hampir habis. Tanpa log itu, sasaran utama audit tidak dapat disimpulkan. Tindakan yang paling tepat adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mengambil sendiri log langsung dari server memakai akun administrator yang dipinjam dari seorang staf",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "Menyimpulkan pengendalian akses memadai karena tidak ditemukan bukti adanya penyimpangan",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "Mengganti sasaran audit secara diam-diam dengan hal lain yang datanya sudah tersedia",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "Mengeskalasi kendala kepada atasan tim, dan mengungkapkan pembatasan itu bila terus berlanjut",
+     "score": 5
+    },
+    {
+     "key": "E",
+     "text": "Menyimpulkan telah terjadi penyalahgunaan akses karena pengelola terlihat menutupi sesuatu",
+     "score": 0
+    }
+   ],
+   "answer": "D",
+   "ref": "Standar Audit Intern Pemerintah Indonesia (PER-01/AAIPI/DPN/2021), bagian komunikasi hasil penugasan (pembatasan ruang lingkup)",
+   "explanation": {
+    "concept": "Pembatasan ruang lingkup harus ditangani berjenjang dan diungkapkan bersama dampaknya.",
+    "steps": [
+     "Dokumentasikan permintaan dan penundaan.",
+     "Eskalasi kepada pengendali dan pimpinan APIP.",
+     "Ungkapkan pembatasan dan pengaruhnya pada simpulan."
+    ],
+    "perOption": {
+     "A": "Memakai akun orang lain melanggar kewenangan dan merusak keandalan bukti.",
+     "B": "Tidak adanya bukti akibat akses tertutup bukan bukti bahwa pengendalian memadai.",
+     "C": "Perubahan sasaran harus disetujui dan didokumentasikan.",
+     "D": "Benar: hambatan diselesaikan berjenjang dan dampaknya pada simpulan diungkapkan.",
+     "E": "Penundaan saja tidak membuktikan penyalahgunaan."
+    },
+    "shortcut": "Bukti tertahan: eskalasi dan ungkapkan.",
+    "trap": "Mengisi kekosongan bukti dengan asumsi."
+   }
+  },
+  {
+   "id": "2026-12-29-skb-3",
+   "subtest": "SKB",
+   "topic": "Kode etik",
+   "question": "Saat audit di ruang server, seorang auditor mengunggah swafoto ke media sosial untuk menunjukkan kesibukannya. Di latar foto terlihat layar berisi alamat jaringan internal dan nama akun administrator. Rekan satu timnya melihat unggahan tersebut. Tindakan rekan itu yang paling tepat adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Menyimpan salinan foto lalu menyebarkannya ke grup auditor sebagai contoh kesalahan",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "Memberi komentar di unggahan itu bahwa alamat jaringan di layar masih terbaca",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "Menunggu sampai penugasan selesai agar suasana kerja tim tidak terganggu",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "Memintanya segera menghapus unggahan dan memberi tahu ketua tim",
+     "score": 5
+    },
+    {
+     "key": "E",
+     "text": "Membiarkannya karena unggahan itu akun pribadi dan tidak memuat simpulan audit",
+     "score": 0
+    }
+   ],
+   "answer": "D",
+   "ref": "Kode Etik Auditor Intern Pemerintah Indonesia (AAIPI), prinsip kerahasiaan",
+   "explanation": {
+    "concept": "Informasi yang diperoleh saat penugasan tidak boleh diungkap tanpa wewenang, sengaja atau tidak.",
+    "steps": [
+     "Hentikan paparan.",
+     "Laporkan agar risiko dinilai, misalnya perlu ganti akun.",
+     "Catat kejadiannya."
+    ],
+    "perOption": {
+     "A": "Menyebarkan ulang memperluas paparan.",
+     "B": "Komentar publik justru menarik perhatian ke informasi sensitif.",
+     "C": "Menunda membuat informasi makin mungkin tersebar.",
+     "D": "Benar: paparan dihentikan secepatnya dan risikonya ditangani oleh pihak berwenang.",
+     "E": "Kewajiban menjaga informasi berlaku juga pada akun pribadi."
+    },
+    "shortcut": "Bocor: hentikan dan laporkan.",
+    "trap": "Mengira hanya isi temuan yang bersifat rahasia."
+   }
+  },
+  {
+   "id": "2026-12-29-skb-4",
+   "subtest": "SKB",
+   "topic": "Kode etik",
+   "question": "Seorang auditor ditugaskan mengaudit aplikasi kepegawaian. Delapan bulan sebelumnya ia masih menjadi penanggung jawab aplikasi itu sebelum pindah ke inspektorat. Ketua tim menginginkannya karena paling memahami sistem. Sikap auditor yang paling tepat adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Menerima penugasan karena pemahaman mendalamnya akan meningkatkan mutu temuan",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "Menerima penugasan dengan tekad pribadi untuk menilai secara jujur dan apa adanya",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "Mengungkapkan riwayatnya kepada atasan dan meminta tidak menilai aplikasi tersebut",
+     "score": 5
+    },
+    {
+     "key": "D",
+     "text": "Menerima penugasan tetapi membatasi diri pada modul yang dulu paling sering ia kerjakan sendiri",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "Menolak semua penugasan audit teknologi informasi selama masih berstatus auditor baru",
+     "score": 0
+    }
+   ],
+   "answer": "C",
+   "ref": "Standar Audit Intern Pemerintah Indonesia (PER-01/AAIPI/DPN/2021), bagian independensi dan objektivitas; Kode Etik Auditor Intern Pemerintah Indonesia (AAIPI), prinsip objektivitas",
+   "explanation": {
+    "concept": "Auditor tidak menilai kegiatan yang dalam waktu setahun sebelumnya menjadi tanggung jawabnya.",
+    "steps": [
+     "Kenali hubungan dengan objek audit.",
+     "Ungkapkan kepada atasan.",
+     "Alihkan penilaian kepada auditor lain."
+    ],
+    "perOption": {
+     "A": "Keahlian tidak menghapus ancaman menilai pekerjaan sendiri.",
+     "B": "Niat baik tidak cukup, karena objektivitas juga harus tampak bagi pihak lain.",
+     "C": "Benar: menilai pekerjaan sendiri yang baru ditinggalkan mengancam objektivitas.",
+     "D": "Bagian itu justru paling berkaitan dengan pekerjaannya sendiri.",
+     "E": "Hambatan hanya pada objek yang dulu ia tanggung, bukan seluruh bidang TI."
+    },
+    "shortcut": "Baru pindah: jangan audit bekas pekerjaan sendiri.",
+    "trap": "Menganggap paling paham berarti paling layak menilai."
+   }
+  },
+  {
+   "id": "2026-12-29-skb-5",
+   "subtest": "SKB",
+   "topic": "Assurance dan consulting",
+   "question": "Menjelang peluncuran portal layanan, kepala dinas meminta inspektorat menerbitkan pernyataan bahwa portal dijamin bebas dari celah keamanan. Waktu yang tersedia hanya memungkinkan pengujian sebagian fungsi. Tanggapan yang paling tepat adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Menerbitkan pernyataan bebas celah dengan catatan kecil bahwa pengujian dilakukan cepat",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "Menolak terlibat sama sekali karena tidak semua celah keamanan mungkin ditemukan",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "Menawarkan penilaian berlingkup jelas dan menerangkan hasilnya bukan jaminan mutlak",
+     "score": 5
+    },
+    {
+     "key": "D",
+     "text": "Menyerahkan penyusunan pernyataan kepada pengembang portal lalu ikut menandatanganinya",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "Menerbitkan pernyataan tersebut setelah fungsi yang diuji tidak menunjukkan masalah",
+     "score": 0
+    }
+   ],
+   "answer": "C",
+   "ref": "Standar Audit Intern Pemerintah Indonesia (PER-01/AAIPI/DPN/2021), bagian kecermatan profesional (keyakinan memadai)",
+   "explanation": {
+    "concept": "Audit intern memberikan keyakinan memadai, bukan mutlak, sesuai lingkup dan bukti.",
+    "steps": [
+     "Jelaskan batas pengujian.",
+     "Sepakati lingkup dan sasaran.",
+     "Laporkan hasil sesuai yang diuji."
+    ],
+    "perOption": {
+     "A": "Catatan kecil tidak membenarkan klaim yang tidak didukung bukti.",
+     "B": "Keterbatasan asurans bukan alasan menolak seluruh penugasan.",
+     "C": "Benar: asurans memberi keyakinan memadai dalam lingkup yang diuji.",
+     "D": "Menandatangani tanpa pengujian sendiri menyesatkan pengguna.",
+     "E": "Hasil sebagian fungsi tidak dapat menjamin seluruh portal."
+    },
+    "shortcut": "Tidak ada jaminan 100 persen.",
+    "trap": "Menuruti permintaan jaminan karena datang dari pimpinan."
+   }
+  },
+  {
+   "id": "2026-12-29-skb-6",
+   "subtest": "SKB",
+   "topic": "Assurance dan consulting",
+   "question": "Inspektorat sedang memberi konsultansi penyusunan alur pengadaan secara elektronik. Dalam diskusi, auditor mengetahui bahwa satu akun dapat membuat sekaligus menyetujui pesanan pada sistem yang sekarang berjalan. Kelemahan itu di luar pertanyaan yang diajukan klien. Langkah yang paling tepat adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Menyimpannya sebagai bahan temuan kejutan untuk audit kepatuhan tahun depan",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "Menghapus hak persetujuan akun tersebut langsung dari sistem pada hari itu juga",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "Mengumumkan kelemahan tersebut dalam rapat terbuka seluruh pegawai sebagai peringatan",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "Menyampaikannya kepada manajemen dan pimpinan APIP",
+     "score": 5
+    },
+    {
+     "key": "E",
+     "text": "Mengabaikannya karena konsultansi hanya menjawab pertanyaan yang sudah disepakati",
+     "score": 0
+    }
+   ],
+   "answer": "D",
+   "ref": "Standar Audit Intern Pemerintah Indonesia (PER-01/AAIPI/DPN/2021), bagian penugasan konsultansi (pengendalian signifikan)",
+   "explanation": {
+    "concept": "Selama konsultansi, auditor tetap waspada terhadap masalah pengendalian yang signifikan dan mengomunikasikannya.",
+    "steps": [
+     "Nilai signifikansinya.",
+     "Sampaikan kepada manajemen dan pimpinan APIP.",
+     "Biarkan manajemen memutuskan perbaikan."
+    ],
+    "perOption": {
+     "A": "Menunda membiarkan risiko berlangsung.",
+     "B": "Perubahan hak akses adalah wewenang manajemen.",
+     "C": "Penyebaran luas dapat mendorong penyalahgunaan.",
+     "D": "Benar: masalah pengendalian penting yang ditemukan saat konsultansi tetap dikomunikasikan.",
+     "E": "Kesepakatan lingkup tidak membenarkan pengabaian kelemahan signifikan."
+    },
+    "shortcut": "Di luar lingkup tetapi penting: tetap sampaikan.",
+    "trap": "Menganggap lingkup konsultansi sebagai alasan untuk diam."
+   }
+  },
+  {
+   "id": "2026-12-29-skb-7",
+   "subtest": "SKB",
+   "topic": "Perencanaan audit",
+   "question": "Saat menyusun rencana pengawasan tahunan, pimpinan instansi mengusulkan audit atas acara seremonial yang sedang ramai diberitakan. Penilaian risiko menempatkan sistem pembayaran tunjangan jauh lebih tinggi, sedangkan tenaga auditor terbatas. Langkah yang paling tepat adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Memilih objek yang paling mudah diperiksa agar target jumlah laporan dapat tercapai",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "Menolak usulan pimpinan karena rencana berbasis risiko tidak boleh menerima masukan",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "Membagi hari kerja sama rata untuk kedua objek supaya semua pihak merasa dilayani",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "Mengganti audit sistem tunjangan dengan audit acara seremonial karena usulan datang dari pimpinan",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "Menimbang usulan itu terhadap hasil penilaian risiko dan menjelaskan prioritas yang dipilih",
+     "score": 5
+    }
+   ],
+   "answer": "E",
+   "ref": "Standar Audit Intern Pemerintah Indonesia (PER-01/AAIPI/DPN/2021), bagian perencanaan pengawasan berbasis risiko",
+   "explanation": {
+    "concept": "Rencana pengawasan disusun berbasis risiko dengan mempertimbangkan masukan pimpinan.",
+    "steps": [
+     "Nilai risiko usulan.",
+     "Bandingkan dengan objek lain.",
+     "Komunikasikan rencana dan keterbatasan sumber daya."
+    ],
+    "perOption": {
+     "A": "Kemudahan bukan dasar penetapan prioritas.",
+     "B": "Masukan pimpinan justru bagian dari penyusunan rencana.",
+     "C": "Alokasi sama rata tidak mencerminkan tingkat risiko.",
+     "D": "Mengabaikan risiko tertinggi tanpa dasar merusak perencanaan.",
+     "E": "Benar: masukan pimpinan dipertimbangkan, prioritas tetap berbasis risiko dan dikomunikasikan."
+    },
+    "shortcut": "Masukan didengar, risiko memimpin.",
+    "trap": "Memilih ekstrem: menuruti penuh atau menolak penuh."
+   }
+  },
+  {
+   "id": "2026-12-29-skb-8",
+   "subtest": "SKB",
+   "topic": "Perencanaan audit",
+   "question": "Tujuan audit adalah memastikan hanya pegawai berwenang yang masih memiliki akses ke aplikasi perbendaharaan. Tim sedang menyusun program kerja dan dapat memperoleh data lengkap. Prosedur yang paling langsung menjawab tujuan tersebut adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mewawancarai administrator mengenai cara ia biasanya memberikan akses kepada pegawai",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "Membaca kebijakan pengelolaan akses dan memastikan sudah ditandatangani pimpinan",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "Mencocokkan seluruh akun aktif dengan data pegawai terkini dan persetujuan aksesnya",
+     "score": 5
+    },
+    {
+     "key": "D",
+     "text": "Memeriksa apakah panjang kata sandi yang diwajibkan sudah memenuhi ketentuan",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "Menguji kecepatan proses masuk aplikasi pada jam kerja yang paling sibuk",
+     "score": 0
+    }
+   ],
+   "answer": "C",
+   "ref": "Standar Audit Intern Pemerintah Indonesia (PER-01/AAIPI/DPN/2021), bagian program kerja penugasan",
+   "explanation": {
+    "concept": "Prosedur dalam program kerja harus selaras dengan tujuan penugasan.",
+    "steps": [
+     "Urai tujuan: siapa punya akses dan apakah berwenang.",
+     "Pilih data pembanding independen.",
+     "Uji pengecualian."
+    ],
+    "perOption": {
+     "A": "Wawancara memberi gambaran, bukan bukti kesesuaian akun.",
+     "B": "Keberadaan kebijakan tidak menunjukkan pelaksanaannya.",
+     "C": "Benar: menguji keberadaan pegawai dan kewenangan untuk setiap akun.",
+     "D": "Kekuatan sandi tidak menjawab siapa yang berhak.",
+     "E": "Itu menguji kinerja, bukan kewenangan akses."
+    },
+    "shortcut": "Tujuan kewenangan: cocokkan akun dengan pegawai dan persetujuan.",
+    "trap": "Menguji desain padahal yang ditanya kondisi nyata."
+   }
+  },
+  {
+   "id": "2026-12-29-skb-9",
+   "subtest": "SKB",
+   "topic": "Tata kelola, risiko, pengendalian",
+   "question": "Setelah satu kali salah kirim surel, sebuah unit mewajibkan tiga tingkat persetujuan untuk semua surel keluar, termasuk undangan rapat rutin. Layanan menjadi lambat dan pegawai mulai memakai surel pribadi. Saran auditor yang paling tepat adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Memindahkan kewajiban persetujuan hanya kepada pegawai yang pernah salah kirim",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "Menghapus seluruh persetujuan karena terbukti menghambat kecepatan layanan unit",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "Menambah satu tingkat persetujuan lagi agar kesalahan pengiriman benar-benar hilang",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "Menjatuhkan sanksi kepada pemakai surel pribadi tanpa mengubah aturan persetujuan",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "Menilai ulang risiko tiap jenis surel dan memperketat hanya yang berdampak besar",
+     "score": 5
+    }
+   ],
+   "answer": "E",
+   "ref": "PP Nomor 60 Tahun 2008 tentang SPIP, unsur penilaian risiko dan kegiatan pengendalian",
+   "explanation": {
+    "concept": "Kegiatan pengendalian disusun sesuai hasil penilaian risiko dan mempertimbangkan biaya serta manfaatnya.",
+    "steps": [
+     "Kelompokkan surel menurut dampak.",
+     "Sesuaikan pengendalian.",
+     "Pantau apakah jalan pintas berkurang."
+    ],
+    "perOption": {
+     "A": "Risiko melekat pada jenis informasi, bukan pada satu orang.",
+     "B": "Sebagian surel tetap berisiko dan perlu dikendalikan.",
+     "C": "Menambah lapisan memperburuk hambatan dan jalan pintas.",
+     "D": "Akar masalahnya pengendalian yang tidak proporsional.",
+     "E": "Benar: pengendalian sebanding dengan risiko dan tidak mendorong jalan pintas."
+    },
+    "shortcut": "Pengendalian sebanding dengan risiko.",
+    "trap": "Mengira makin banyak persetujuan selalu makin aman."
+   }
+  },
+  {
+   "id": "2026-12-29-skb-10",
+   "subtest": "SKB",
+   "topic": "Tata kelola, risiko, pengendalian",
+   "question": "Sebuah instansi sudah memiliki prosedur pemeriksaan log keamanan mingguan. Auditor mendapati tidak seorang pun memastikan pemeriksaan itu dilakukan, dan beberapa bulan ternyata terlewat tanpa diketahui. Rekomendasi yang paling tepat adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Membeli perangkat keamanan baru tanpa menunjuk siapa yang membaca peringatannya",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "Mengandalkan audit inspektorat tahunan sebagai satu-satunya cara mengetahui kelalaian",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "Menulis ulang prosedur dengan bahasa yang lebih tegas lalu mengedarkannya kembali",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "Menetapkan reviu rutin oleh atasan yang berbukti, beserta tindak lanjut pengecualian",
+     "score": 5
+    },
+    {
+     "key": "E",
+     "text": "Meminta pelaksana membuat pernyataan tahunan bahwa log selalu sudah diperiksa",
+     "score": 0
+    }
+   ],
+   "answer": "D",
+   "ref": "PP Nomor 60 Tahun 2008 tentang SPIP, unsur pemantauan pengendalian intern",
+   "explanation": {
+    "concept": "Pemantauan pengendalian intern dilakukan berkelanjutan, lewat evaluasi terpisah, dan tindak lanjut rekomendasi.",
+    "steps": [
+     "Tunjuk penanggung jawab reviu.",
+     "Tetapkan bukti pelaksanaan.",
+     "Tindak lanjuti pengecualian."
+    ],
+    "perOption": {
+     "A": "Alat tanpa penanggung jawab mengulang masalah yang sama.",
+     "B": "Pemantauan adalah tanggung jawab manajemen dan tidak cukup setahun sekali.",
+     "C": "Masalahnya pelaksanaan tidak dipantau, bukan bunyi prosedur.",
+     "D": "Benar: pemantauan memastikan pengendalian berjalan dan penyimpangan cepat diketahui.",
+     "E": "Pernyataan sendiri setahun sekali tidak membuktikan pelaksanaan."
+    },
+    "shortcut": "Ada prosedur, tidak dicek: perkuat pemantauan.",
+    "trap": "Menyamakan keberadaan SOP dengan pengendalian yang berjalan."
+   }
+  },
+  {
+   "id": "2026-12-29-skb-11",
+   "subtest": "SKB",
+   "topic": "Risiko fraud",
+   "question": "Inspektorat menerima surel tanpa nama yang menyebut pejabat pengadaan TI menerima imbalan dari penyedia. Surel itu menyebut nomor kontrak dan tanggal pertemuan, tetapi tidak melampirkan bukti. Langkah awal yang paling tepat adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Menguji rinciannya secara tertutup lalu meneruskan sesuai mekanisme",
+     "score": 5
+    },
+    {
+     "key": "B",
+     "text": "Menyebutkan nama pejabat itu dalam laporan audit rutin sebagai penerima imbalan",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "Segera memanggil pejabat tersebut dan menunjukkan isi surel untuk mendengar penjelasan serta melihat reaksinya",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "Menghentikan seluruh pembayaran kepada penyedia sampai pengirim surel bersedia tampil",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "Membuang surel karena pengaduan tanpa identitas tidak dapat dipertanggungjawabkan",
+     "score": 0
+    }
+   ],
+   "answer": "A",
+   "ref": "Standar Audit Intern Pemerintah Indonesia (PER-01/AAIPI/DPN/2021), bagian kecakapan terkait risiko kecurangan",
+   "explanation": {
+    "concept": "Auditor harus cukup memahami risiko kecurangan untuk mengenali dan menangani indikasinya secara hati-hati.",
+    "steps": [
+     "Catat dan jaga kerahasiaan.",
+     "Uji rincian dengan dokumen.",
+     "Teruskan sesuai mekanisme untuk keputusan lanjutan."
+    ],
+    "perOption": {
+     "A": "Benar: informasi spesifik diuji dulu tanpa membocorkan penelaahan.",
+     "B": "Tuduhan belum terbukti tidak boleh dinyatakan sebagai fakta.",
+     "C": "Tindakan itu membuka peluang penghilangan bukti.",
+     "D": "Belum ada dasar, dan penghentian bukan wewenang auditor.",
+     "E": "Pengaduan anonim yang spesifik tetap layak ditelaah."
+    },
+    "shortcut": "Anonim tetapi spesifik: uji diam-diam.",
+    "trap": "Mengabaikan atau langsung menuduh."
+   }
+  },
+  {
+   "id": "2026-12-29-skb-12",
+   "subtest": "SKB",
+   "topic": "Risiko fraud",
+   "question": "Saat menguji penerimaan perangkat, auditor menemukan tanda tangan penerima pada beberapa berita acara tampak identik seperti hasil tempel. Nomor seri perangkat juga tidak ada di ruangan tujuan. Tindakan yang paling tepat adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Membawa pulang dokumen asli tanpa berita acara agar tidak diubah oleh siapa pun",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "Mengamankan salinan bukti dan melaporkan indikasi kepada pengendali untuk menentukan pendalaman",
+     "score": 5
+    },
+    {
+     "key": "C",
+     "text": "Meminta penyedia membuat berita acara baru agar berkas pengadaan menjadi rapi",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "Mengabaikannya karena pembayaran sudah lunas dan kontrak telah dinyatakan selesai",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "Menyatakan dalam rapat bahwa petugas penerima telah terbukti memalsukan dokumen",
+     "score": 0
+    }
+   ],
+   "answer": "B",
+   "ref": "Standar Audit Intern Pemerintah Indonesia (PER-01/AAIPI/DPN/2021), bagian kecermatan profesional terkait kecurangan",
+   "explanation": {
+    "concept": "Indikasi kecurangan ditangani dengan menjaga bukti dan melaporkan berjenjang.",
+    "steps": [
+     "Dokumentasikan anomali.",
+     "Amankan bukti sesuai prosedur.",
+     "Eskalasi untuk keputusan audit investigatif."
+    ],
+    "perOption": {
+     "A": "Pengambilan tanpa prosedur merusak keabsahan bukti.",
+     "B": "Benar: bukti dijaga dan keputusan investigasi diambil pihak berwenang.",
+     "C": "Dokumen pengganti dapat mengaburkan indikasi pemalsuan.",
+     "D": "Pembayaran selesai tidak menghapus indikasi kerugian.",
+     "E": "Kemiripan dan ketiadaan barang belum membuktikan pelaku."
+    },
+    "shortcut": "Indikasi: amankan dan eskalasi.",
+    "trap": "Menyimpulkan bersalah dari indikasi awal."
+   }
+  },
+  {
+   "id": "2026-12-29-skb-13",
+   "subtest": "SKB",
+   "topic": "Proses bisnis dan risiko",
+   "question": "Auditor akan menilai proses pendaftaran layanan daring yang melewati empat bagian. Prosedur tertulisnya sudah tiga tahun tidak diperbarui, dan tiap bagian menjelaskan alur yang berbeda. Cara paling tepat untuk memahami proses yang benar-benar berjalan adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mengikuti penjelasan bagian yang paling senior karena paling lama menangani layanan",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "Menggabungkan penjelasan keempat bagian menjadi satu bagan tanpa memeriksa bukti",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "Menyalin peta proses layanan sejenis dari instansi lain yang dianggap lebih maju",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "Memakai prosedur tertulis sebagai gambaran proses karena dokumen itu masih resmi",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "Menelusuri beberapa permohonan dari awal hingga akhir sambil mencocokkan buktinya",
+     "score": 5
+    }
+   ],
+   "answer": "E",
+   "ref": "Standar Audit Intern Pemerintah Indonesia (PER-01/AAIPI/DPN/2021), bagian perencanaan penugasan (pemahaman proses, risiko, dan pengendalian)",
+   "explanation": {
+    "concept": "Pemahaman proses bisnis menjadi dasar identifikasi risiko dan pengendalian.",
+    "steps": [
+     "Pilih beberapa transaksi.",
+     "Telusuri lintas bagian.",
+     "Petakan risiko dan pengendalian."
+    ],
+    "perOption": {
+     "A": "Satu sudut pandang belum tentu mencakup seluruh alur.",
+     "B": "Gabungan cerita yang bertentangan belum teruji.",
+     "C": "Proses instansi lain tidak menggambarkan kondisi di sini.",
+     "D": "Dokumen usang dapat tidak mencerminkan praktik.",
+     "E": "Benar: penelusuran memperlihatkan alur nyata dan titik pengendaliannya."
+    },
+    "shortcut": "Alur simpang siur: telusuri transaksinya.",
+    "trap": "Menganggap SOP sama dengan praktik."
+   }
+  },
+  {
+   "id": "2026-12-29-skb-14",
+   "subtest": "SKB",
+   "topic": "Proses bisnis dan risiko",
+   "question": "Setiap malam, data pembayaran pajak daerah dikirim otomatis dari aplikasi loket ke aplikasi akuntansi. Pada akhir bulan sering ada selisih, dan tidak ada pemberitahuan bila sebagian data gagal terkirim. Pengendalian yang paling tepat direkomendasikan adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Penggantian kata sandi kedua aplikasi secara lebih sering oleh seluruh pengguna",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "Penyesuaian angka di aplikasi akuntansi setiap akhir bulan agar sama dengan loket",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "Pencetakan seluruh transaksi untuk disimpan sebagai arsip di ruang keuangan",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "Pemindahan jadwal pengiriman data menjadi sebulan sekali agar lebih mudah diawasi",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "Rekonsiliasi harian antara kedua aplikasi, disertai peringatan bila pengiriman gagal",
+     "score": 5
+    }
+   ],
+   "answer": "E",
+   "ref": "PP Nomor 60 Tahun 2008 tentang SPIP, unsur kegiatan pengendalian atas pengelolaan sistem informasi",
+   "explanation": {
+    "concept": "Antarmuka sistem perlu pengendalian kelengkapan dan akurasi data.",
+    "steps": [
+     "Bandingkan jumlah dan nilai.",
+     "Beri peringatan bila gagal.",
+     "Selesaikan selisih beserta sebabnya."
+    ],
+    "perOption": {
+     "A": "Sandi tidak mendeteksi kegagalan pengiriman.",
+     "B": "Menyamakan angka menutupi penyebab selisih.",
+     "C": "Arsip cetak tanpa pencocokan tidak mendeteksi selisih.",
+     "D": "Frekuensi lebih jarang memperlambat deteksi.",
+     "E": "Benar: data yang hilang terdeteksi segera dan ditindaklanjuti."
+    },
+    "shortcut": "Antarmuka: rekonsiliasi dan notifikasi.",
+    "trap": "Memperbaiki saldo, bukan prosesnya."
+   }
+  },
+  {
+   "id": "2026-12-29-skb-15",
+   "subtest": "SKB",
+   "topic": "Metodologi pengawasan",
+   "question": "Auditor sengaja memilih 30 tagihan layanan TI bernilai terbesar dari sekitar 1.200 tagihan setahun dan menemukan 6 yang salah hitung. Dalam draf laporan tertulis bahwa 20 persen dari seluruh tagihan salah. Perbaikan yang paling tepat adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Membatasi simpulan pada yang diuji, atau menambah sampel acak",
+     "score": 5
+    },
+    {
+     "key": "B",
+     "text": "Mengganti angka persentase dengan kata sebagian besar supaya tidak diperdebatkan",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "Mempertahankan angka 20 persen karena tagihan terbesar mewakili sebagian besar nilai",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "Menghapus temuan karena pemilihan tagihan tidak dilakukan secara acak sejak awal",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "Mengalikan enam kesalahan dengan empat puluh lalu melaporkan 240 tagihan salah",
+     "score": 0
+    }
+   ],
+   "answer": "A",
+   "ref": "Standar Audit Intern Pemerintah Indonesia (PER-01/AAIPI/DPN/2021), bagian analisis dan evaluasi bukti penugasan",
+   "explanation": {
+    "concept": "Sampel bertujuan sah untuk menemukan kesalahan, bukan untuk memproyeksikan tingkat kesalahan populasi.",
+    "steps": [
+     "Kenali cara sampel dipilih.",
+     "Sesuaikan simpulan.",
+     "Perluas dengan sampel acak bila perlu."
+    ],
+    "perOption": {
+     "A": "Benar: pilihan bertujuan tidak dapat diproyeksikan ke seluruh populasi.",
+     "B": "Istilah kabur makin menyesatkan.",
+     "C": "Cakupan nilai tidak sama dengan keterwakilan jumlah tagihan.",
+     "D": "Kesalahan yang ditemukan tetap sah untuk tagihan itu.",
+     "E": "Itu juga proyeksi dari sampel yang tidak representatif."
+    },
+    "shortcut": "Dipilih sengaja: jangan digeneralisasi.",
+    "trap": "Menganggap nilai besar berarti representatif."
+   }
+  },
+  {
+   "id": "2026-12-29-skb-16",
+   "subtest": "SKB",
+   "topic": "Metodologi pengawasan",
+   "question": "Administrator menyatakan tambalan keamanan selalu dipasang paling lambat dua minggu setelah terbit. Ia menunjukkan jadwal pemeliharaan yang rapi sebagai bukti. Untuk menyimpulkan apakah pernyataan itu benar, auditor paling tepat …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bertanya kepada pengguna apakah aplikasi pernah terganggu oleh serangan selama setahun",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "Membandingkan tanggal terbit tambalan dengan catatan pemasangan dari sistem pada server yang diuji",
+     "score": 5
+    },
+    {
+     "key": "C",
+     "text": "Memeriksa anggaran pemeliharaan untuk memastikan biaya tambalan sudah direalisasikan",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "Meminta administrator membuat surat pernyataan bahwa semua tambalan tepat waktu",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "Menerima jadwal pemeliharaan karena disusun sebelum audit dan telah disetujui atasan",
+     "score": 0
+    }
+   ],
+   "answer": "B",
+   "ref": "Standar Audit Intern Pemerintah Indonesia (PER-01/AAIPI/DPN/2021), bagian pengumpulan bukti yang cukup dan andal",
+   "explanation": {
+    "concept": "Keterangan lisan perlu dikuatkan dengan bukti yang lebih andal.",
+    "steps": [
+     "Ambil daftar tambalan dan tanggal terbit.",
+     "Ambil catatan pemasangan dari sistem.",
+     "Hitung selisih hari."
+    ],
+    "perOption": {
+     "A": "Tidak adanya gangguan tidak membuktikan tambalan terpasang.",
+     "B": "Benar: catatan sistem menunjukkan kejadian sebenarnya.",
+     "C": "Realisasi biaya tidak menunjukkan waktu pemasangan.",
+     "D": "Pernyataan tertulis tetap berasal dari pihak yang diuji.",
+     "E": "Jadwal adalah rencana, bukan bukti pelaksanaan."
+    },
+    "shortcut": "Rencana bukan realisasi.",
+    "trap": "Menerima dokumen rapi sebagai bukti pelaksanaan."
+   }
+  },
+  {
+   "id": "2026-12-29-skb-17",
+   "subtest": "SKB",
+   "topic": "Kertas kerja audit",
+   "question": "Draf temuan berbunyi: \"Terdapat 14 akun pegawai pensiun yang masih aktif.\" Pimpinan unit mempertanyakan mengapa hal itu dianggap masalah dan apa yang harus diperbaiki. Penyempurnaan temuan yang paling tepat adalah menambahkan …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Kriteria yang dilanggar, penyebab, dan akibatnya, yang didukung bukti",
+     "score": 5
+    },
+    {
+     "key": "B",
+     "text": "Daftar lengkap nama pensiunan beserta alamat rumahnya di badan laporan audit",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "Perbandingan jumlah akun tersebut dengan instansi lain yang tidak pernah diaudit",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "Pendapat auditor bahwa pengelola akun kurang peduli terhadap keamanan informasi",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "Kutipan panjang seluruh peraturan keamanan informasi sebagai lampiran utama",
+     "score": 0
+    }
+   ],
+   "answer": "A",
+   "ref": "Standar Audit Intern Pemerintah Indonesia (PER-01/AAIPI/DPN/2021), bagian komunikasi hasil penugasan (unsur temuan)",
+   "explanation": {
+    "concept": "Temuan yang baik memuat kondisi, kriteria, sebab, dan akibat.",
+    "steps": [
+     "Kondisi sudah ada.",
+     "Tambahkan kriteria.",
+     "Telusuri sebab dan akibat."
+    ],
+    "perOption": {
+     "A": "Benar: unsur itu menjelaskan mengapa bermasalah dan arah rekomendasi.",
+     "B": "Data pribadi berlebihan tidak menjelaskan masalah.",
+     "C": "Perbandingan itu bukan kriteria dan tidak dapat diverifikasi.",
+     "D": "Penilaian pribadi tanpa bukti bukan unsur temuan.",
+     "E": "Kutipan panjang tidak menghubungkan kondisi dengan sebab dan akibat."
+    },
+    "shortcut": "Kondisi saja belum temuan lengkap.",
+    "trap": "Menambah banyak data, bukan penjelasan."
+   }
+  },
+  {
+   "id": "2026-12-29-skb-18",
+   "subtest": "SKB",
+   "topic": "Kertas kerja audit",
+   "question": "Sebulan setelah laporan terbit dan kertas kerja difinalkan, seorang auditor sadar bahwa satu catatan pengujian belum dimasukkan. Catatan itu mendukung temuan dan tidak mengubah simpulan. Cara paling tepat menambahkannya adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Membuat adendum bertanggal, beralasan, dan disetujui pengendali",
+     "score": 5
+    },
+    {
+     "key": "B",
+     "text": "Menerbitkan ulang laporan dengan nomor sama tanpa memberi tahu penerima laporan",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "Menyisipkannya ke berkas lama dengan tanggal mundur sesuai masa pekerjaan lapangan",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "Menimpa kertas kerja lama agar hanya tersisa satu versi yang paling lengkap",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "Menyimpannya di komputer pribadi dan menunjukkannya hanya bila ada yang bertanya",
+     "score": 0
+    }
+   ],
+   "answer": "A",
+   "ref": "Standar Audit Intern Pemerintah Indonesia (PER-01/AAIPI/DPN/2021), bagian pendokumentasian informasi",
+   "explanation": {
+    "concept": "Dokumentasi penugasan dikendalikan: perubahan diberi tanggal, alasan, dan persetujuan.",
+    "steps": [
+     "Jangan ubah versi final.",
+     "Buat adendum.",
+     "Peroleh persetujuan dan arsipkan."
+    ],
+    "perOption": {
+     "A": "Benar: perubahan setelah final harus dapat ditelusuri dan diotorisasi.",
+     "B": "Simpulan tidak berubah, dan penggantian diam-diam tidak dibenarkan.",
+     "C": "Memundurkan tanggal memalsukan jejak penugasan.",
+     "D": "Menimpa menghilangkan jejak perubahan.",
+     "E": "Bukti di luar arsip resmi tidak terkendali."
+    },
+    "shortcut": "Sesudah final: tambah secara terbuka.",
+    "trap": "Mengira niat melengkapi membenarkan tanggal mundur."
+   }
+  },
+  {
+   "id": "2026-12-29-skb-19",
+   "subtest": "SKB",
+   "topic": "Perubahan metodologi",
+   "question": "Inspektorat menerapkan pemeriksaan otomatis harian atas transaksi belanja. Pada minggu pertama muncul ribuan peringatan, sebagian besar transaksi yang sah, sehingga tidak satu pun sempat ditindaklanjuti. Langkah perbaikan yang paling tepat adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Menambah aturan baru sebanyak mungkin supaya tidak ada penyimpangan yang lolos",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "Mengalibrasi aturan, memprioritaskan menurut risiko, dan menunjuk penindak lanjut",
+     "score": 5
+    },
+    {
+     "key": "C",
+     "text": "Menghentikan pemeriksaan otomatis dan kembali sepenuhnya ke pengujian manual tahunan",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "Meneruskan seluruh peringatan kepada auditee sebagai daftar temuan resmi",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "Menutup semua peringatan bernilai kecil secara massal tanpa melihat polanya",
+     "score": 0
+    }
+   ],
+   "answer": "B",
+   "ref": "Standar Audit Intern Pemerintah Indonesia (PER-01/AAIPI/DPN/2021), bagian pengelolaan sumber daya dan metodologi pengawasan",
+   "explanation": {
+    "concept": "Metode baru perlu diuji, dikalibrasi, dan disertai alur tindak lanjut.",
+    "steps": [
+     "Analisis peringatan palsu.",
+     "Sempurnakan aturan dan prioritas.",
+     "Tetapkan penanggung jawab dan evaluasi berkala."
+    ],
+    "perOption": {
+     "A": "Aturan bertambah memperbanyak peringatan palsu.",
+     "B": "Benar: peringatan menjadi relevan dan ada yang bertanggung jawab.",
+     "C": "Masalah aturan dapat diperbaiki tanpa membuang manfaatnya.",
+     "D": "Peringatan belum diverifikasi bukan temuan.",
+     "E": "Nilai kecil berulang dapat menunjukkan pemecahan transaksi."
+    },
+    "shortcut": "Banjir peringatan: kalibrasi dan prioritaskan.",
+    "trap": "Menganggap banyak peringatan berarti pengawasan kuat."
+   }
+  },
+  {
+   "id": "2026-12-29-skb-20",
+   "subtest": "SKB",
+   "topic": "Perubahan metodologi",
+   "question": "Inspektorat mulai menerapkan audit jarak jauh. Untuk audit pusat data, auditee hanya mengirim foto ruangan dan daftar perangkat, sementara foto itu tidak menunjukkan waktu pengambilan. Keberadaan dan kondisi perangkat menjadi sasaran utama. Keputusan yang paling tepat adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Meminta auditee mengirim lebih banyak foto serupa sampai jumlahnya dianggap cukup",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "Menghapus keberadaan perangkat dari sasaran audit agar cukup memakai foto",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "Menambah inspeksi langsung atau pengamatan daring yang dikendalikan auditor",
+     "score": 5
+    },
+    {
+     "key": "D",
+     "text": "Menerima foto tersebut karena pedoman baru mengutamakan pemeriksaan tanpa kunjungan",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "Membatalkan seluruh penerapan audit jarak jauh untuk semua jenis penugasan",
+     "score": 0
+    }
+   ],
+   "answer": "C",
+   "ref": "Standar Audit Intern Pemerintah Indonesia (PER-01/AAIPI/DPN/2021), bagian perencanaan penugasan dan kecukupan bukti",
+   "explanation": {
+    "concept": "Perubahan cara audit tidak mengubah kewajiban memperoleh bukti yang cukup dan andal.",
+    "steps": [
+     "Nilai keandalan bukti.",
+     "Pilih verifikasi yang dikendalikan auditor.",
+     "Dokumentasikan keterbatasannya."
+    ],
+    "perOption": {
+     "A": "Menambah jumlah bukti lemah tidak menaikkan keandalannya.",
+     "B": "Sasaran utama tidak boleh dikorbankan demi kemudahan.",
+     "C": "Benar: metode disesuaikan agar bukti cukup dan andal.",
+     "D": "Cara jarak jauh tidak menurunkan syarat keandalan bukti.",
+     "E": "Keterbatasan satu prosedur tidak membatalkan metodenya."
+    },
+    "shortcut": "Jarak jauh boleh, bukti tetap harus kuat.",
+    "trap": "Menyamakan banyaknya bukti dengan keandalan."
+   }
+  }
+ ]
+}
