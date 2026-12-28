@@ -12,6 +12,7 @@ export default function Explain({ q, chosen }: { q: Question; chosen?: Key }) {
       <div><h3 className="font-semibold">Cara cepat</h3><p>{e.shortcut}</p></div>
       <div><h3 className="font-semibold">Jebakan</h3><p>{e.trap}</p></div>
       {q.ref && <div><h3 className="font-semibold">Dasar</h3><p>{q.ref}</p></div>}
+      {q.sumber && <div><h3 className="font-semibold">Sumber pola</h3><p>{q.sumber}</p></div>}
       <a href={report} target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center underline">Laporkan soal ini</a>
     </section>
   )

@@ -26,6 +26,9 @@ export function validatePack(pack, date, seen = new Map()) {
     if (text(q.id) && (!q.id.startsWith(`${date}-`) || (pack.type !== 'skb' && q.id.startsWith(`${date}-skb-`)))) at('id harus berawalan nama file')
     if (!(q.subtest in COUNTS[pack.type])) at('subtest salah')
     if (q.subtest === 'SKB' && !text(q.ref)) at('SKB wajib punya ref (dasar/sumber)')
+    // label asal pola soal SKD: wajib mulai 29 Des 2026, tanpa tautan (repo publik)
+    if (pack.type !== 'skb' && pack.date >= '2026-12-29' && !text(q.sumber)) at('soal SKD wajib punya sumber')
+    if (q.sumber !== undefined && (!text(q.sumber) || q.sumber.length > 100 || /https?:|drive\.google/i.test(q.sumber))) at('sumber harus label singkat tanpa tautan')
     if (!text(q.topic) || !text(q.question)) at('topic/question kosong')
     else {
       // figural boleh berteks sama asal gambarnya beda

@@ -25,3 +25,15 @@ test('menolak skor bertipe teks dan id yang tidak cocok dengan nama file', () =>
   const e = validatePack(p, harian).join()
   for (const m of [/skor harus angka/, /id harus berawalan/]) assert.match(e, m)
 })
+
+test('soal SKD baru wajib berlabel sumber tanpa tautan', () => {
+  const skd = readdirSync('public/data').find((f) => /^\d{4}-\d{2}-\d{2}\.json$/.test(f))
+  const p = JSON.parse(readFileSync(`public/data/${skd}`, 'utf8'))
+  p.date = '2026-12-29'
+  p.questions.forEach((q) => { q.sumber = 'Bukan dari ebook' })
+  delete p.questions[0].sumber
+  p.questions[1].sumber = 'https://drive.google.com/x'
+  const e = validatePack(p, '2026-12-29').join()
+  assert.match(e, /wajib punya sumber/)
+  assert.match(e, /tanpa tautan/)
+})
