@@ -1,0 +1,3099 @@
+{
+ "date": "2027-01-02",
+ "type": "harian",
+ "questions": [
+  {
+   "id": "2027-01-02-twk-1",
+   "subtest": "TWK",
+   "topic": "Integritas",
+   "question": "Saat memeriksa ulang rekap honor narasumber yang ia susun sendiri, Bayu menemukan satu nama dibayar dua kali. Belum ada orang lain yang mengetahuinya. Tindakan yang paling mencerminkan tanggung jawab adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Melaporkan kekeliruan itu, menyiapkan koreksi, dan menerima konsekuensinya",
+     "score": 5
+    },
+    {
+     "key": "B",
+     "text": "Menyampaikan bahwa kesalahan berasal dari daftar hadir yang diserahkan panitia",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "Menutup selisih dengan uang pribadi lalu membiarkan rekap lama apa adanya",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "Menunggu sampai pemeriksa menemukannya agar koreksi dilakukan sekali saja",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "Memotong honor narasumber itu pada kegiatan berikutnya tanpa memberi tahu siapa pun",
+     "score": 0
+    }
+   ],
+   "answer": "A",
+   "sumber": "Pola dari ebook Master hlm. 5",
+   "explanation": {
+    "concept": "Bertanggung jawab berarti memperbaiki kesalahan secara terbuka dan menerima konsekuensinya.",
+    "steps": [
+     "Kenali bahwa kesalahan dibuat sendiri.",
+     "Cari opsi yang memperbaiki sekaligus terbuka.",
+     "Singkirkan opsi yang menunda, menyembunyikan, atau menyalahkan."
+    ],
+    "perOption": {
+     "A": "Benar: Tanggung jawab tampak dari kemauan memperbaiki kesalahan sendiri beserta akibatnya.",
+     "B": "Salah: Mengalihkan kesalahan, bukan menanggung bagian sendiri.",
+     "C": "Salah: Dokumen tetap salah; jejak transaksi menjadi tidak benar.",
+     "D": "Salah: Menunda koreksi membiarkan kerugian berjalan padahal kesalahan sudah diketahui.",
+     "E": "Salah: Memperbaiki diam-diam tidak terbuka dan tidak sesuai prosedur keuangan."
+    },
+    "shortcut": "Cari kombinasi lapor, koreksi, dan tanggung akibat.",
+    "trap": "Mengganti dengan uang sendiri tampak mulia, tetapi catatan tetap keliru."
+   }
+  },
+  {
+   "id": "2027-01-02-twk-2",
+   "subtest": "TWK",
+   "topic": "Integritas",
+   "question": "Dimas diminta mengolah data keluhan warga dengan rumus yang belum pernah ia pakai. Tenggatnya tiga hari. Sikap mandiri yang paling tepat adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Menolak tugas karena tidak sesuai keahliannya",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "Menyerahkan seluruh pengolahan kepada rekan yang sudah mahir",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "Mengerjakan sendirian dan tidak bertanya walaupun ada hasil yang janggal",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "Mempelajari rumusnya, mencoba pada sebagian data, lalu meminta rekan memeriksa bagian yang masih ragu",
+     "score": 5
+    },
+    {
+     "key": "E",
+     "text": "Mengisi hasil dengan perkiraan agar laporan selesai lebih cepat",
+     "score": 0
+    }
+   ],
+   "answer": "D",
+   "sumber": "Pola dari ebook Master hlm. 5",
+   "explanation": {
+    "concept": "Mandiri adalah berupaya sendiri tanpa terus mengandalkan bantuan; bertanya seperlunya tetap sah.",
+    "steps": [
+     "Pisahkan antara mandiri dan menyendiri.",
+     "Pilih usaha sendiri yang disertai verifikasi."
+    ],
+    "perOption": {
+     "A": "Salah: Menutup kesempatan berusaha.",
+     "B": "Salah: Bergantung penuh pada orang lain.",
+     "C": "Salah: Mandiri bukan berarti membiarkan hasil yang salah.",
+     "D": "Benar: Ia berusaha sendiri lebih dulu dan tetap menjaga mutu hasil.",
+     "E": "Salah: Mengorbankan kejujuran dan ketelitian."
+    },
+    "shortcut": "Usaha dulu, bantuan hanya untuk yang macet.",
+    "trap": "Opsi 'tidak bertanya sama sekali' terdengar mandiri tetapi membahayakan mutu."
+   }
+  },
+  {
+   "id": "2027-01-02-twk-3",
+   "subtest": "TWK",
+   "topic": "Integritas",
+   "question": "Sebagai koordinator, Wulan mewajibkan timnya mencatat pemakaian kendaraan operasional. Suatu sore ia sendiri tergesa-gesa dan lupa mengisi. Tindakan yang paling menunjukkan konsistensi adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Membiarkan catatannya kosong karena sebagai koordinator ia sudah tahu tujuan pemakaian",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "Menghapus kewajiban pencatatan untuk semua orang agar adil",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "Meminta staf mengisikan catatannya dengan jam yang dikira-kira",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "Melengkapi catatannya sendiri begitu ingat dan memberi tahu tim bahwa aturan itu juga berlaku baginya",
+     "score": 5
+    },
+    {
+     "key": "E",
+     "text": "Mengisi catatan pada akhir bulan sekaligus dengan data seadanya",
+     "score": 0
+    }
+   ],
+   "answer": "D",
+   "sumber": "Pola dari ebook Master hlm. 5",
+   "explanation": {
+    "concept": "Integritas adalah kesesuaian antara apa yang dikatakan dan apa yang dilakukan.",
+    "steps": [
+     "Bandingkan aturan yang ia buat dengan perilakunya.",
+     "Pilih opsi yang memulihkan kesesuaian dengan jujur."
+    ],
+    "perOption": {
+     "A": "Salah: Memberi pengecualian untuk diri sendiri.",
+     "B": "Salah: Menurunkan standar demi menutupi kelalaian.",
+     "C": "Salah: Data rekaan dan beban dialihkan.",
+     "D": "Benar: Ucapan dan tindakan selaras, termasuk saat ia sendiri lalai.",
+     "E": "Salah: Terlambat dan tidak akurat."
+    },
+    "shortcut": "Pemimpin tunduk pada aturan buatannya.",
+    "trap": "Menghapus aturan tampak 'adil' tetapi lari dari konsistensi."
+   }
+  },
+  {
+   "id": "2027-01-02-twk-4",
+   "subtest": "TWK",
+   "topic": "Integritas",
+   "question": "Panitia lomba kampung memiliki sisa dana setelah acara selesai. Tindakan bendahara yang paling jujur adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Membagikan sisa dana kepada panitia inti sebagai pengganti lelah",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "Menyimpannya di rekening pribadi untuk acara tahun depan tanpa perlu diumumkan",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "Membuat nota tambahan agar laporan pemakaian tepat habis",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "Hanya menyampaikan sisa dana jika ada warga yang menanyakan",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "Mengumumkan rincian pemakaian beserta sisa dana dan menyerahkannya untuk diputuskan bersama",
+     "score": 5
+    }
+   ],
+   "answer": "E",
+   "sumber": "Pola dari ebook Master hlm. 5",
+   "explanation": {
+    "concept": "Jujur ditandai keterbukaan.",
+    "steps": [
+     "Cari unsur keterbukaan.",
+     "Pastikan keputusan atas dana melibatkan yang berhak."
+    ],
+    "perOption": {
+     "A": "Salah: Dana bukan milik panitia.",
+     "B": "Salah: Niat baik tanpa keterbukaan rawan disalahgunakan.",
+     "C": "Salah: Memalsukan bukti.",
+     "D": "Salah: Keterbukaan yang pasif menyembunyikan informasi.",
+     "E": "Benar: Keterbukaan adalah ciri utama kejujuran pengelola dana."
+    },
+    "shortcut": "Pilih yang mengumumkan tanpa diminta.",
+    "trap": "Menyimpan 'untuk tahun depan' tetap tidak transparan."
+   }
+  },
+  {
+   "id": "2027-01-02-twk-5",
+   "subtest": "TWK",
+   "topic": "Integritas",
+   "question": "Keluarga Anda menerima dua paket bantuan pangan karena tercatat ganda dalam daftar RT. Sikap yang paling tepat adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Menerima keduanya karena pendataan adalah urusan petugas",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "Mengembalikan paket kelebihan dan meminta petugas memperbaiki daftar",
+     "score": 5
+    },
+    {
+     "key": "C",
+     "text": "Mengunggah daftar penerima ke media sosial untuk menyindir petugas",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "Menyimpan paket kedua sampai ada yang memintanya",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "Memberikan sendiri paket kedua kepada tetangga pilihan Anda",
+     "score": 0
+    }
+   ],
+   "answer": "B",
+   "sumber": "Pola dari ebook Master hlm. 35",
+   "explanation": {
+    "concept": "Integritas menolak keuntungan yang bukan hak, sekalipun datang dari kesalahan pihak lain.",
+    "steps": [
+     "Identifikasi paket kedua bukan hak.",
+     "Kembalikan lewat jalur resmi dan koreksi data."
+    ],
+    "perOption": {
+     "A": "Salah: Mengambil yang bukan hak.",
+     "B": "Benar: Hak orang lain dikembalikan dan sumber kesalahannya dibetulkan.",
+     "C": "Salah: Membuka data warga dan tidak menyelesaikan masalah.",
+     "D": "Salah: Pasif dan tetap menahan hak orang lain.",
+     "E": "Salah: Peduli, tetapi penyaluran di luar wewenang dan daftar tetap salah."
+    },
+    "shortcut": "Kembalikan plus perbaiki data.",
+    "trap": "Menyalurkan sendiri terlihat baik tetapi melampaui kewenangan."
+   }
+  },
+  {
+   "id": "2027-01-02-twk-6",
+   "subtest": "TWK",
+   "topic": "Integritas",
+   "question": "Bu Ratih, ketua seksi, mengetahui keponakannya melamar sebagai tenaga kontrak di seksinya. Sikap yang paling adil adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Memberi nilai lebih rendah kepada keponakan agar tidak dituduh pilih kasih",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "Membocorkan kisi-kisi hanya kepada keponakan karena soal bersifat umum",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "Menyatakan hubungan keluarga itu dan meminta dikeluarkan dari tim penilai",
+     "score": 5
+    },
+    {
+     "key": "D",
+     "text": "Meminta rekan penilai lain meloloskannya agar ia tidak perlu ikut campur",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "Tetap menilai dengan janji dalam hati akan bersikap objektif",
+     "score": 0
+    }
+   ],
+   "answer": "C",
+   "sumber": "Pola dari ebook Master hlm. 5",
+   "explanation": {
+    "concept": "Adil berarti bertindak sesuai kewenangan dan tidak sewenang-wenang; benturan kepentingan harus diungkap.",
+    "steps": [
+     "Temukan benturan kepentingan.",
+     "Pilih pengungkapan dan pengunduran diri dari penilaian."
+    ],
+    "perOption": {
+     "A": "Salah: Tidak adil bagi pelamar itu.",
+     "B": "Salah: Perlakuan istimewa.",
+     "C": "Benar: Potensi benturan kepentingan diumumkan dan kewenangan tidak dipakai untuk diri sendiri.",
+     "D": "Salah: Intervensi tidak langsung.",
+     "E": "Salah: Benturan kepentingan tetap ada dan tidak diketahui orang lain."
+    },
+    "shortcut": "Ungkap lalu mundur dari keputusan.",
+    "trap": "Menghukum keponakan sendiri juga bentuk ketidakadilan."
+   }
+  },
+  {
+   "id": "2027-01-02-twk-7",
+   "subtest": "TWK",
+   "topic": "Nasionalisme",
+   "question": "Panitia pameran ingin menonjolkan identitas nasional dalam bentuk perilaku khas masyarakat, bukan kelengkapan negara. Tampilan yang paling sesuai adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Poster ejaan baku bahasa Indonesia",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "Dokumentasi warga bergotong royong membangun saluran air",
+     "score": 5
+    },
+    {
+     "key": "C",
+     "text": "Bingkai besar berisi gambar lambang negara",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "Rekaman paduan suara menyanyikan lagu kebangsaan",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "Deretan foto bendera negara dari berbagai upacara",
+     "score": 0
+    }
+   ],
+   "answer": "B",
+   "sumber": "Pola dari ebook Master hlm. 6",
+   "explanation": {
+    "concept": "Identitas nasional dapat dipilah menjadi kelengkapan negara, budaya, serta sikap dan perilaku.",
+    "steps": [
+     "Garis bawahi kata 'perilaku'.",
+     "Singkirkan simbol resmi negara."
+    ],
+    "perOption": {
+     "A": "Salah: Bahasa Indonesia tergolong kelengkapan negara.",
+     "B": "Benar: Gotong royong termasuk sikap atau perilaku khas.",
+     "C": "Salah: Lambang negara tergolong kelengkapan negara.",
+     "D": "Salah: Lagu kebangsaan tergolong kelengkapan negara.",
+     "E": "Salah: Bendera tergolong kelengkapan negara."
+    },
+    "shortcut": "Cari yang berupa tindakan orang.",
+    "trap": "Semua opsi bernuansa nasional, tetapi hanya satu berupa perilaku."
+   }
+  },
+  {
+   "id": "2027-01-02-twk-8",
+   "subtest": "TWK",
+   "topic": "Nasionalisme",
+   "question": "Sekelompok perajin lokal kalah bersaing karena pemasok besar dari luar daerah menguasai bahan baku. Mereka membentuk koperasi agar dapat membeli bersama. Semangat perhimpunan dagang masa pergerakan nasional yang paling mirip dengan langkah ini adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Memperkuat ekonomi pelaku lokal melalui persatuan agar mampu bersaing",
+     "score": 5
+    },
+    {
+     "key": "B",
+     "text": "Mengutamakan pertunjukan kesenian daerah di luar negeri",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "Mengusir semua pedagang pendatang dari pasar",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "Membentuk partai untuk merebut jabatan daerah",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "Menyerahkan pengaturan harga sepenuhnya kepada pemasok besar",
+     "score": 0
+    }
+   ],
+   "answer": "A",
+   "sumber": "Pola dari ebook Master hlm. 35",
+   "explanation": {
+    "concept": "Persatuan bangsa dapat dibangun lewat penguatan ekonomi bersama.",
+    "steps": [
+     "Tentukan bidang masalah: ekonomi.",
+     "Pilih semangat persatuan tanpa diskriminasi."
+    ],
+    "perOption": {
+     "A": "Benar: Inti gerakan dagang bumiputra awal adalah solidaritas ekonomi.",
+     "B": "Salah: Bidang kebudayaan, tidak menyentuh daya saing usaha.",
+     "C": "Salah: Bersaing bukan dengan pengusiran.",
+     "D": "Salah: Fokus kasus adalah penguatan usaha.",
+     "E": "Salah: Justru melemahkan posisi perajin."
+    },
+    "shortcut": "Masalah ekonomi, jawaban ekonomi.",
+    "trap": "Opsi pengusiran memakai dalih lokalitas tetapi memecah persatuan."
+   }
+  },
+  {
+   "id": "2027-01-02-twk-9",
+   "subtest": "TWK",
+   "topic": "Nasionalisme",
+   "question": "Dalam lokakarya, peserta dari berbagai daerah berbicara dengan logat masing-masing sehingga seorang peserta mengejeknya. Sebagai moderator, tanggapan yang paling sejalan dengan semangat kebangsaan adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mengajak peserta melihat ragam logat sebagai kekayaan dan tetap saling memastikan pesan dipahami",
+     "score": 5
+    },
+    {
+     "key": "B",
+     "text": "Membiarkan ejekan karena hanya bercanda",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "Meminta peserta berlogat kental menjadi pendengar saja",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "Mengelompokkan peserta menurut daerah asal agar tidak saling terganggu",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "Melarang semua logat daerah selama lokakarya",
+     "score": 0
+    }
+   ],
+   "answer": "A",
+   "sumber": "Pola dari ebook Master hlm. 36",
+   "explanation": {
+    "concept": "Bhinneka Tunggal Ika memandang perbedaan sebagai kekayaan dalam satu kesatuan.",
+    "steps": [
+     "Tolak ejekan.",
+     "Pilih yang merawat perbedaan dan pemahaman."
+    ],
+    "perOption": {
+     "A": "Benar: Keragaman dihargai sekaligus komunikasi dijaga.",
+     "B": "Salah: Perundungan merusak persatuan.",
+     "C": "Salah: Diskriminatif.",
+     "D": "Salah: Memisahkan, bukan menyatukan.",
+     "E": "Salah: Menekan identitas daerah."
+    },
+    "shortcut": "Pilih yang merangkul.",
+    "trap": "Bahasa persatuan tidak menghapus logat."
+   }
+  },
+  {
+   "id": "2027-01-02-twk-10",
+   "subtest": "TWK",
+   "topic": "Nasionalisme",
+   "question": "Dua negara sahabat Indonesia berselisih tentang pembagian air sungai lintas batas dan meminta pandangan delegasi Indonesia. Sikap yang paling sesuai dengan politik luar negeri bebas aktif adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mendorong perundingan damai tanpa memihak dan menawarkan bantuan sebagai penengah bila diterima kedua pihak",
+     "score": 5
+    },
+    {
+     "key": "B",
+     "text": "Menjatuhkan sanksi kepada kedua negara sampai mereka berdamai",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "Menolak berkomentar sama sekali karena bukan urusan Indonesia",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "Mengirim pasukan tanpa permintaan untuk menjaga sungai",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "Memihak negara yang nilai perdagangannya dengan Indonesia lebih besar",
+     "score": 0
+    }
+   ],
+   "answer": "A",
+   "sumber": "Pola dari ebook Master hlm. 36",
+   "explanation": {
+    "concept": "Politik luar negeri bebas aktif: tidak terikat blok dan aktif memajukan perdamaian.",
+    "steps": [
+     "Uji tiap opsi: bebas? aktif?",
+     "Pilih yang memenuhi keduanya."
+    ],
+    "perOption": {
+     "A": "Benar: Bebas tidak memihak, aktif ikut mengupayakan perdamaian.",
+     "B": "Salah: Tindakan sepihak yang memperkeruh.",
+     "C": "Salah: Tidak aktif.",
+     "D": "Salah: Campur tangan.",
+     "E": "Salah: Keberpihakan karena kepentingan sesaat."
+    },
+    "shortcut": "Damai, netral, berperan.",
+    "trap": "Diam total bukan 'bebas', melainkan pasif."
+   }
+  },
+  {
+   "id": "2027-01-02-twk-11",
+   "subtest": "TWK",
+   "topic": "Nasionalisme",
+   "question": "Urutan peristiwa yang tepat menurut fase perkembangan nasionalisme Indonesia adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sumpah Pemuda, Berdirinya Budi Utomo, Proklamasi Kemerdekaan",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "Berdirinya Budi Utomo, Proklamasi Kemerdekaan, Sumpah Pemuda",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "Berdirinya Budi Utomo, Sumpah Pemuda, Proklamasi Kemerdekaan",
+     "score": 5
+    },
+    {
+     "key": "D",
+     "text": "Proklamasi Kemerdekaan, Sumpah Pemuda, Berdirinya Budi Utomo",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "Sumpah Pemuda, Proklamasi Kemerdekaan, Berdirinya Budi Utomo",
+     "score": 0
+    }
+   ],
+   "answer": "C",
+   "sumber": "Pola dari ebook Master hlm. 6",
+   "explanation": {
+    "concept": "Kebangkitan organisasi modern mendahului ikrar persatuan, lalu kemerdekaan.",
+    "steps": [
+     "Ingat tahun 1908, 1928, 1945.",
+     "Susun menaik."
+    ],
+    "perOption": {
+     "A": "Salah: Budi Utomo lebih dulu daripada Sumpah Pemuda.",
+     "B": "Salah: Sumpah Pemuda mendahului proklamasi.",
+     "C": "Benar: Budi Utomo 1908, Sumpah Pemuda 1928, Proklamasi 1945.",
+     "D": "Salah: Urutan terbalik.",
+     "E": "Salah: Budi Utomo adalah awal, bukan akhir."
+    },
+    "shortcut": "8, 28, 45.",
+    "trap": "Jangan menukar 1908 dan 1928."
+   }
+  },
+  {
+   "id": "2027-01-02-twk-12",
+   "subtest": "TWK",
+   "topic": "Nasionalisme",
+   "question": "Sebuah desa ingin melestarikan tradisi panen sambil memakai teknologi baru. Langkah yang paling bijak adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Menolak semua teknologi agar tradisi tetap murni",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "Menghapus tradisi karena dianggap menghambat kemajuan",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "Menyatakan tradisi desa itu paling unggul dan menutup diri dari desa lain",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "Mengganti tradisi dengan festival luar negeri yang lebih populer",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "Mempertahankan nilai tradisi dan memakai teknologi untuk mendokumentasikan serta mengenalkannya kepada generasi muda",
+     "score": 5
+    }
+   ],
+   "answer": "E",
+   "sumber": "Pola dari ebook Master hlm. 36",
+   "explanation": {
+    "concept": "Nasionalisme menjaga jati diri tanpa menutup diri.",
+    "steps": [
+     "Cari opsi yang memadukan lestari dan adaptif."
+    ],
+    "perOption": {
+     "A": "Salah: Pertentangan yang tidak perlu.",
+     "B": "Salah: Kehilangan identitas.",
+     "C": "Salah: Sikap sempit.",
+     "D": "Salah: Menggeser budaya sendiri.",
+     "E": "Benar: Budaya dijaga dan teknologi dimanfaatkan."
+    },
+    "shortcut": "Bukan buang, bukan tutup diri.",
+    "trap": "Opsi 'paling unggul' adalah chauvinisme."
+   }
+  },
+  {
+   "id": "2027-01-02-twk-13",
+   "subtest": "TWK",
+   "topic": "Bela negara",
+   "question": "Saat jaringan listrik padam berhari-hari akibat banjir, beredar pesan yang menuduh kelompok tertentu menyabotase. Perwujudan bela negara yang paling tepat bagi warga adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Meneruskan pesan agar warga waspada",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "Menunggu tentara karena bela negara hanya urusan aparat",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "Memeriksa kabar ke sumber resmi, tidak meneruskan tuduhan, dan membantu penanganan sesuai kemampuan",
+     "score": 5
+    },
+    {
+     "key": "D",
+     "text": "Mengungsi diam-diam tanpa memberi tahu tetangga yang rentan",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "Mengajak warga mendatangi kelompok yang dituduh",
+     "score": 0
+    }
+   ],
+   "answer": "C",
+   "sumber": "Bukan dari ebook",
+   "explanation": {
+    "concept": "Bela negara dapat diwujudkan lewat profesi dan tindakan sehari-hari, termasuk menangkal kabar bohong.",
+    "steps": [
+     "Kenali dua ancaman: bencana dan hoaks.",
+     "Pilih yang menangani keduanya."
+    ],
+    "perOption": {
+     "A": "Salah: Menyebarkan tuduhan tanpa bukti.",
+     "B": "Salah: Bela negara melibatkan semua warga.",
+     "C": "Benar: Menjaga persatuan dan membantu sesama adalah bela negara nonfisik.",
+     "D": "Salah: Mengabaikan kepedulian.",
+     "E": "Salah: Main hakim sendiri."
+    },
+    "shortcut": "Verifikasi dan bantu.",
+    "trap": "'Waspada' dengan menyebar hoaks tetap merusak."
+   }
+  },
+  {
+   "id": "2027-01-02-twk-14",
+   "subtest": "TWK",
+   "topic": "Bela negara",
+   "question": "Seorang apoteker desa merasa tidak pernah membela negara karena tidak ikut latihan militer. Penjelasan yang paling tepat adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cukup membayar iuran warga maka kewajibannya selesai",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "Bela negara baru sah bila seseorang memanggul senjata",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "Bela negara hanya berlaku saat perang dinyatakan",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "Profesi kesehatan dikecualikan dari kewajiban bela negara",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "Memberikan layanan obat yang benar dan mengedukasi warga juga merupakan pengabdian dalam bela negara",
+     "score": 5
+    }
+   ],
+   "answer": "E",
+   "sumber": "Bukan dari ebook",
+   "explanation": {
+    "concept": "Bela negara mencakup pengabdian sesuai profesi, tidak hanya latihan militer.",
+    "steps": [
+     "Uji opsi yang mempersempit makna.",
+     "Pilih pengabdian profesi."
+    ],
+    "perOption": {
+     "A": "Salah: Iuran bukan pengganti sikap dan pengabdian.",
+     "B": "Salah: Terlalu sempit.",
+     "C": "Salah: Ancaman juga dapat bersifat nonmiliter.",
+     "D": "Salah: Tidak ada pengecualian semacam itu dalam pengertian bela negara.",
+     "E": "Benar: Pengabdian sesuai profesi termasuk bentuk bela negara."
+    },
+    "shortcut": "Profesi yang baik adalah kontribusi.",
+    "trap": "Kata 'hanya' dan 'baru sah' biasanya penanda opsi salah."
+   }
+  },
+  {
+   "id": "2027-01-02-twk-15",
+   "subtest": "TWK",
+   "topic": "Bela negara",
+   "question": "Koperasi desa hendak membeli seragam. Dengan mutu dan harga yang setara, pilihan yang paling mencerminkan cinta tanah air dalam ekonomi adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Membeli produk impor karena mereknya lebih bergengsi",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "Membeli produk lokal yang mutunya jelas buruk asalkan murah",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "Menunjuk usaha milik pengurus tanpa pembanding",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "Memesan dari penjahit lokal melalui proses pembelian yang terbuka",
+     "score": 5
+    },
+    {
+     "key": "E",
+     "text": "Menunda pembelian sampai harga impor turun",
+     "score": 0
+    }
+   ],
+   "answer": "D",
+   "sumber": "Bukan dari ebook",
+   "explanation": {
+    "concept": "Cinta produk dalam negeri sejalan dengan kepentingan nasional bila mutu dan proses dijaga.",
+    "steps": [
+     "Perhatikan syarat mutu dan harga setara.",
+     "Pilih lokal dengan proses terbuka."
+    ],
+    "perOption": {
+     "A": "Salah: Mengutamakan gengsi.",
+     "B": "Salah: Syarat soal adalah mutu setara; membeli mutu buruk merugikan anggota.",
+     "C": "Salah: Benturan kepentingan.",
+     "D": "Benar: Mendukung usaha dalam negeri tanpa meninggalkan tata kelola.",
+     "E": "Salah: Tidak mendukung produksi dalam negeri."
+    },
+    "shortcut": "Lokal plus transparan.",
+    "trap": "Produk milik pengurus memang lokal, tetapi prosesnya cacat."
+   }
+  },
+  {
+   "id": "2027-01-02-twk-16",
+   "subtest": "TWK",
+   "topic": "Empat konsensus kebangsaan",
+   "question": "Seorang pemuda menyetel musik keras pada tengah malam dan menolak ditegur dengan alasan itu hak asasinya. Alasan paling tepat untuk menyatakan sikapnya tidak selaras dengan Pancasila adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Musik tidak termasuk hal yang boleh dinikmati warga",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "Pelaksanaan hak seseorang harus menghormati hak orang lain",
+     "score": 5
+    },
+    {
+     "key": "C",
+     "text": "Tetangga yang lebih tua selalu berhak memerintah",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "Hak asasi hanya dimiliki oleh kelompok mayoritas",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "Jenis musiknya tidak disukai para tetangga",
+     "score": 0
+    }
+   ],
+   "answer": "B",
+   "sumber": "Pola dari ebook Master hlm. 35",
+   "explanation": {
+    "concept": "Nilai kemanusiaan menuntut keseimbangan hak dan kewajiban.",
+    "steps": [
+     "Pisahkan hak menikmati musik dari cara menggunakannya.",
+     "Pilih prinsip saling menghormati hak."
+    ],
+    "perOption": {
+     "A": "Salah: Menikmati musik sah saja.",
+     "B": "Benar: Hak selalu berdampingan dengan kewajiban menghormati sesama.",
+     "C": "Salah: Dasarnya bukan usia.",
+     "D": "Salah: Keliru; hak asasi milik semua orang.",
+     "E": "Salah: Selera bukan ukurannya."
+    },
+    "shortcut": "Hakku dibatasi hakmu.",
+    "trap": "Jangan memilih alasan selera."
+   }
+  },
+  {
+   "id": "2027-01-02-twk-17",
+   "subtest": "TWK",
+   "topic": "Empat konsensus kebangsaan",
+   "question": "Rapat warga memilih jadwal kerja bakti. Kelompok terbesar ingin Minggu pagi, padahal sebagian warga beribadah pada waktu itu. Penyelesaian yang paling sesuai dengan nilai musyawarah adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Memakai suara terbanyak seketika tanpa mendengar keberatan",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "Mewajibkan warga yang beribadah membayar denda",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "Membatalkan kerja bakti selamanya agar tidak ada yang tersinggung",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "Mencari waktu atau pembagian giliran yang dapat diterima bersama",
+     "score": 5
+    },
+    {
+     "key": "E",
+     "text": "Menyerahkan keputusan kepada warga paling kaya",
+     "score": 0
+    }
+   ],
+   "answer": "D",
+   "sumber": "Pola dari ebook Master hlm. 36",
+   "explanation": {
+    "concept": "Musyawarah untuk mufakat dan penghormatan kebebasan beribadah.",
+    "steps": [
+     "Identifikasi dua kepentingan.",
+     "Cari solusi yang mengakomodasi keduanya."
+    ],
+    "perOption": {
+     "A": "Salah: Mengabaikan musyawarah.",
+     "B": "Salah: Menghukum pelaksanaan ibadah.",
+     "C": "Salah: Menghindari masalah.",
+     "D": "Benar: Mufakat dicari dengan menghormati kebutuhan semua pihak.",
+     "E": "Salah: Tidak berkeadilan."
+    },
+    "shortcut": "Akomodasi sebelum voting.",
+    "trap": "Mayoritas tidak boleh menghapus hak ibadah minoritas."
+   }
+  },
+  {
+   "id": "2027-01-02-twk-18",
+   "subtest": "TWK",
+   "topic": "Bahasa Indonesia",
+   "question": "Kalimat yang efektif adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Kepada para peserta rapat diharapkan hadir tepat waktu.",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "Para peserta-peserta rapat diharapkan hadir tepat waktu.",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "Peserta rapat diharapkan agar supaya hadir tepat waktu.",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "Peserta rapat diharapkan hadir tepat pada waktunya sekali.",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "Peserta rapat diharapkan hadir tepat waktu.",
+     "score": 5
+    }
+   ],
+   "answer": "E",
+   "sumber": "Bukan dari ebook",
+   "explanation": {
+    "concept": "Kalimat efektif bersubjek jelas, hemat, dan logis.",
+    "steps": [
+     "Cari subjek.",
+     "Buang unsur berlebihan."
+    ],
+    "perOption": {
+     "A": "Salah: Kata 'kepada' membuat subjek hilang.",
+     "B": "Salah: Penanda jamak ganda.",
+     "C": "Salah: 'Agar' dan 'supaya' bermakna sama.",
+     "D": "Salah: Penambahan 'sekali' tidak logis.",
+     "E": "Benar: Subjek, predikat, dan keterangan jelas tanpa pemborosan."
+    },
+    "shortcut": "Coret opsi dengan kata ganda.",
+    "trap": "'Kepada' di awal sering menghapus subjek."
+   }
+  },
+  {
+   "id": "2027-01-02-twk-19",
+   "subtest": "TWK",
+   "topic": "Bahasa Indonesia",
+   "question": "Penulisan kata depan dan awalan yang seluruhnya tepat terdapat pada kalimat …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Berkas yang di simpan dilemari itu akan di kirim ke pusat.",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "Berkas yang disimpan di lemari itu akan dikirim ke pusat.",
+     "score": 5
+    },
+    {
+     "key": "C",
+     "text": "Berkas yang disimpan di lemari itu akan di kirim kepusat.",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "Berkas yang di simpan di lemari itu akan dikirim ke pusat.",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "Berkas yang disimpan dilemari itu akan dikirim kepusat.",
+     "score": 0
+    }
+   ],
+   "answer": "B",
+   "sumber": "Bukan dari ebook",
+   "explanation": {
+    "concept": "'di' dan 'ke' sebagai kata depan dipisah; 'di-' sebagai awalan disambung.",
+    "steps": [
+     "Uji: menunjukkan tempat berarti dipisah.",
+     "Uji: membentuk kata kerja pasif berarti disambung."
+    ],
+    "perOption": {
+     "A": "Salah: Awalan ditulis terpisah dan kata depan disambung.",
+     "B": "Benar: 'di lemari' dan 'ke pusat' dipisah; 'disimpan' dan 'dikirim' disambung.",
+     "C": "Salah: 'Dikirim' disambung dan 'ke pusat' dipisah.",
+     "D": "Salah: 'Disimpan' harus disambung.",
+     "E": "Salah: Kata depan 'di' dan 'ke' seharusnya terpisah."
+    },
+    "shortcut": "Tempat dipisah, kerja disambung.",
+    "trap": "Periksa semua, bukan hanya satu kata."
+   }
+  },
+  {
+   "id": "2027-01-02-twk-20",
+   "subtest": "TWK",
+   "topic": "Bahasa Indonesia",
+   "question": "Bacalah paragraf berikut. \"Bank sampah di RW 5 tidak hanya mengurangi tumpukan sampah. Warga memperoleh tabungan dari hasil pilahan. Anak-anak pun belajar membedakan sampah organik dan anorganik. Dengan demikian, bank sampah memberi manfaat beragam.\" Ide pokok paragraf tersebut adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sampah organik lebih berharga daripada anorganik",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "Warga memperoleh tabungan dari sampah",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "Bank sampah memberi berbagai manfaat bagi warga",
+     "score": 5
+    },
+    {
+     "key": "D",
+     "text": "Tumpukan sampah di RW 5 makin banyak",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "Anak-anak belajar memilah sampah",
+     "score": 0
+    }
+   ],
+   "answer": "C",
+   "sumber": "Bukan dari ebook",
+   "explanation": {
+    "concept": "Ide pokok memayungi semua kalimat penjelas.",
+    "steps": [
+     "Baca kalimat pertama dan terakhir.",
+     "Pilih yang mencakup semua rincian."
+    ],
+    "perOption": {
+     "A": "Salah: Tidak disebut dalam teks.",
+     "B": "Salah: Hanya satu gagasan penjelas.",
+     "C": "Benar: Dinyatakan pada kalimat penutup dan didukung seluruh kalimat.",
+     "D": "Salah: Bertentangan dengan isi.",
+     "E": "Salah: Gagasan penjelas."
+    },
+    "shortcut": "Kata 'dengan demikian' menandai simpulan.",
+    "trap": "Rincian yang benar belum tentu ide pokok."
+   }
+  },
+  {
+   "id": "2027-01-02-tiu-1",
+   "subtest": "TIU",
+   "topic": "Analogi verbal",
+   "question": "MESIN PENDINGIN : DINGIN = … : …",
+   "options": [
+    {
+     "key": "A",
+     "text": "KOMPOR : PANAS",
+     "score": 5
+    },
+    {
+     "key": "B",
+     "text": "PANAS : MATAHARI",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "TERMOS : AIR",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "PAYUNG : HUJAN",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "LAMPU : SAKELAR",
+     "score": 0
+    }
+   ],
+   "answer": "A",
+   "sumber": "Pola dari ebook Fokus TIU hlm. 2",
+   "explanation": {
+    "concept": "Hubungan alat dengan yang dihasilkannya; arah ruas harus sama.",
+    "steps": [
+     "Buat kalimat: mesin pendingin menghasilkan dingin.",
+     "Cari pasangan 'X menghasilkan Y'."
+    ],
+    "perOption": {
+     "A": "Benar: Kompor menghasilkan panas seperti mesin pendingin menghasilkan dingin.",
+     "B": "Salah: Arah hubungan terbalik.",
+     "C": "Salah: Termos menyimpan air, tidak menghasilkannya.",
+     "D": "Salah: Payung menahan hujan.",
+     "E": "Salah: Sakelar menyalakan lampu, bukan hasilnya."
+    },
+    "shortcut": "Uji kalimat yang sama pada opsi.",
+    "trap": "PANAS : MATAHARI benar isinya, salah arahnya."
+   }
+  },
+  {
+   "id": "2027-01-02-tiu-2",
+   "subtest": "TIU",
+   "topic": "Analogi verbal",
+   "question": "BINTANG : ASTRONOMI = … : …",
+   "options": [
+    {
+     "key": "A",
+     "text": "BURUNG : SANGKAR",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "OBAT : APOTEK",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "FOSIL : ARKEOLOG",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "SERANGGA : ENTOMOLOGI",
+     "score": 5
+    },
+    {
+     "key": "E",
+     "text": "ANTROPOLOGI : MANUSIA",
+     "score": 0
+    }
+   ],
+   "answer": "D",
+   "sumber": "Pola dari ebook Fokus TIU hlm. 3",
+   "explanation": {
+    "concept": "Objek kajian dengan cabang ilmunya.",
+    "steps": [
+     "Kalimat: bintang dipelajari dalam astronomi.",
+     "Cari objek lalu ilmu."
+    ],
+    "perOption": {
+     "A": "Salah: Hubungan tempat.",
+     "B": "Salah: Hubungan tempat penjualan.",
+     "C": "Salah: Arkeolog adalah orang, bukan cabang ilmu.",
+     "D": "Benar: Serangga dipelajari dalam entomologi.",
+     "E": "Salah: Terbalik."
+    },
+    "shortcut": "Objek di kiri, ilmu di kanan.",
+    "trap": "Bedakan nama ilmu dan nama ahli."
+   }
+  },
+  {
+   "id": "2027-01-02-tiu-3",
+   "subtest": "TIU",
+   "topic": "Analogi verbal",
+   "question": "Dosen : … = Koki : …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Gelar ; Resep",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "Buku ; Restoran",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "Kampus ; Pisau",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "Mahasiswa ; Dapur",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "Kuliah ; Masakan",
+     "score": 5
+    }
+   ],
+   "answer": "E",
+   "sumber": "Pola dari ebook Master hlm. 95",
+   "explanation": {
+    "concept": "Analogi ganda: kedua pasangan memakai hubungan yang sama (pelaku dan hasil kerjanya).",
+    "steps": [
+     "Coba tiap opsi dalam dua pasangan.",
+     "Pastikan jenis hubungannya identik."
+    ],
+    "perOption": {
+     "A": "Salah: Gelar bukan hasil kerja dosen.",
+     "B": "Salah: Alat dipasangkan dengan tempat.",
+     "C": "Salah: Tempat dipasangkan dengan alat.",
+     "D": "Salah: Penerima dipasangkan dengan tempat.",
+     "E": "Benar: Dosen memberikan kuliah seperti koki menghasilkan masakan."
+    },
+    "shortcut": "Hubungan kiri harus sama jenis dengan kanan.",
+    "trap": "Opsi berisi kata yang berkaitan tetapi jenis hubungannya berbeda."
+   }
+  },
+  {
+   "id": "2027-01-02-tiu-4",
+   "subtest": "TIU",
+   "topic": "Analogi verbal",
+   "question": "HAUS : MINUM = LELAH : …",
+   "options": [
+    {
+     "key": "A",
+     "text": "KERINGAT",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "ISTIRAHAT",
+     "score": 5
+    },
+    {
+     "key": "C",
+     "text": "BEKERJA",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "PEGAL",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "KASUR",
+     "score": 0
+    }
+   ],
+   "answer": "B",
+   "sumber": "Pola dari ebook Master hlm. 95",
+   "explanation": {
+    "concept": "Kondisi dengan tindakan untuk mengatasinya.",
+    "steps": [
+     "Haus diatasi dengan minum.",
+     "Lelah diatasi dengan …"
+    ],
+    "perOption": {
+     "A": "Salah: Gejala, bukan cara mengatasi.",
+     "B": "Benar: Lelah diatasi dengan istirahat.",
+     "C": "Salah: Justru penyebab lelah.",
+     "D": "Salah: Keadaan serupa, bukan tindakan.",
+     "E": "Salah: Benda, bukan tindakan."
+    },
+    "shortcut": "Cari kata kerja penawar.",
+    "trap": "Kasur terkait istirahat tetapi kelas katanya berbeda."
+   }
+  },
+  {
+   "id": "2027-01-02-tiu-5",
+   "subtest": "TIU",
+   "topic": "Silogisme",
+   "question": "(1) Jika alarm asap berbunyi, petugas memeriksa gedung. (2) Petugas tidak memeriksa gedung. Simpulan yang tepat adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Petugas sedang tidak bertugas",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "Gedung pasti bebas dari asap",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "Alarm asap berbunyi",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "Alarm asap tidak berbunyi",
+     "score": 5
+    },
+    {
+     "key": "E",
+     "text": "Tidak dapat ditarik simpulan",
+     "score": 0
+    }
+   ],
+   "answer": "D",
+   "sumber": "Pola dari ebook Master hlm. 96",
+   "explanation": {
+    "concept": "Penarikan tidak langsung (kontraposisi).",
+    "steps": [
+     "p: alarm berbunyi; q: gedung diperiksa.",
+     "Diketahui ~q, maka ~p."
+    ],
+    "perOption": {
+     "A": "Salah: Tidak didukung premis.",
+     "B": "Salah: Premis hanya berbicara tentang alarm.",
+     "C": "Salah: Bertentangan dengan premis.",
+     "D": "Benar: Modus tollens: p→q, bukan q, maka bukan p.",
+     "E": "Salah: Modus tollens menghasilkan simpulan sah."
+    },
+    "shortcut": "Tidak q berarti tidak p.",
+    "trap": "Alarm tidak berbunyi belum tentu tidak ada asap."
+   }
+  },
+  {
+   "id": "2027-01-02-tiu-6",
+   "subtest": "TIU",
+   "topic": "Silogisme",
+   "question": "Semua peminjam alat musik sanggar mengisi buku pinjam. Semua anggota tim gamelan adalah peminjam alat musik sanggar. Simpulan yang tepat adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sebagian anggota tim gamelan tidak mengisi buku pinjam",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "Semua pengisi buku pinjam adalah anggota tim gamelan",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "Semua anggota tim gamelan mengisi buku pinjam",
+     "score": 5
+    },
+    {
+     "key": "D",
+     "text": "Semua peminjam adalah anggota tim gamelan",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "Tidak ada anggota tim gamelan yang mengisi buku pinjam",
+     "score": 0
+    }
+   ],
+   "answer": "C",
+   "sumber": "Pola dari ebook Master hlm. 114",
+   "explanation": {
+    "concept": "Silogisme kategorial: A⊂B dan B⊂C maka A⊂C.",
+    "steps": [
+     "Gamelan ⊂ peminjam.",
+     "Peminjam ⊂ pengisi buku.",
+     "Maka gamelan ⊂ pengisi buku."
+    ],
+    "perOption": {
+     "A": "Salah: Bertentangan.",
+     "B": "Salah: Membalik himpunan.",
+     "C": "Benar: Tim gamelan termasuk peminjam, sedangkan semua peminjam mengisi buku.",
+     "D": "Salah: Membalik premis kedua.",
+     "E": "Salah: Kebalikan dari simpulan."
+    },
+    "shortcut": "Coret term tengah 'peminjam'.",
+    "trap": "Jangan membalik 'semua'."
+   }
+  },
+  {
+   "id": "2027-01-02-tiu-7",
+   "subtest": "TIU",
+   "topic": "Silogisme",
+   "question": "Semua bibit di rumah kaca diberi label. Tidak ada tanaman liar yang diberi label. Simpulan yang tepat adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Semua yang bukan tanaman liar diberi label",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "Sebagian tanaman liar adalah bibit di rumah kaca",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "Sebagian bibit di rumah kaca tidak diberi label",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "Semua tanaman berlabel adalah bibit di rumah kaca",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "Tidak ada tanaman liar yang merupakan bibit di rumah kaca",
+     "score": 5
+    }
+   ],
+   "answer": "E",
+   "sumber": "Pola dari ebook Master hlm. 115",
+   "explanation": {
+    "concept": "Premis universal negatif memisahkan dua himpunan.",
+    "steps": [
+     "Bibit → berlabel.",
+     "Liar → tidak berlabel.",
+     "Irisan bibit dan liar kosong."
+    ],
+    "perOption": {
+     "A": "Salah: Tidak dinyatakan.",
+     "B": "Salah: Bertentangan.",
+     "C": "Salah: Bertentangan dengan premis pertama.",
+     "D": "Salah: Membalik premis.",
+     "E": "Benar: Bibit berlabel, tanaman liar tidak berlabel, sehingga keduanya terpisah."
+    },
+    "shortcut": "Label jadi pemisah.",
+    "trap": "Berlabel tidak berarti pasti bibit."
+   }
+  },
+  {
+   "id": "2027-01-02-tiu-8",
+   "subtest": "TIU",
+   "topic": "Silogisme",
+   "question": "Semua pengunjung laboratorium wajib memakai jas lab. Sebagian pengunjung laboratorium membawa buku catatan. Simpulan yang tepat adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Semua pengunjung membawa buku catatan",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "Yang tidak membawa buku catatan tidak wajib memakai jas lab",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "Sebagian yang membawa buku catatan wajib memakai jas lab",
+     "score": 5
+    },
+    {
+     "key": "D",
+     "text": "Sebagian pengunjung tidak wajib memakai jas lab",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "Semua yang membawa buku catatan adalah pengunjung laboratorium",
+     "score": 0
+    }
+   ],
+   "answer": "C",
+   "sumber": "Pola dari ebook Peringkat 1 SKD hlm. 42",
+   "explanation": {
+    "concept": "Satu premis partikular menghasilkan simpulan partikular.",
+    "steps": [
+     "Ambil pengunjung yang membawa catatan.",
+     "Mereka wajib berjas."
+    ],
+    "perOption": {
+     "A": "Salah: Hanya sebagian.",
+     "B": "Salah: Kewajiban berlaku bagi semua pengunjung.",
+     "C": "Benar: Pengunjung yang membawa catatan tetap pengunjung, sehingga wajib berjas.",
+     "D": "Salah: Bertentangan.",
+     "E": "Salah: Orang lain juga bisa membawa catatan."
+    },
+    "shortcut": "Ada partikular: cari 'sebagian' yang tidak melanggar premis umum.",
+    "trap": "'Sebagian' tidak boleh dinaikkan menjadi 'semua'."
+   }
+  },
+  {
+   "id": "2027-01-02-tiu-9",
+   "subtest": "TIU",
+   "topic": "Silogisme",
+   "question": "Hanya pemegang kartu anggota yang boleh meminjam kamera. Semua fotografer klub boleh meminjam kamera. Ratna tidak memegang kartu anggota. Pernyataan yang pasti benar adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Semua pemegang kartu adalah fotografer klub",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "Ratna adalah fotografer klub tanpa kartu",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "Semua pemegang kartu boleh meminjam kamera",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "Ratna boleh meminjam kamera",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "Ratna bukan fotografer klub",
+     "score": 5
+    }
+   ],
+   "answer": "E",
+   "sumber": "Pola dari ebook Peringkat 1 SKD hlm. 40",
+   "explanation": {
+    "concept": "'Hanya A yang B' berarti B → A.",
+    "steps": [
+     "Fotografer → boleh pinjam → punya kartu.",
+     "Ratna tidak punya kartu.",
+     "Maka ia bukan fotografer."
+    ],
+    "perOption": {
+     "A": "Salah: Membalik rantai.",
+     "B": "Salah: Mustahil menurut premis.",
+     "C": "Salah: 'Hanya' memberi syarat perlu, bukan syarat cukup.",
+     "D": "Salah: Tanpa kartu tidak boleh.",
+     "E": "Benar: 'Hanya kartu yang boleh' berarti boleh → punya kartu. Fotografer → boleh → punya kartu."
+    },
+    "shortcut": "Ubah 'hanya' menjadi implikasi terbalik.",
+    "trap": "Punya kartu belum menjamin boleh meminjam."
+   }
+  },
+  {
+   "id": "2027-01-02-tiu-10",
+   "subtest": "TIU",
+   "topic": "Penalaran analitis",
+   "question": "Rani lebih teliti daripada Sony, tetapi kurang teliti daripada Tia. Umar lebih teliti daripada Tia. Urutan dari yang paling teliti adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sony, Rani, Tia, Umar",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "Umar, Tia, Rani, Sony",
+     "score": 5
+    },
+    {
+     "key": "C",
+     "text": "Tia, Umar, Rani, Sony",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "Umar, Tia, Sony, Rani",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "Umar, Rani, Tia, Sony",
+     "score": 0
+    }
+   ],
+   "answer": "B",
+   "sumber": "Pola dari ebook Peringkat 1 SKD hlm. 44",
+   "explanation": {
+    "concept": "Susun ketidaksamaan menjadi satu rantai.",
+    "steps": [
+     "Tia > Rani > Sony.",
+     "Umar > Tia.",
+     "Gabungkan."
+    ],
+    "perOption": {
+     "A": "Salah: Urutan dari yang paling tidak teliti.",
+     "B": "Benar: Umar > Tia > Rani > Sony.",
+     "C": "Salah: Umar lebih teliti daripada Tia.",
+     "D": "Salah: Rani lebih teliti daripada Sony.",
+     "E": "Salah: Tia lebih teliti daripada Rani."
+    },
+    "shortcut": "Pakai tanda >.",
+    "trap": "'Kurang teliti' membalik arah."
+   }
+  },
+  {
+   "id": "2027-01-02-tiu-11",
+   "subtest": "TIU",
+   "topic": "Penalaran analitis",
+   "question": "Beni lebih tua daripada Cahya. Dodo lebih muda daripada Cahya. Beni lebih muda daripada Arum. Eko lebih tua daripada Arum. Orang termuda kedua adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Eko",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "Beni",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "Cahya",
+     "score": 5
+    },
+    {
+     "key": "D",
+     "text": "Dodo",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "Arum",
+     "score": 0
+    }
+   ],
+   "answer": "C",
+   "sumber": "Pola dari ebook Peringkat 1 SKD hlm. 45",
+   "explanation": {
+    "concept": "Rantai urutan usia.",
+    "steps": [
+     "Beni > Cahya > Dodo.",
+     "Eko > Arum > Beni.",
+     "Gabungkan dan hitung dari bawah."
+    ],
+    "perOption": {
+     "A": "Salah: Eko tertua.",
+     "B": "Salah: Beni berada di tengah.",
+     "C": "Benar: Urutan tua ke muda: Eko, Arum, Beni, Cahya, Dodo.",
+     "D": "Salah: Dodo adalah yang termuda.",
+     "E": "Salah: Arum tertua kedua."
+    },
+    "shortcut": "Satu garis dari tua ke muda.",
+    "trap": "Yang ditanya termuda kedua, bukan termuda."
+   }
+  },
+  {
+   "id": "2027-01-02-tiu-12",
+   "subtest": "TIU",
+   "topic": "Penalaran analitis",
+   "question": "Empat tim dibandingkan jumlah berkas yang selesai. Tim P lebih banyak daripada Tim Q. Tim R sama banyak dengan Tim Q. Tim S lebih banyak daripada Tim P. Pernyataan yang pasti benar adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tim R menyelesaikan berkas lebih banyak daripada Tim P",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "Tim Q menyelesaikan berkas paling banyak",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "Tim P sama banyak dengan Tim R",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "Selisih Tim S dan Tim P sama dengan selisih Tim P dan Tim Q",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "Tim S menyelesaikan berkas lebih banyak daripada Tim R",
+     "score": 5
+    }
+   ],
+   "answer": "E",
+   "sumber": "Pola dari ebook Fokus TIU hlm. 66",
+   "explanation": {
+    "concept": "Model perbandingan: pakai <, >, =.",
+    "steps": [
+     "P > Q.",
+     "R = Q.",
+     "S > P."
+    ],
+    "perOption": {
+     "A": "Salah: P > Q = R, jadi R lebih sedikit.",
+     "B": "Salah: S paling banyak.",
+     "C": "Salah: P lebih banyak daripada R.",
+     "D": "Salah: Besar selisih tidak diketahui.",
+     "E": "Benar: S > P > Q = R, jadi S > R."
+    },
+    "shortcut": "Rantai: S > P > Q = R.",
+    "trap": "Data urutan tidak memberi besar selisih."
+   }
+  },
+  {
+   "id": "2027-01-02-tiu-13",
+   "subtest": "TIU",
+   "topic": "Deret huruf",
+   "question": "D, I, N, S, …, …",
+   "options": [
+    {
+     "key": "A",
+     "text": "X, B",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "X, D",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "Y, D",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "X, C",
+     "score": 5
+    },
+    {
+     "key": "E",
+     "text": "W, B",
+     "score": 0
+    }
+   ],
+   "answer": "D",
+   "sumber": "Pola dari ebook Peringkat 1 SKD hlm. 40",
+   "explanation": {
+    "concept": "Deret huruf memakai nomor urut alfabet.",
+    "steps": [
+     "D=4, I=9, N=14, S=19.",
+     "+5: 24 = X, 29−26 = 3 = C."
+    ],
+    "perOption": {
+     "A": "Salah: Suku kedua hanya maju 4.",
+     "B": "Salah: Suku kedua maju 6.",
+     "C": "Salah: Itu lompatan 6.",
+     "D": "Benar: Setiap huruf maju 5; setelah Z kembali ke A: S→X→C.",
+     "E": "Salah: Itu lompatan 4."
+    },
+    "shortcut": "Tambah 5, kurangi 26 bila lewat.",
+    "trap": "Lupa kembali ke A setelah Z."
+   }
+  },
+  {
+   "id": "2027-01-02-tiu-14",
+   "subtest": "TIU",
+   "topic": "Deret angka",
+   "question": "3, 4, 6, 9, 13, 18, …, …",
+   "options": [
+    {
+     "key": "A",
+     "text": "24, 31",
+     "score": 5
+    },
+    {
+     "key": "B",
+     "text": "25, 33",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "24, 30",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "23, 29",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "23, 31",
+     "score": 0
+    }
+   ],
+   "answer": "A",
+   "sumber": "Bukan dari ebook",
+   "explanation": {
+    "concept": "Deret bertingkat.",
+    "steps": [
+     "Selisih: 1,2,3,4,5.",
+     "18+6=24; 24+7=31."
+    ],
+    "perOption": {
+     "A": "Benar: Selisih naik 1, 2, 3, 4, 5, lalu 6 dan 7.",
+     "B": "Salah: Selisih mulai dari 7.",
+     "C": "Salah: Selisih kedua hanya 6.",
+     "D": "Salah: Selisih 5 diulang.",
+     "E": "Salah: Suku pertama salah."
+    },
+    "shortcut": "Tulis selisih di bawah deret.",
+    "trap": "Jangan mengulang selisih terakhir."
+   }
+  },
+  {
+   "id": "2027-01-02-tiu-15",
+   "subtest": "TIU",
+   "topic": "Berhitung",
+   "question": "Hasil dari 2 2/5 + 0,6 × 3/4 − 15% adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "2,7",
+     "score": 5
+    },
+    {
+     "key": "B",
+     "text": "3,0",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "2,1",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "2,25",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "2,85",
+     "score": 0
+    }
+   ],
+   "answer": "A",
+   "sumber": "Pola dari ebook Master hlm. 99",
+   "explanation": {
+    "concept": "Ubah ke desimal, kali dulu, lalu tambah-kurang.",
+    "steps": [
+     "2 2/5 = 2,4.",
+     "0,6 × 0,75 = 0,45.",
+     "2,4 + 0,45 − 0,15 = 2,7."
+    ],
+    "perOption": {
+     "A": "Benar: 2,4 + 0,45 − 0,15 = 2,7.",
+     "B": "Salah: Pengurang ditambahkan.",
+     "C": "Salah: Tanda suku 0,45 terbalik dan hasil keliru.",
+     "D": "Salah: Perkalian tidak didahulukan dengan benar.",
+     "E": "Salah: Pengurang 15% terlupa."
+    },
+    "shortcut": "Semua ke desimal.",
+    "trap": "Mengerjakan dari kiri tanpa mendahulukan perkalian."
+   }
+  },
+  {
+   "id": "2027-01-02-tiu-16",
+   "subtest": "TIU",
+   "topic": "Berhitung",
+   "question": "Nilai dari 4.235 : 55 : 7/11 adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "539",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "77",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "121",
+     "score": 5
+    },
+    {
+     "key": "D",
+     "text": "847",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "49",
+     "score": 0
+    }
+   ],
+   "answer": "C",
+   "sumber": "Pola dari ebook Master hlm. 154",
+   "explanation": {
+    "concept": "Pembagian berurutan dikerjakan dari kiri; bagi pecahan = kali kebalikan.",
+    "steps": [
+     "4.235 : 55 = 77.",
+     "77 × 11/7 = 121."
+    ],
+    "perOption": {
+     "A": "Salah: Hanya dikalikan 7.",
+     "B": "Salah: Berhenti sebelum pembagian terakhir.",
+     "C": "Benar: 4.235 : 55 = 77; 77 : 7/11 = 121.",
+     "D": "Salah: Hanya dikalikan 11.",
+     "E": "Salah: Mengalikan dengan 7/11."
+    },
+    "shortcut": "Sederhanakan 77 dengan 7.",
+    "trap": "Jangan membagi 55 dengan 7/11 lebih dulu karena tidak ada tanda kurung."
+   }
+  },
+  {
+   "id": "2027-01-02-tiu-17",
+   "subtest": "TIU",
+   "topic": "Perbandingan kuantitatif",
+   "question": "Diketahui x = rata-rata dari 14, 18, 22, 26 dan y = median dari 11, 25, 19, 31, 17. Hubungan yang tepat adalah …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Jumlah x dan y sama dengan 40",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "Hubungan x dan y tidak dapat ditentukan",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "x sama dengan y",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "x lebih besar daripada y",
+     "score": 5
+    },
+    {
+     "key": "E",
+     "text": "x lebih kecil daripada y",
+     "score": 0
+    }
+   ],
+   "answer": "D",
+   "sumber": "Bukan dari ebook",
+   "explanation": {
+    "concept": "Hitung kedua besaran lalu bandingkan.",
+    "steps": [
+     "x = 20.",
+     "Urutkan data y; median 19.",
+     "20 > 19."
+    ],
+    "perOption": {
+     "A": "Salah: Jumlahnya 39.",
+     "B": "Salah: Semua data diketahui.",
+     "C": "Salah: Keduanya berbeda.",
+     "D": "Benar: x = 80/4 = 20, sedangkan median data terurut 11,17,19,25,31 adalah 19.",
+     "E": "Salah: 20 lebih besar dari 19."
+    },
+    "shortcut": "Rata-rata deret aritmetika = rata-rata suku ujung.",
+    "trap": "Median harus diambil setelah data diurutkan."
+   }
+  },
+  {
+   "id": "2027-01-02-tiu-18",
+   "subtest": "TIU",
+   "topic": "Figural serial",
+   "question": "Gambar yang tepat untuk menggantikan tanda tanya pada urutan berikut adalah …",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 100\" width=\"400\" height=\"100\"><rect x=\"10\" y=\"10\" width=\"80\" height=\"80\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"16\" y=\"16\" width=\"22\" height=\"22\" fill=\"#000\"/><line x1=\"42\" y1=\"38\" x2=\"42\" y2=\"62\" stroke=\"#000\" stroke-width=\"3\"/><rect x=\"110\" y=\"10\" width=\"80\" height=\"80\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"162\" y=\"16\" width=\"22\" height=\"22\" fill=\"#000\"/><line x1=\"142\" y1=\"38\" x2=\"142\" y2=\"62\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"148\" y1=\"38\" x2=\"148\" y2=\"62\" stroke=\"#000\" stroke-width=\"3\"/><rect x=\"210\" y=\"10\" width=\"80\" height=\"80\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"262\" y=\"62\" width=\"22\" height=\"22\" fill=\"#000\"/><line x1=\"242\" y1=\"38\" x2=\"242\" y2=\"62\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"248\" y1=\"38\" x2=\"248\" y2=\"62\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"254\" y1=\"38\" x2=\"254\" y2=\"62\" stroke=\"#000\" stroke-width=\"3\"/><rect x=\"310\" y=\"10\" width=\"80\" height=\"80\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"350\" y=\"62\" font-size=\"32\" text-anchor=\"middle\">?</text></svg>",
+   "options": [
+    {
+     "key": "A",
+     "text": "Persegi hitam di pojok kiri bawah dengan 4 garis",
+     "score": 5
+    },
+    {
+     "key": "B",
+     "text": "Persegi hitam di pojok kiri bawah dengan 3 garis",
+     "score": 0
+    },
+    {
+     "key": "C",
+     "text": "Persegi hitam di pojok kiri bawah dengan 5 garis",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "Persegi hitam di pojok kiri atas dengan 4 garis",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "Persegi hitam di pojok kanan bawah dengan 4 garis",
+     "score": 0
+    }
+   ],
+   "answer": "A",
+   "sumber": "Bukan dari ebook",
+   "explanation": {
+    "concept": "Dua atribut berubah serentak.",
+    "steps": [
+     "Posisi: kiri atas, kanan atas, kanan bawah, lalu kiri bawah.",
+     "Garis: 1, 2, 3, lalu 4."
+    ],
+    "perOption": {
+     "A": "Benar: Persegi hitam berpindah searah jarum jam dan garis bertambah satu.",
+     "B": "Salah: Garis belum bertambah.",
+     "C": "Salah: Garis bertambah dua.",
+     "D": "Salah: Melompat dua posisi.",
+     "E": "Salah: Posisi belum berpindah."
+    },
+    "shortcut": "Cek posisi lalu hitung garis.",
+    "trap": "Putaran searah jarum jam, bukan diagonal."
+   }
+  },
+  {
+   "id": "2027-01-02-tiu-19",
+   "subtest": "TIU",
+   "topic": "Figural analogi",
+   "question": "Hubungan gambar pertama dengan kedua sama dengan hubungan gambar ketiga dengan …",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 100\" width=\"400\" height=\"100\"><rect x=\"10\" y=\"10\" width=\"80\" height=\"80\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><polygon points=\"50,18 18,72 82,72\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"50\" r=\"9\" fill=\"#000\" stroke=\"#000\" stroke-width=\"3\"/><rect x=\"100\" y=\"10\" width=\"80\" height=\"80\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"140\" cy=\"50\" r=\"32\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3\"/><polygon points=\"140,39 129,58 151,58\" fill=\"#000\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"200\" y=\"58\" font-size=\"24\" text-anchor=\"middle\">::</text><rect x=\"220\" y=\"10\" width=\"80\" height=\"80\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"260\" cy=\"50\" r=\"32\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3\"/><rect x=\"251\" y=\"41\" width=\"18\" height=\"18\" fill=\"#000\" stroke=\"#000\" stroke-width=\"3\"/><rect x=\"310\" y=\"10\" width=\"80\" height=\"80\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"350\" y=\"62\" font-size=\"32\" text-anchor=\"middle\">?</text></svg>",
+   "options": [
+    {
+     "key": "A",
+     "text": "Persegi hitam besar berisi lingkaran putih kecil",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "Persegi besar berisi lingkaran hitam kecil",
+     "score": 5
+    },
+    {
+     "key": "C",
+     "text": "Segitiga besar berisi lingkaran hitam kecil",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "Lingkaran besar berisi persegi hitam kecil",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "Persegi besar berisi lingkaran putih kecil",
+     "score": 0
+    }
+   ],
+   "answer": "B",
+   "sumber": "Bukan dari ebook",
+   "explanation": {
+    "concept": "Pertukaran bentuk luar-dalam.",
+    "steps": [
+     "Gambar 1: segitiga berisi lingkaran hitam.",
+     "Gambar 2: lingkaran berisi segitiga hitam.",
+     "Terapkan pada lingkaran berisi persegi."
+    ],
+    "perOption": {
+     "A": "Salah: Warna luar tidak berubah pada contoh.",
+     "B": "Benar: Bentuk luar dan dalam bertukar; bentuk dalam tetap hitam.",
+     "C": "Salah: Memakai bentuk dari pasangan pertama.",
+     "D": "Salah: Sama dengan gambar ketiga, tidak bertukar.",
+     "E": "Salah: Bentuk dalam harus hitam."
+    },
+    "shortcut": "Tukar nama bentuk, warna tetap.",
+    "trap": "Warna mengikuti posisi, bukan bentuk."
+   }
+  },
+  {
+   "id": "2027-01-02-tiu-20",
+   "subtest": "TIU",
+   "topic": "Penalaran matriks",
+   "question": "Perhatikan pola pada kotak 3 × 3. Isi kotak bertanda tanya adalah …",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 280\" width=\"280\" height=\"280\"><rect x=\"10\" y=\"10\" width=\"80\" height=\"80\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"30\" cy=\"34\" r=\"6\" fill=\"#000\"/><rect x=\"100\" y=\"10\" width=\"80\" height=\"80\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"120\" cy=\"34\" r=\"6\" fill=\"#000\"/><circle cx=\"140\" cy=\"34\" r=\"6\" fill=\"#000\"/><rect x=\"190\" y=\"10\" width=\"80\" height=\"80\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"210\" cy=\"34\" r=\"6\" fill=\"#000\"/><circle cx=\"230\" cy=\"34\" r=\"6\" fill=\"#000\"/><circle cx=\"250\" cy=\"34\" r=\"6\" fill=\"#000\"/><rect x=\"10\" y=\"100\" width=\"80\" height=\"80\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"30\" cy=\"124\" r=\"6\" fill=\"#000\"/><circle cx=\"50\" cy=\"124\" r=\"6\" fill=\"#000\"/><rect x=\"100\" y=\"100\" width=\"80\" height=\"80\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"120\" cy=\"124\" r=\"6\" fill=\"#000\"/><circle cx=\"140\" cy=\"124\" r=\"6\" fill=\"#000\"/><circle cx=\"160\" cy=\"124\" r=\"6\" fill=\"#000\"/><rect x=\"190\" y=\"100\" width=\"80\" height=\"80\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"210\" cy=\"124\" r=\"6\" fill=\"#000\"/><circle cx=\"230\" cy=\"124\" r=\"6\" fill=\"#000\"/><circle cx=\"250\" cy=\"124\" r=\"6\" fill=\"#000\"/><circle cx=\"210\" cy=\"146\" r=\"6\" fill=\"#000\"/><circle cx=\"230\" cy=\"146\" r=\"6\" fill=\"#000\"/><rect x=\"10\" y=\"190\" width=\"80\" height=\"80\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"30\" cy=\"214\" r=\"6\" fill=\"#000\"/><circle cx=\"50\" cy=\"214\" r=\"6\" fill=\"#000\"/><circle cx=\"70\" cy=\"214\" r=\"6\" fill=\"#000\"/><rect x=\"100\" y=\"190\" width=\"80\" height=\"80\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"120\" cy=\"214\" r=\"6\" fill=\"#000\"/><circle cx=\"140\" cy=\"214\" r=\"6\" fill=\"#000\"/><circle cx=\"160\" cy=\"214\" r=\"6\" fill=\"#000\"/><circle cx=\"120\" cy=\"236\" r=\"6\" fill=\"#000\"/><rect x=\"190\" y=\"190\" width=\"80\" height=\"80\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"230\" y=\"242\" font-size=\"32\" text-anchor=\"middle\">?</text></svg>",
+   "options": [
+    {
+     "key": "A",
+     "text": "1 titik",
+     "score": 0
+    },
+    {
+     "key": "B",
+     "text": "7 titik",
+     "score": 5
+    },
+    {
+     "key": "C",
+     "text": "6 titik",
+     "score": 0
+    },
+    {
+     "key": "D",
+     "text": "8 titik",
+     "score": 0
+    },
+    {
+     "key": "E",
+     "text": "12 titik",
+     "score": 0
+    }
+   ],
+   "answer": "B",
+   "sumber": "Bukan dari ebook",
+   "explanation": {
+    "concept": "Pola operasi antar kolom.",
+    "steps": [
+     "Baris 1: 1+2=3.",
+     "Baris 2: 2+3=5.",
+     "Baris 3: 3+4=7."
+    ],
+    "perOption": {
+     "A": "Salah: Itu selisih.",
+     "B": "Benar: Tiap baris: kolom ketiga = jumlah kolom pertama dan kedua; 3 + 4 = 7.",
+     "C": "Salah: Kurang satu.",
+     "D": "Salah: Lebih satu.",
+     "E": "Salah: Itu hasil kali."
+    },
+    "shortcut": "Uji penjumlahan pada dua baris pertama.",
+    "trap": "Jangan hanya melihat pola kolom."
+   }
+  },
+  {
+   "id": "2027-01-02-tkp-1",
+   "subtest": "TKP",
+   "topic": "Pelayanan publik",
+   "question": "Seorang pemohon datang setelah nomor antrean hari itu habis. Ia mengaku besok harus bekerja dan meminta dilayani lewat pintu samping. Sikap Anda …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Menanyakan kepada atasan apakah tersedia mekanisme resmi untuk kondisi seperti itu dan menyampaikan hasilnya",
+     "score": 4
+    },
+    {
+     "key": "B",
+     "text": "Menyatakan layanan sudah tutup lalu kembali bekerja",
+     "score": 2
+    },
+    {
+     "key": "C",
+     "text": "Menyarankan ia datang lebih pagi pada hari lain",
+     "score": 3
+    },
+    {
+     "key": "D",
+     "text": "Melayaninya diam-diam lewat pintu samping",
+     "score": 1
+    },
+    {
+     "key": "E",
+     "text": "Menjelaskan dengan ramah bahwa antrean sudah penuh, membantu memeriksa kelengkapan berkasnya, dan menunjukkan jadwal atau kanal lain yang resmi",
+     "score": 5
+    }
+   ],
+   "answer": "E",
+   "sumber": "Pola dari ebook Master hlm. 226",
+   "explanation": {
+    "concept": "Pelayanan adil, sesuai prosedur, dan solutif.",
+    "steps": [
+     "Kenali aspek yang diuji: pelayanan publik.",
+     "Bandingkan tiap opsi: seberapa proaktif, sesuai aturan, dan menyelesaikan masalah.",
+     "Urutkan dari yang paling tuntas (5) sampai yang paling merugikan (1)."
+    ],
+    "perOption": {
+     "A": "Skor 4: prosedural dan berupaya, tetapi belum langsung memberi bantuan.",
+     "B": "Skor 2: kaku dan tidak melayani.",
+     "C": "Skor 3: benar tetapi minim bantuan.",
+     "D": "Skor 1: melanggar keadilan antrean.",
+     "E": "Skor 5: adil bagi antrean sekaligus tetap membantu."
+    },
+    "shortcut": "Adil dulu, lalu beri jalan resmi.",
+    "trap": "Rasa iba tidak membenarkan jalur belakang."
+   }
+  },
+  {
+   "id": "2027-01-02-tkp-2",
+   "subtest": "TKP",
+   "topic": "Pelayanan publik",
+   "question": "Anda petugas pengaduan. Seorang warga menyampaikan keluhan panjang yang ternyata kewenangan instansi lain. Sikap Anda …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Memberi tahu nama instansi yang berwenang saja",
+     "score": 3
+    },
+    {
+     "key": "B",
+     "text": "Mendengarkan pokok masalah, menjelaskan instansi yang berwenang beserta cara menghubunginya, dan membantu merumuskan aduannya",
+     "score": 5
+    },
+    {
+     "key": "C",
+     "text": "Menjanjikan masalahnya akan diselesaikan unit Anda",
+     "score": 1
+    },
+    {
+     "key": "D",
+     "text": "Memotong pembicaraan dan menyatakan itu bukan urusan kantor Anda",
+     "score": 2
+    },
+    {
+     "key": "E",
+     "text": "Mencatat keluhan dan meneruskannya ke bagian humas untuk disalurkan, sambil memberi tahu warga",
+     "score": 4
+    }
+   ],
+   "answer": "B",
+   "sumber": "Pola dari ebook Master hlm. 226",
+   "explanation": {
+    "concept": "Melayani tuntas tanpa melampaui kewenangan.",
+    "steps": [
+     "Kenali aspek yang diuji: pelayanan publik.",
+     "Bandingkan tiap opsi: seberapa proaktif, sesuai aturan, dan menyelesaikan masalah.",
+     "Urutkan dari yang paling tuntas (5) sampai yang paling merugikan (1)."
+    ],
+    "perOption": {
+     "A": "Skor 3: informasi benar namun terbatas.",
+     "B": "Skor 5: warga memperoleh jalan penyelesaian.",
+     "C": "Skor 1: janji di luar kewenangan menyesatkan.",
+     "D": "Skor 2: tidak empatik.",
+     "E": "Skor 4: ada tindak lanjut, tetapi lebih lambat."
+    },
+    "shortcut": "Rujuk dengan bantuan nyata.",
+    "trap": "Janji manis lebih buruk daripada penolakan."
+   }
+  },
+  {
+   "id": "2027-01-02-tkp-3",
+   "subtest": "TKP",
+   "topic": "Pelayanan publik",
+   "question": "Saat memeriksa ulang, Anda menemukan surat keterangan yang sudah diambil pemohon memuat salah ketik nama. Sikap Anda …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Segera menghubungi pemohon, meminta maaf, dan menerbitkan perbaikan sesuai prosedur tanpa membebaninya",
+     "score": 5
+    },
+    {
+     "key": "B",
+     "text": "Mendiamkannya selama pemohon tidak mengeluh",
+     "score": 2
+    },
+    {
+     "key": "C",
+     "text": "Menyalahkan pemohon karena tidak memeriksa suratnya",
+     "score": 1
+    },
+    {
+     "key": "D",
+     "text": "Melapor kepada atasan lalu menunggu arahan untuk menghubungi pemohon",
+     "score": 4
+    },
+    {
+     "key": "E",
+     "text": "Memperbaiki berkas arsip dan menunggu pemohon datang",
+     "score": 3
+    }
+   ],
+   "answer": "A",
+   "sumber": "Pola dari ebook Master hlm. 226",
+   "explanation": {
+    "concept": "Pemulihan layanan secara proaktif.",
+    "steps": [
+     "Kenali aspek yang diuji: pelayanan publik.",
+     "Bandingkan tiap opsi: seberapa proaktif, sesuai aturan, dan menyelesaikan masalah.",
+     "Urutkan dari yang paling tuntas (5) sampai yang paling merugikan (1)."
+    ],
+    "perOption": {
+     "A": "Skor 5: proaktif dan bertanggung jawab.",
+     "B": "Skor 2: mengabaikan mutu.",
+     "C": "Skor 1: menghindari tanggung jawab.",
+     "D": "Skor 4: tertib, tetapi kurang sigap.",
+     "E": "Skor 3: pemohon berisiko dirugikan."
+    },
+    "shortcut": "Hubungi sebelum ia dirugikan.",
+    "trap": "Menunggu keluhan bukan pelayanan."
+   }
+  },
+  {
+   "id": "2027-01-02-tkp-4",
+   "subtest": "TKP",
+   "topic": "Pelayanan publik",
+   "question": "Unit Anda sering menerima pertanyaan yang sama tentang syarat layanan sehingga antrean konsultasi panjang. Sikap Anda …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Menunggu unit lain membuat sistem informasi",
+     "score": 2
+    },
+    {
+     "key": "B",
+     "text": "Memasang daftar syarat di ruang tunggu",
+     "score": 4
+    },
+    {
+     "key": "C",
+     "text": "Membatasi tiap pemohon hanya boleh satu pertanyaan",
+     "score": 1
+    },
+    {
+     "key": "D",
+     "text": "Mengusulkan lembar tanya jawab yang jelas, mengujinya pada beberapa pemohon, dan memperbaruinya berkala",
+     "score": 5
+    },
+    {
+     "key": "E",
+     "text": "Menjawab tiap pertanyaan dengan lebih singkat",
+     "score": 3
+    }
+   ],
+   "answer": "D",
+   "sumber": "Pola dari ebook Master hlm. 226",
+   "explanation": {
+    "concept": "Perbaikan proses layanan.",
+    "steps": [
+     "Kenali aspek yang diuji: pelayanan publik.",
+     "Bandingkan tiap opsi: seberapa proaktif, sesuai aturan, dan menyelesaikan masalah.",
+     "Urutkan dari yang paling tuntas (5) sampai yang paling merugikan (1)."
+    ],
+    "perOption": {
+     "A": "Skor 2: pasif.",
+     "B": "Skor 4: membantu, tanpa uji dan pembaruan.",
+     "C": "Skor 1: mengorbankan hak layanan.",
+     "D": "Skor 5: mengatasi akar masalah dan berbasis umpan balik.",
+     "E": "Skor 3: antrean sedikit berkurang tetapi mutu turun."
+    },
+    "shortcut": "Perbaiki informasi, uji, rawat.",
+    "trap": "Memangkas percakapan bukan solusi."
+   }
+  },
+  {
+   "id": "2027-01-02-tkp-5",
+   "subtest": "TKP",
+   "topic": "Jejaring kerja",
+   "question": "Anda memimpin tim gabungan. Dua anggota dari instansi berbeda berselisih tentang format laporan hingga pekerjaan tertunda. Sikap Anda …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Menunggu keduanya berdamai sendiri",
+     "score": 2
+    },
+    {
+     "key": "B",
+     "text": "Menggabungkan kedua format sendiri",
+     "score": 3
+    },
+    {
+     "key": "C",
+     "text": "Mempertemukan keduanya, menyepakati format berdasarkan kebutuhan pengguna laporan, dan mencatat pembagian tugas",
+     "score": 5
+    },
+    {
+     "key": "D",
+     "text": "Melaporkan keduanya kepada instansi asal sebagai penghambat",
+     "score": 1
+    },
+    {
+     "key": "E",
+     "text": "Meminta masing-masing mengirim contoh lalu Anda memilih yang terbaik",
+     "score": 4
+    }
+   ],
+   "answer": "C",
+   "sumber": "Pola dari ebook Master hlm. 227",
+   "explanation": {
+    "concept": "Menjaga keharmonisan sambil memastikan hasil.",
+    "steps": [
+     "Kenali aspek yang diuji: jejaring kerja.",
+     "Bandingkan tiap opsi: seberapa proaktif, sesuai aturan, dan menyelesaikan masalah.",
+     "Urutkan dari yang paling tuntas (5) sampai yang paling merugikan (1)."
+    ],
+    "perOption": {
+     "A": "Skor 2: tenggat terancam.",
+     "B": "Skor 3: pekerjaan jalan, konflik tidak selesai.",
+     "C": "Skor 5: konflik diselesaikan pada substansinya.",
+     "D": "Skor 1: merusak hubungan.",
+     "E": "Skor 4: tegas, tetapi keterlibatan mereka kurang."
+    },
+    "shortcut": "Duduk bersama dengan kriteria objektif.",
+    "trap": "Mengambil alih tidak memulihkan kerja sama."
+   }
+  },
+  {
+   "id": "2027-01-02-tkp-6",
+   "subtest": "TKP",
+   "topic": "Jejaring kerja",
+   "question": "Sebagai ketua panitia, Anda harus membagi pekerjaan kepada anggota yang kemampuan dan beban kerjanya berbeda. Sikap Anda …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Membiarkan anggota memilih tugas sesukanya",
+     "score": 3
+    },
+    {
+     "key": "B",
+     "text": "Mengerjakan sebagian besar sendiri agar cepat",
+     "score": 1
+    },
+    {
+     "key": "C",
+     "text": "Membagi rata jumlah tugas kepada semua anggota",
+     "score": 4
+    },
+    {
+     "key": "D",
+     "text": "Menyerahkan bagian terberat kepada anggota paling cakap setiap kali",
+     "score": 2
+    },
+    {
+     "key": "E",
+     "text": "Membagi tugas sesuai kemampuan dan beban, menyepakatinya bersama, lalu memantau serta membantu yang kesulitan",
+     "score": 5
+    }
+   ],
+   "answer": "E",
+   "sumber": "Pola dari ebook Master hlm. 227",
+   "explanation": {
+    "concept": "Kepemimpinan adil dan proporsional.",
+    "steps": [
+     "Kenali aspek yang diuji: jejaring kerja.",
+     "Bandingkan tiap opsi: seberapa proaktif, sesuai aturan, dan menyelesaikan masalah.",
+     "Urutkan dari yang paling tuntas (5) sampai yang paling merugikan (1)."
+    ],
+    "perOption": {
+     "A": "Skor 3: tugas sulit bisa tak terambil.",
+     "B": "Skor 1: tim tidak berkembang.",
+     "C": "Skor 4: tampak adil tetapi tidak proporsional.",
+     "D": "Skor 2: membebani satu orang.",
+     "E": "Skor 5: adil, proporsional, dan mendukung."
+    },
+    "shortcut": "Proporsional bukan sama rata.",
+    "trap": "Sama jumlah belum tentu adil."
+   }
+  },
+  {
+   "id": "2027-01-02-tkp-7",
+   "subtest": "TKP",
+   "topic": "Jejaring kerja",
+   "question": "Mitra dari komunitas warga terlambat mengirim data yang Anda perlukan untuk kegiatan bersama. Sikap Anda …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Menghubungi mitra dengan sopan, menanyakan kendalanya, menawarkan format sederhana, dan menyepakati tenggat baru",
+     "score": 5
+    },
+    {
+     "key": "B",
+     "text": "Menghentikan kerja sama tanpa pemberitahuan",
+     "score": 1
+    },
+    {
+     "key": "C",
+     "text": "Menyusun data dari perkiraan sendiri",
+     "score": 2
+    },
+    {
+     "key": "D",
+     "text": "Meminta atasan menegur pimpinan mitra",
+     "score": 3
+    },
+    {
+     "key": "E",
+     "text": "Mengirim pengingat tertulis berisi tenggat",
+     "score": 4
+    }
+   ],
+   "answer": "A",
+   "sumber": "Pola dari ebook Master hlm. 227",
+   "explanation": {
+    "concept": "Kolaborasi dengan komunikasi dan solusi.",
+    "steps": [
+     "Kenali aspek yang diuji: jejaring kerja.",
+     "Bandingkan tiap opsi: seberapa proaktif, sesuai aturan, dan menyelesaikan masalah.",
+     "Urutkan dari yang paling tuntas (5) sampai yang paling merugikan (1)."
+    ],
+    "perOption": {
+     "A": "Skor 5: mencari sebab dan menjaga hubungan.",
+     "B": "Skor 1: memutus jejaring.",
+     "C": "Skor 2: data tidak sahih.",
+     "D": "Skor 3: eskalasi terlalu dini.",
+     "E": "Skor 4: perlu, tetapi belum membantu kendala."
+    },
+    "shortcut": "Tanya kendala dulu.",
+    "trap": "Eskalasi bukan langkah pertama."
+   }
+  },
+  {
+   "id": "2027-01-02-tkp-8",
+   "subtest": "TKP",
+   "topic": "Sosial budaya",
+   "question": "Di desa tempat Anda bertugas, tamu resmi dijamu makanan adat yang tidak dapat Anda santap karena keyakinan Anda. Sikap Anda …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mengkritik hidangan itu di depan warga",
+     "score": 1
+    },
+    {
+     "key": "B",
+     "text": "Berterima kasih, menjelaskan dengan halus alasan tidak menyantapnya, dan tetap mengikuti bagian jamuan yang tidak bertentangan",
+     "score": 5
+    },
+    {
+     "key": "C",
+     "text": "Beralasan sedang kenyang",
+     "score": 3
+    },
+    {
+     "key": "D",
+     "text": "Menerima hidangan lalu meminta rekan yang boleh menyantapnya mewakili dengan sepengetahuan tuan rumah",
+     "score": 4
+    },
+    {
+     "key": "E",
+     "text": "Menolak hadir dalam jamuan apa pun",
+     "score": 2
+    }
+   ],
+   "answer": "B",
+   "sumber": "Pola dari ebook Master hlm. 227",
+   "explanation": {
+    "concept": "Menghargai budaya; menolak secara halus bila bertentangan dengan keyakinan.",
+    "steps": [
+     "Kenali aspek yang diuji: sosial budaya.",
+     "Bandingkan tiap opsi: seberapa proaktif, sesuai aturan, dan menyelesaikan masalah.",
+     "Urutkan dari yang paling tuntas (5) sampai yang paling merugikan (1)."
+    ],
+    "perOption": {
+     "A": "Skor 1: menyinggung.",
+     "B": "Skor 5: menghormati tradisi tanpa melanggar keyakinan.",
+     "C": "Skor 3: menghindar, tidak jujur.",
+     "D": "Skor 4: sopan, penjelasan kurang.",
+     "E": "Skor 2: menjauhi warga."
+    },
+    "shortcut": "Hormat, jujur, tetap hadir.",
+    "trap": "Alasan palsu bukan penolakan halus."
+   }
+  },
+  {
+   "id": "2027-01-02-tkp-9",
+   "subtest": "TKP",
+   "topic": "Sosial budaya",
+   "question": "Rekan baru dari daerah lain terbiasa berbicara sangat lugas sehingga beberapa anggota tim merasa tersinggung. Sikap Anda …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Berbicara pribadi kepada rekan itu agar memilih kata yang lebih lembut",
+     "score": 4
+    },
+    {
+     "key": "B",
+     "text": "Mengajak tim dan rekan itu memahami perbedaan gaya bicara serta menyepakati cara memberi masukan",
+     "score": 5
+    },
+    {
+     "key": "C",
+     "text": "Menjelaskan kepada anggota lain agar memaklumi saja",
+     "score": 3
+    },
+    {
+     "key": "D",
+     "text": "Mengurangi interaksi dengannya",
+     "score": 2
+    },
+    {
+     "key": "E",
+     "text": "Menirukan gayanya untuk menyindir",
+     "score": 1
+    }
+   ],
+   "answer": "B",
+   "sumber": "Pola dari ebook Master hlm. 227",
+   "explanation": {
+    "concept": "Kepekaan budaya dua arah.",
+    "steps": [
+     "Kenali aspek yang diuji: sosial budaya.",
+     "Bandingkan tiap opsi: seberapa proaktif, sesuai aturan, dan menyelesaikan masalah.",
+     "Urutkan dari yang paling tuntas (5) sampai yang paling merugikan (1)."
+    ],
+    "perOption": {
+     "A": "Skor 4: membantu, tetapi sepihak.",
+     "B": "Skor 5: kedua pihak menyesuaikan diri.",
+     "C": "Skor 3: sepihak ke arah sebaliknya.",
+     "D": "Skor 2: menghindar.",
+     "E": "Skor 1: memperuncing."
+    },
+    "shortcut": "Sepakati norma bersama.",
+    "trap": "Memaklumi tanpa dialog menyisakan friksi."
+   }
+  },
+  {
+   "id": "2027-01-02-tkp-10",
+   "subtest": "TKP",
+   "topic": "Sosial budaya",
+   "question": "Anda diminta menyusun jadwal kegiatan di lingkungan dengan banyak hari raya keagamaan yang berbeda. Sikap Anda …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mengumpulkan kalender dari perwakilan warga dan menyusun jadwal yang menghindari benturan penting",
+     "score": 5
+    },
+    {
+     "key": "B",
+     "text": "Menetapkan bahwa urusan ibadah tidak memengaruhi jadwal",
+     "score": 1
+    },
+    {
+     "key": "C",
+     "text": "Mengikuti hari raya kelompok terbanyak saja",
+     "score": 2
+    },
+    {
+     "key": "D",
+     "text": "Menyusun jadwal lalu mengubahnya bila ada protes",
+     "score": 3
+    },
+    {
+     "key": "E",
+     "text": "Memakai kalender libur nasional lalu membuka masukan",
+     "score": 4
+    }
+   ],
+   "answer": "A",
+   "sumber": "Pola dari ebook Master hlm. 227",
+   "explanation": {
+    "concept": "Menghormati keberagaman sejak perencanaan.",
+    "steps": [
+     "Kenali aspek yang diuji: sosial budaya.",
+     "Bandingkan tiap opsi: seberapa proaktif, sesuai aturan, dan menyelesaikan masalah.",
+     "Urutkan dari yang paling tuntas (5) sampai yang paling merugikan (1)."
+    ],
+    "perOption": {
+     "A": "Skor 5: inklusif dan berbasis data.",
+     "B": "Skor 1: tidak menghargai keberagaman.",
+     "C": "Skor 2: mengabaikan minoritas.",
+     "D": "Skor 3: reaktif.",
+     "E": "Skor 4: cukup baik, tetapi bisa ada yang terlewat."
+    },
+    "shortcut": "Libatkan sebelum memutuskan.",
+    "trap": "Libur nasional belum mencakup semua kebutuhan."
+   }
+  },
+  {
+   "id": "2027-01-02-tkp-11",
+   "subtest": "TKP",
+   "topic": "Adaptasi TIK",
+   "question": "Anda menerima pesan berantai bergambar tentang bantuan pemerintah berikut tautan pendaftaran. Banyak rekan ingin meneruskannya. Sikap Anda …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Memeriksa ke situs atau kanal resmi, memberi tahu rekan hasilnya, dan mengingatkan agar tautan tidak dibuka sebelum jelas",
+     "score": 5
+    },
+    {
+     "key": "B",
+     "text": "Tidak membuka tautan dan menghapus pesan",
+     "score": 4
+    },
+    {
+     "key": "C",
+     "text": "Meneruskan dengan catatan belum tentu benar",
+     "score": 2
+    },
+    {
+     "key": "D",
+     "text": "Bertanya di grup apakah ada yang sudah mencoba",
+     "score": 3
+    },
+    {
+     "key": "E",
+     "text": "Mengisi data pribadi untuk membuktikan keasliannya",
+     "score": 1
+    }
+   ],
+   "answer": "A",
+   "sumber": "Pola dari ebook Master hlm. 227",
+   "explanation": {
+    "concept": "Literasi digital: verifikasi dan lindungi data.",
+    "steps": [
+     "Kenali aspek yang diuji: adaptasi tik.",
+     "Bandingkan tiap opsi: seberapa proaktif, sesuai aturan, dan menyelesaikan masalah.",
+     "Urutkan dari yang paling tuntas (5) sampai yang paling merugikan (1)."
+    ],
+    "perOption": {
+     "A": "Skor 5: melindungi diri dan orang lain.",
+     "B": "Skor 4: aman untuk diri, tidak menolong rekan.",
+     "C": "Skor 2: tetap menyebarkan.",
+     "D": "Skor 3: pengalaman orang bukan verifikasi.",
+     "E": "Skor 1: berisiko pencurian data."
+    },
+    "shortcut": "Cek resmi, lalu luruskan.",
+    "trap": "Catatan 'belum tentu benar' tidak menghentikan sebaran."
+   }
+  },
+  {
+   "id": "2027-01-02-tkp-12",
+   "subtest": "TKP",
+   "topic": "Adaptasi TIK",
+   "question": "Tim Anda masih mengumpulkan laporan lewat banyak lampiran surel sehingga versi berkas sering tertukar. Sikap Anda …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Menggabungkan semua versi sendiri setiap pekan",
+     "score": 3
+    },
+    {
+     "key": "B",
+     "text": "Membuat aturan penamaan berkas untuk surel",
+     "score": 4
+    },
+    {
+     "key": "C",
+     "text": "Tetap memakai cara lama karena sudah biasa",
+     "score": 1
+    },
+    {
+     "key": "D",
+     "text": "Memakai layanan berbagi pribadi tanpa izin",
+     "score": 2
+    },
+    {
+     "key": "E",
+     "text": "Mengusulkan folder bersama yang disetujui kantor dengan aturan penamaan dan hak akses, serta melatih anggota",
+     "score": 5
+    }
+   ],
+   "answer": "E",
+   "sumber": "Pola dari ebook Master hlm. 228",
+   "explanation": {
+    "concept": "Memanfaatkan TIK dengan mempertimbangkan manfaat dan risiko.",
+    "steps": [
+     "Kenali aspek yang diuji: adaptasi tik.",
+     "Bandingkan tiap opsi: seberapa proaktif, sesuai aturan, dan menyelesaikan masalah.",
+     "Urutkan dari yang paling tuntas (5) sampai yang paling merugikan (1)."
+    ],
+    "perOption": {
+     "A": "Skor 3: bergantung pada satu orang.",
+     "B": "Skor 4: mengurangi kekacauan, belum tuntas.",
+     "C": "Skor 1: tidak adaptif.",
+     "D": "Skor 2: praktis tetapi berisiko bocor.",
+     "E": "Skor 5: efektif, aman, dan menyiapkan pengguna."
+    },
+    "shortcut": "Resmi, aman, dilatih.",
+    "trap": "Layanan pribadi terlihat inovatif tetapi berbahaya."
+   }
+  },
+  {
+   "id": "2027-01-02-tkp-13",
+   "subtest": "TKP",
+   "topic": "Adaptasi TIK",
+   "question": "Aplikasi baru untuk pencatatan aduan sering membuat rekan senior kebingungan. Sikap Anda …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mengusulkan aplikasi dibatalkan",
+     "score": 1
+    },
+    {
+     "key": "B",
+     "text": "Menyarankan ia mengikuti video panduan resmi",
+     "score": 4
+    },
+    {
+     "key": "C",
+     "text": "Membiarkannya belajar sendiri",
+     "score": 2
+    },
+    {
+     "key": "D",
+     "text": "Mendampinginya berlatih dengan contoh nyata dan membuat panduan ringkas",
+     "score": 5
+    },
+    {
+     "key": "E",
+     "text": "Menginputkan aduannya setiap kali ia minta",
+     "score": 3
+    }
+   ],
+   "answer": "D",
+   "sumber": "Pola dari ebook Master hlm. 228",
+   "explanation": {
+    "concept": "Adaptasi TIK bersama rekan.",
+    "steps": [
+     "Kenali aspek yang diuji: adaptasi tik.",
+     "Bandingkan tiap opsi: seberapa proaktif, sesuai aturan, dan menyelesaikan masalah.",
+     "Urutkan dari yang paling tuntas (5) sampai yang paling merugikan (1)."
+    ],
+    "perOption": {
+     "A": "Skor 1: menolak perubahan.",
+     "B": "Skor 4: membantu, kurang pendampingan.",
+     "C": "Skor 2: tidak peduli.",
+     "D": "Skor 5: membangun kemampuan jangka panjang.",
+     "E": "Skor 3: menolong sesaat, menimbulkan ketergantungan."
+    },
+    "shortcut": "Ajari, jangan gantikan.",
+    "trap": "Mengerjakan untuknya tampak baik tetapi tidak menyelesaikan."
+   }
+  },
+  {
+   "id": "2027-01-02-tkp-14",
+   "subtest": "TKP",
+   "topic": "Profesionalisme",
+   "question": "Saat Anda menyelesaikan laporan yang tenggatnya sore ini, teman lama menelepon ingin bercerita panjang tentang hal yang tidak mendesak. Sikap Anda …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mengobrol sambil menyelesaikan laporan",
+     "score": 2
+    },
+    {
+     "key": "B",
+     "text": "Tidak mengangkat sama sekali tanpa memberi kabar",
+     "score": 3
+    },
+    {
+     "key": "C",
+     "text": "Menunda laporan demi menemani mengobrol",
+     "score": 1
+    },
+    {
+     "key": "D",
+     "text": "Menyampaikan dengan baik bahwa sedang mengejar tenggat dan menjadwalkan menelepon setelah jam kerja",
+     "score": 5
+    },
+    {
+     "key": "E",
+     "text": "Mendengarkan lima menit lalu pamit melanjutkan kerja",
+     "score": 4
+    }
+   ],
+   "answer": "D",
+   "sumber": "Pola dari ebook Master hlm. 226",
+   "explanation": {
+    "concept": "Utamakan tugas bila urusan pribadi tidak mendesak.",
+    "steps": [
+     "Kenali aspek yang diuji: profesionalisme.",
+     "Bandingkan tiap opsi: seberapa proaktif, sesuai aturan, dan menyelesaikan masalah.",
+     "Urutkan dari yang paling tuntas (5) sampai yang paling merugikan (1)."
+    ],
+    "perOption": {
+     "A": "Skor 2: mutu terancam.",
+     "B": "Skor 3: fokus, tetapi mengabaikan teman.",
+     "C": "Skor 1: mengorbankan tugas.",
+     "D": "Skor 5: pekerjaan diutamakan, hubungan terjaga.",
+     "E": "Skor 4: cukup baik, tetap memotong fokus."
+    },
+    "shortcut": "Fokus, lalu janjikan waktu.",
+    "trap": "Multitasking mengurangi ketelitian."
+   }
+  },
+  {
+   "id": "2027-01-02-tkp-15",
+   "subtest": "TKP",
+   "topic": "Profesionalisme",
+   "question": "Di tengah rapat penting, Anda dikabari anak mengalami kecelakaan dan dibawa ke rumah sakit. Sikap Anda …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Menghubungi keluarga lain untuk mendampingi sambil meminta izin segera setelah bagian Anda selesai",
+     "score": 4
+    },
+    {
+     "key": "B",
+     "text": "Bertahan dan mematikan ponsel agar tidak terganggu",
+     "score": 1
+    },
+    {
+     "key": "C",
+     "text": "Meminta izin kepada pimpinan rapat, menyerahkan bahan kepada rekan, lalu segera ke rumah sakit",
+     "score": 5
+    },
+    {
+     "key": "D",
+     "text": "Langsung meninggalkan rapat tanpa pesan",
+     "score": 3
+    },
+    {
+     "key": "E",
+     "text": "Bertahan sampai rapat selesai lalu berangkat",
+     "score": 2
+    }
+   ],
+   "answer": "C",
+   "sumber": "Pola dari ebook Master hlm. 226",
+   "explanation": {
+    "concept": "Alasan sangat penting dan mendesak dapat menghentikan pekerjaan sementara, dengan serah terima.",
+    "steps": [
+     "Kenali aspek yang diuji: profesionalisme.",
+     "Bandingkan tiap opsi: seberapa proaktif, sesuai aturan, dan menyelesaikan masalah.",
+     "Urutkan dari yang paling tuntas (5) sampai yang paling merugikan (1)."
+    ],
+    "perOption": {
+     "A": "Skor 4: menyeimbangkan, tetapi menunda hal darurat.",
+     "B": "Skor 1: mengabaikan darurat keluarga.",
+     "C": "Skor 5: keadaan sangat penting dan mendesak serta tugas tetap terjaga.",
+     "D": "Skor 3: darurat dipenuhi, tugas terbengkalai.",
+     "E": "Skor 2: terlalu menunda."
+    },
+    "shortcut": "Darurat: izin, delegasikan, berangkat.",
+    "trap": "Tidak selalu opsi 'tetap bekerja' yang terbaik."
+   }
+  },
+  {
+   "id": "2027-01-02-tkp-16",
+   "subtest": "TKP",
+   "topic": "Profesionalisme",
+   "question": "Anda ditugasi menyusun rekap pada bidang yang kurang Anda kuasai ketika rekan yang biasa mengerjakannya sedang cuti. Sikap Anda …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Meminta tugas ditunda sampai rekan kembali",
+     "score": 2
+    },
+    {
+     "key": "B",
+     "text": "Mengerjakan sebisanya tanpa pemeriksaan",
+     "score": 3
+    },
+    {
+     "key": "C",
+     "text": "Menolak karena bukan bidang Anda",
+     "score": 1
+    },
+    {
+     "key": "D",
+     "text": "Menghubungi rekan yang cuti untuk beberapa pertanyaan pokok",
+     "score": 4
+    },
+    {
+     "key": "E",
+     "text": "Mempelajari dokumen dan contoh sebelumnya, mengerjakan, lalu meminta atasan atau rekan terkait memeriksa bagian yang ragu",
+     "score": 5
+    }
+   ],
+   "answer": "E",
+   "sumber": "Pola dari ebook Master hlm. 226",
+   "explanation": {
+    "concept": "Profesional berarti siap belajar dan menuntaskan.",
+    "steps": [
+     "Kenali aspek yang diuji: profesionalisme.",
+     "Bandingkan tiap opsi: seberapa proaktif, sesuai aturan, dan menyelesaikan masalah.",
+     "Urutkan dari yang paling tuntas (5) sampai yang paling merugikan (1)."
+    ],
+    "perOption": {
+     "A": "Skor 2: pekerjaan tertunda.",
+     "B": "Skor 3: mutu tidak terjamin.",
+     "C": "Skor 1: tidak profesional.",
+     "D": "Skor 4: mendapat jawaban tetapi mengganggu cutinya.",
+     "E": "Skor 5: belajar aktif dan menjaga mutu."
+    },
+    "shortcut": "Pelajari, kerjakan, verifikasi.",
+    "trap": "Menunggu ahli membuat layanan terhenti."
+   }
+  },
+  {
+   "id": "2027-01-02-tkp-17",
+   "subtest": "TKP",
+   "topic": "Profesionalisme",
+   "question": "Kendaraan Anda mogok pada pagi hari ketika Anda dijadwalkan membuka loket. Sikap Anda …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mencari transportasi lain secepatnya lalu menjelaskan setelah tiba",
+     "score": 4
+    },
+    {
+     "key": "B",
+     "text": "Segera memberi tahu atasan, mencari transportasi lain, dan meminta rekan membuka loket sementara",
+     "score": 5
+    },
+    {
+     "key": "C",
+     "text": "Menunggu kendaraan diperbaiki tanpa memberi kabar",
+     "score": 2
+    },
+    {
+     "key": "D",
+     "text": "Memberi kabar lalu menunggu bengkel selesai",
+     "score": 3
+    },
+    {
+     "key": "E",
+     "text": "Mengambil cuti mendadak karena sudah terlambat",
+     "score": 1
+    }
+   ],
+   "answer": "B",
+   "sumber": "Pola dari ebook Master hlm. 226",
+   "explanation": {
+    "concept": "Gangguan pribadi tidak boleh menghentikan layanan.",
+    "steps": [
+     "Kenali aspek yang diuji: profesionalisme.",
+     "Bandingkan tiap opsi: seberapa proaktif, sesuai aturan, dan menyelesaikan masalah.",
+     "Urutkan dari yang paling tuntas (5) sampai yang paling merugikan (1)."
+    ],
+    "perOption": {
+     "A": "Skor 4: sigap, tetapi tim tidak siap.",
+     "B": "Skor 5: layanan tetap berjalan.",
+     "C": "Skor 2: tidak bertanggung jawab.",
+     "D": "Skor 3: layanan tertunda lama.",
+     "E": "Skor 1: menghindari tugas."
+    },
+    "shortcut": "Kabari, cari cara, siapkan pengganti.",
+    "trap": "Datang tanpa kabar membuat loket kosong."
+   }
+  },
+  {
+   "id": "2027-01-02-tkp-18",
+   "subtest": "TKP",
+   "topic": "Anti-radikalisme",
+   "question": "Seorang pembicara di pertemuan warga mengajak memaksa perubahan aturan kampung dengan merusak fasilitas bila tuntutan ditolak. Sikap Anda …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Diam agar tidak menjadi sasaran",
+     "score": 2
+    },
+    {
+     "key": "B",
+     "text": "Meninggalkan pertemuan",
+     "score": 3
+    },
+    {
+     "key": "C",
+     "text": "Menolak ajakan kekerasan secara tenang, mengusulkan jalur musyawarah, dan memberi tahu pengurus bila ancaman berlanjut",
+     "score": 5
+    },
+    {
+     "key": "D",
+     "text": "Ikut mendukung asalkan tuntutannya masuk akal",
+     "score": 1
+    },
+    {
+     "key": "E",
+     "text": "Berbicara pribadi kepada pembicara setelah pertemuan",
+     "score": 4
+    }
+   ],
+   "answer": "C",
+   "sumber": "Pola dari ebook Master hlm. 228",
+   "explanation": {
+    "concept": "Menolak perubahan dengan kekerasan dan menjaga persatuan.",
+    "steps": [
+     "Kenali aspek yang diuji: anti-radikalisme.",
+     "Bandingkan tiap opsi: seberapa proaktif, sesuai aturan, dan menyelesaikan masalah.",
+     "Urutkan dari yang paling tuntas (5) sampai yang paling merugikan (1)."
+    ],
+    "perOption": {
+     "A": "Skor 2: membiarkan.",
+     "B": "Skor 3: tidak terlibat, tidak mencegah.",
+     "C": "Skor 5: mencegah kekerasan lewat jalur damai.",
+     "D": "Skor 1: membenarkan kekerasan.",
+     "E": "Skor 4: baik, tetapi warga lain sudah mendengar ajakan."
+    },
+    "shortcut": "Tolak, tawarkan jalur damai, laporkan bila perlu.",
+    "trap": "Tujuan baik tidak membenarkan perusakan."
+   }
+  },
+  {
+   "id": "2027-01-02-tkp-19",
+   "subtest": "TKP",
+   "topic": "Anti-radikalisme",
+   "question": "Dua kelompok pemuda berbeda agama di lingkungan Anda saling sindir di media sosial setelah sebuah pertandingan. Sikap Anda …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mengabaikan karena akan reda sendiri",
+     "score": 2
+    },
+    {
+     "key": "B",
+     "text": "Membela kelompok Anda di kolom komentar",
+     "score": 1
+    },
+    {
+     "key": "C",
+     "text": "Mengajak tokoh kedua kelompok berdialog, meluruskan duduk perkara, dan merancang kegiatan bersama",
+     "score": 5
+    },
+    {
+     "key": "D",
+     "text": "Meminta admin grup menghapus unggahan provokatif dan mengingatkan aturan",
+     "score": 4
+    },
+    {
+     "key": "E",
+     "text": "Menasihati teman Anda sendiri agar tidak ikut",
+     "score": 3
+    }
+   ],
+   "answer": "C",
+   "sumber": "Pola dari ebook Master hlm. 228",
+   "explanation": {
+    "concept": "Perdamaian dan pemahaman hidup bersama.",
+    "steps": [
+     "Kenali aspek yang diuji: anti-radikalisme.",
+     "Bandingkan tiap opsi: seberapa proaktif, sesuai aturan, dan menyelesaikan masalah.",
+     "Urutkan dari yang paling tuntas (5) sampai yang paling merugikan (1)."
+    ],
+    "perOption": {
+     "A": "Skor 2: berisiko membesar.",
+     "B": "Skor 1: memperkeruh.",
+     "C": "Skor 5: meredakan konflik dan membangun kebersamaan.",
+     "D": "Skor 4: meredam, akar masalah tersisa.",
+     "E": "Skor 3: cakupan terbatas."
+    },
+    "shortcut": "Dialog lalu kegiatan bersama.",
+    "trap": "Membela kelompok sendiri memperbesar konflik."
+   }
+  },
+  {
+   "id": "2027-01-02-tkp-20",
+   "subtest": "TKP",
+   "topic": "Anti-radikalisme",
+   "question": "Adik Anda mulai mengikuti akun yang menyebut kelompok lain sebagai musuh yang halal disakiti. Sikap Anda …",
+   "options": [
+    {
+     "key": "A",
+     "text": "Menyita ponselnya",
+     "score": 2
+    },
+    {
+     "key": "B",
+     "text": "Membiarkannya karena hanya tontonan",
+     "score": 1
+    },
+    {
+     "key": "C",
+     "text": "Melaporkan akun tersebut ke platform",
+     "score": 3
+    },
+    {
+     "key": "D",
+     "text": "Mengajaknya berdiskusi tanpa menghakimi, menguji klaim dari sumber tepercaya, dan mengajaknya ke kegiatan lintas kelompok",
+     "score": 5
+    },
+    {
+     "key": "E",
+     "text": "Melibatkan orang tua dan tokoh yang ia hormati untuk membimbing",
+     "score": 4
+    }
+   ],
+   "answer": "D",
+   "sumber": "Pola dari ebook Master hlm. 228",
+   "explanation": {
+    "concept": "Pencegahan radikalisme melalui dialog dan literasi.",
+    "steps": [
+     "Kenali aspek yang diuji: anti-radikalisme.",
+     "Bandingkan tiap opsi: seberapa proaktif, sesuai aturan, dan menyelesaikan masalah.",
+     "Urutkan dari yang paling tuntas (5) sampai yang paling merugikan (1)."
+    ],
+    "perOption": {
+     "A": "Skor 2: memicu perlawanan.",
+     "B": "Skor 1: mengabaikan tanda bahaya.",
+     "C": "Skor 3: mengurangi paparan, belum menyentuh pemahaman adik.",
+     "D": "Skor 5: membangun pemahaman kritis.",
+     "E": "Skor 4: dukungan baik, dialog langsung belum dilakukan."
+    },
+    "shortcut": "Dengar, luruskan, libatkan.",
+    "trap": "Larangan keras sering membuatnya makin tertutup."
+   }
+  }
+ ]
+}
